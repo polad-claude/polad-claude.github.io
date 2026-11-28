@@ -20,7 +20,10 @@
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/starshield-restrictions-still-hampering-ukraines-drone-defenses-zelensky-tells-bbc/"
        }
-      ]
+      ],
+      "fr": {
+       "text": "Zelensky a durci le ton envers Washington. Dans des entretiens à la BBC publiés les 26 et 27 nov., il a déclaré que « les États-Unis ne peuvent pas être simplement un médiateur, un médiateur neutre », qualifié Poutine d’« agresseur et d’assassin » en réponse au mot d’« ami » employé par Trump à Shenzhen, et souligné une grave pénurie d’intercepteurs Patriot et antibalistiques, les États-Unis donnant la priorité au Moyen-Orient. Les transferts de Patriot attendent toujours le feu vert du secrétaire à la Guerre Hegseth, et les restrictions Starshield continuent d’entraver l’interception par l’UKR des drones à réaction."
+      }
      },
      {
       "date": "2026-11-27",
@@ -34,7 +37,10 @@
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/"
        }
-      ]
+      ],
+      "fr": {
+       "text": "L’UKR étend sa campagne de frappes au-delà de son propre théâtre. À l’issue d’une réunion de la Stavka le 27 nov., Zelensky a indiqué que le plan de frappes dans la profondeur avait été ajusté pour ralentir la production militaire RUS et que les opérations « en eaux neutres » seraient coordonnées avec les partenaires. Cette coordination est contestée : le ministre ITA des Affaires étrangères Tajani a affirmé le 27 nov. que les propos de Zelensky sur la coordination de la frappe de drones navals du 22 nov. contre la corvette RUS Merkury à Benghazi n’étaient « pas vrais », après que la présidente du Conseil Meloni a averti que la guerre ne devait pas gagner la Méditerranée. Le malaise européen face à l’escalade en mer devrait s’accentuer."
+      }
      },
      {
       "date": "2026-11-27",
@@ -52,7 +58,10 @@
         "name": "ERR News",
         "url": "https://news.err.ee/1610208679/potential-air-threat-alert-warning-issued-across-south-estonia"
        }
-      ]
+      ],
+      "fr": {
+       "text": "La pression sur la LVA s’accroît sur deux fronts. La porte-parole du MAE RUS Zakharova a déclaré le 27 nov. que Riga « se tient en première ligne de la confrontation avec la Russie », que Moscou se réserve le droit de prendre des « mesures de rétorsion décisives » face au projet du gouvernement Kulbergs de déclaration de « dérussification », et que la LVA ne normaliserait pas ses relations même après un cessez-le-feu. Dans la nuit du 26 au 27 nov., un drone a brièvement pénétré l’espace aérien LVA près de Ludza ; des chasseurs de la police du ciel balte de l’OTAN ont décollé et un drone intercepteur a été lancé. L’origine n’a pas été identifiée ; l’EST a émis le même matin une alerte similaire dans six comtés du sud, sur fond de frappes de drones UKR dans la région de Léningrad."
+      }
      },
      {
       "date": "2026-11-27",
@@ -62,9 +71,15 @@
         "name": "The Defence Briefing (War Brief)",
         "url": "https://warbrief.substack.com/p/the-defence-briefing-i-friday-27"
        }
-      ]
+      ],
+      "fr": {
+       "text": "L’instrument de 45 Md€ de l’UE pour l’UKR en 2027 reste en suspens, le Conseil européen extraordinaire des 26 et 27 nov. ayant reporté la décision à décembre. Le président Costa a indiqué que 24 États membres le soutiennent, la BGR limitant sa participation au volet non militaire, tandis que la SVK, la HUN et la CZE résistent ; le chancelier Merz a menacé de suspendre les négociations sur le budget pluriannuel si tous ne contribuent pas. Prochaine étape : le Conseil européen des 17 et 18 déc."
+      }
      }
-    ]
+    ],
+    "fr": {
+     "title": ""
+    }
    },
    {
     "title": "RUS-UKR war negotiations",
@@ -77,9 +92,15 @@
         "name": "Interfax-Ukraine",
         "url": "https://en.interfax.com.ua/news/general/1243247.html"
        }
-      ]
+      ],
+      "fr": {
+       "text": "Zelensky a annoncé d’importantes réunions sur les garanties de sécurité en UKR la semaine prochaine et relevé des progrès sur les échanges de prisonniers et sur la représentation européenne dans les pourparlers. Aucune date, aucun lieu ni aucune liste de participants n’a été annoncé, et la RUS n’a pas répondu publiquement sur les garanties."
+      }
      }
-    ]
+    ],
+    "fr": {
+     "title": "Négociations sur la guerre RUS-UKR"
+    }
    },
    {
     "title": "Blue Note",
@@ -92,9 +113,15 @@
         "name": "Critical Threats / ISW",
         "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-27-2026"
        }
-      ]
+      ],
+      "fr": {
+       "text": "L’ISW estimait le 27 nov. que Moscou « pourrait préparer une opération sous faux drapeau » contre la MDA, après que l’ambassade RUS à Chisinau a évoqué le 26 nov. une possible « provocation ». La MDA, frontalière de la ROU, a subi des incursions répétées de drones RUS cet automne. L’ISW relie aussi l’arrestation du colonel Grekhov, chef adjoint des forces aérospatiales RUS, à une possible recherche de bouc émissaire après les échecs de la défense aérienne."
+      }
      }
-    ]
+    ],
+    "fr": {
+     "title": "Blue Note"
+    }
    }
   ]
  },
@@ -131,7 +158,10 @@
         "name": "UNITED24 Media",
         "url": "https://united24media.com/world/russias-airspace-violations-could-cost-moscow-its-ambassador-in-poland-24701"
        }
-      ]
+      ],
+      "fr": {
+       "text": "L’OTAN a répondu à l’incursion de missiles RUS en POL du 20 nov. par une réunion extraordinaire du CAN le 23 nov. : les Alliés ont déclaré que la Russie « porte l’entière responsabilité » et le SACEUR a déployé un AWACS vers l’avant ; la POL n’a pas invoqué l’article 4. Un drone à réaction RUS a ensuite pénétré d’environ 20 km dans l’espace aérien POL pendant neuf minutes, ce que le ministère de la Défense juge délibéré. Le 25 nov., Varsovie est allée plus loin : elle a demandé aux Alliés d’envisager l’interception, au-dessus de l’UKR, de missiles RUS se dirigeant vers le territoire de l’OTAN, ce que le ministre des Affaires étrangères Sikorski qualifie de légitime défense si Kyiv le demande, mais il n’y a pas de consensus et le vice-ministre de la Défense Tomczyk a reconnu que l’OTAN n’y est pas favorable. La POL créera à la place une zone d’exclusion aérienne s’étendant au-delà de 10 km de la frontière UKR d’ici fin décembre ou début janvier, et Sikorski a indiqué que l’expulsion de l’ambassadeur RUS est envisagée, sans projet immédiat."
+      }
      },
      {
       "date": "2026-11-27",
@@ -145,7 +175,10 @@
         "name": "TASS",
         "url": "https://tass.com/politics/2225277"
        }
-      ]
+      ],
+      "fr": {
+       "text": "Le Conseil européen extraordinaire des 26 et 27 nov. s’est achevé sans accord après près de 14 heures. L’instrument de 45 Md€ pour l’UKR en 2027 (20 Md€ d’aide budgétaire, 25 Md€ militaires) n’a pas été soutenu par la SVK, la HUN et la CZE, et la BGR ne participera qu’au volet civil ; les négociations sur le budget 2028-2034 ont également calé. Costa a indiqué que les dirigeants « reviendront sur cette question en décembre », soit au Conseil européen des 17 et 18 déc., tandis que Macron a averti qu’abandonner l’UKR « mettrait en péril notre propre sécurité ». Peskov a qualifié ce financement de l’UE de « pas de l’argent pour la paix ». Le déficit de financement de Kyiv pour 2027 reste donc ouvert pour au moins trois semaines."
+      }
      },
      {
       "date": "2026-11-26",
@@ -163,7 +196,10 @@
         "name": "TASS",
         "url": "https://tass.com/politics/2225277"
        }
-      ]
+      ],
+      "fr": {
+       "text": "Rutte a rencontré Trump à Mar-a-Lago le 25 nov. Leur déclaration conjointe, publiée par l’OTAN le 26 nov., qualifie la rencontre d’« excellente », appelle la RUS à éviter toute action qui « élargirait la guerre, intentionnellement ou non » et insiste sur la hausse des dépenses et de la production de défense dans l’ensemble de l’OTAN ; elle aborde aussi l’Iran. Le lendemain, Trump a écrit souhaiter que Poutine « retire toute agression militaire contre des territoires partout en Europe » ; Peskov a répondu que l’appel semblait viser Kyiv. Aucun nouvel engagement américain envers l’UKR n’a été annoncé, et Hegseth devrait présenter dans les prochaines semaines la revue de la présence militaire américaine en Europe."
+      }
      },
      {
       "date": "2026-11-26",
@@ -181,7 +217,10 @@
         "name": "CP24 (CNN)",
         "url": "https://www.cp24.com/news/world/2026/11/26/alleged-russia-directed-sabotage-in-europe-risks-mass-casualty-event-think-tank-warns/"
        }
-      ]
+      ],
+      "fr": {
+       "text": "La pression de sabotage RUS sur les soutiens européens de l’UKR s’accroît. La National Protective Security Authority du MI5 et le ministère de la Défense ont averti les 24 et 25 nov. les entreprises britanniques qui fournissent les forces armées UKR que des intermédiaires RUS pourraient les viser, généralement par des incendies criminels. Le 26 nov., la porte-parole du MAE Zakharova a déclaré que le personnel civil des entreprises de défense occidentales impliquées dans les frappes UKR n’est « pas seulement une cible militaire légitime » mais engage sa responsabilité pénale, citant Destinus. Un rapport de l’IISS publié le même jour constate que les sabotages à l’explosif et les incendies criminels ont à peu près doublé en un an, GER et la POL concentrant plus de la moitié des incidents, avec un risque croissant de victimes en nombre ; arrestations et expulsions n’ont pas dissuadé Moscou."
+      }
      },
      {
       "date": "2026-11-25",
@@ -199,7 +238,10 @@
         "name": "BMVg",
         "url": "https://www.bmvg.de/de/aktuelles/antrittsbesuch-amtskollege-ukraine-6174352"
        }
-      ]
+      ],
+      "fr": {
+       "text": "Le Bundestag a adopté le budget de la défense 2027 le 25 nov. (CDU/CSU et SPD pour ; AfD, Verts et Die Linke contre) : 139,4 Md€ au total, dont 29,6 Md€ issus du fonds spécial de la Bundeswehr, avec plus de 60 Md€ d’acquisitions. Lors du débat général le même jour, Merz a affirmé que la Russie « veut plus que l’Ukraine » et intensifie « massivement » ses actions en GER aussi, tandis que le chef de l’AfD Chrupalla a attaqué l’aide à l’Ukraine. Le 23 nov., Pistorius a reçu le ministre UKR de la Défense Khmara, finançant environ 34 M€ de capacités de production du drone de reconnaissance Babka et signant une lettre d’intention sur le système de gestion du combat Delta."
+      }
      },
      {
       "date": "2026-11-26",
@@ -217,7 +259,10 @@
         "name": "President of Ukraine",
         "url": "https://www.president.gov.ua/en/news/mayemo-na-zhal-informaciyu-pro-pidgotovku-rosiyanami-novogo-107521"
        }
-      ]
+      ],
+      "fr": {
+       "text": "La défense aérienne reste la lacune la plus pressante de l’UKR. Zelensky a indiqué le 25 nov. que les partenaires ont engagé plus de 700 M$ au titre de la PURL après la réunion de Ramstein, spécifiquement pour des intercepteurs antibalistiques, et que la NOR et GER ont pris de nouvelles décisions sur la défense aérienne et la production d’intercepteurs, mais que les livraisons américaines de Patriot sont « toujours retardées » ; l’ISW recense au moins 48 intercepteurs Patriot financés par la PURL en attente. Le 26 nov., il a averti qu’une nouvelle frappe RUS massive se préparait et indiqué que de nouveaux paquets d’armement de partenaires « en Europe et au-delà » sont à l’étude pour protéger les infrastructures contre les drones."
+      }
      },
      {
       "date": "2026-11-24",
@@ -231,7 +276,10 @@
         "name": "CP24",
         "url": "https://www.cp24.com/news/world/2026/11/22/air-alert-sounds-in-kaliningrad-hours-after-russia-bound-ship-attacked-in-the-gulf-of-finland/"
        }
-      ]
+      ],
+      "fr": {
+       "text": "Zelensky a confirmé la frappe UKR du 21 nov. contre le cargo Sparta II dans le golfe de Finlande, qui transportait selon lui des armes et a dérivé dans les eaux FIN après avoir été touché dans les eaux RUS. Reconnaissant que « certains partenaires européens sont inquiets » des incidents en Baltique, il a demandé que les partenaires soient informés à l’avance. La LTU a rejeté les affirmations RUS selon lesquelles un drone visant Kaliningrad serait parti de son territoire."
+      }
      },
      {
       "date": "2026-11-23",
@@ -245,9 +293,15 @@
         "name": "NATO PA",
         "url": "https://www.nato-pa.int/news/nato-parliamentarians-call-step-change-allied-defence"
        }
-      ]
+      ],
+      "fr": {
+       "text": "À l’Assemblée parlementaire de l’OTAN à Berlin, Rutte a exhorté les parlements nationaux à voter les budgets nécessaires aux nouveaux engagements de dépenses ; l’Assemblée a appelé à passer d’une aide de court terme à un partenariat industriel de défense avec l’UKR. Wadephul a déclaré que « protéger Vilnius, c’est protéger Berlin », tandis que Merz a jugé choquantes les informations sur un satellite RUS à capacité nucléaire ; Peskov a estimé qu’elles « ne méritaient guère d’être prises au sérieux »."
+      }
      }
-    ]
+    ],
+    "fr": {
+     "title": ""
+    }
    },
    {
     "title": "RUS-UKR war negotiations",
@@ -276,7 +330,10 @@
         "name": "TASS",
         "url": "https://tass.com/politics/2225067"
        }
-      ]
+      ],
+      "fr": {
+       "text": "L’enjeu porte désormais sur le format du prochain cycle. Zelensky a indiqué le 25 nov. que Kyiv « attend que la partie américaine fixe une date » pour une réunion qui devrait désormais être quadripartite (UKR, États-Unis, Europe, RUS), et von der Leyen a annoncé qu’une solide équipe européenne y participera. Moscou résiste : Peskov ne voyait le 24 nov. aucune « valeur ajoutée » à la présence des Européens, et le vice-ministre Riabkov a déclaré le 25 nov. que les E3 sont invités à Moscou mais « perdraient toute chance de participer » s’ils posaient des conditions préalables. Le 26 nov., Peskov a jugé que le processus « ne se déroule pas sans heurts » et rejeté la prétention de l’UE à un rôle de médiation ; seul un échange de prisonniers selon les arrangements d’Abou Dhabi est en préparation. Aucune date ni aucun lieu n’a été fixé depuis le cycle d’Abou Dhabi des 10 et 11 nov."
+      }
      },
      {
       "date": "2026-11-26",
@@ -298,9 +355,15 @@
         "name": "ISW / Critical Threats",
         "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-25-2026"
        }
-      ]
+      ],
+      "fr": {
+       "text": "L’envoyé américain Kushner, dans un podcast avec Mathias Döpfner (Axel Springer) diffusé le 25 nov., a affirmé que la guerre est « devenue de fait une guerre par procuration » financée par l’Europe, que les discussions territoriales sont dans l’impasse et que Poutine n’est pas intéressé par une approche fondée d’abord sur le cessez-le-feu. Dans un autre podcast rapporté le 26 nov., il a déclaré que Poutine « a fait preuve de retenue » et accepté de ne pas employer l’arme nucléaire. Ce discours cadre mal avec le rôle de médiateur de Washington et sera bien accueilli à Moscou. L’ISW estime que la chaîne d’approbation des garanties de type article 5 prévues par le plan américain « pourrait bien s’avérer impossible à mettre en œuvre »."
+      }
      }
-    ]
+    ],
+    "fr": {
+     "title": "Négociations sur la guerre RUS-UKR"
+    }
    },
    {
     "title": "Blue Note",
@@ -317,7 +380,10 @@
         "name": "Anadolu Agency",
         "url": "https://www.aa.com.tr/en/europe/5-european-countries-join-forces-to-procure-bae-systems-combat-vehicles/4139348"
        }
-      ]
+      ],
+      "fr": {
+       "text": "La FIN, la SWE, la NOR, la LTU et les NLD achèteront conjointement plus de 430 véhicules de combat d’infanterie CV90 à BAE Systems Hägglunds, la SWE étant nation cheffe de file ; la FIN en prend 160 pour 2,835 Md€. Le ministre FIN de la Défense Häkkänen y voit la plus importante acquisition terrestre conjointe de l’OTAN ; les véhicules devraient intégrer une capacité anti-drones. L’EST avait signé la déclaration d’intention de 2025 mais s’est retirée."
+      }
      },
      {
       "date": "2026-11-24",
@@ -327,7 +393,10 @@
         "name": "President of Ukraine",
         "url": "https://www.president.gov.ua/en/news/ukrayina-nalashtovana-na-konstruktivni-vidnosini-z-ugorshino-107493"
        }
-      ]
+      ],
+      "fr": {
+       "text": "Le Premier ministre HUN Péter Magyar a rencontré Zelensky en Transcarpatie le 24 nov., un net changement de ton dans les relations bilatérales. Ils sont convenus d’une coopération sur l’énergie (livraisons de gazole à l’UKR), les liaisons ferroviaires et les points de passage frontaliers, et l’UKR a proposé du maïs après la mauvaise récolte hongroise ; Zelensky a salué le soutien HUN à l’ouverture des groupes de chapitres d’adhésion de l’UKR à l’UE et déclaré que « l’amitié avec Poutine ne mène nulle part »."
+      }
      },
      {
       "date": "2026-11-24",
@@ -337,9 +406,15 @@
         "name": "BZI",
         "url": "https://www.bzi.ro/alerta-aeriana-in-judetul-tulcea-o-drona-a-fost-detectata-in-apropierea-granitei-cu-romania-doua-avioane-f-18-au-decolat-de-la-baza-mihail-kogalniceanu-5647636"
        }
-      ]
+      ],
+      "fr": {
+       "text": "La ROU a émis une alerte RO-Alert dans le nord du județ de Tulcea le 24 nov. après la détection radar d’un drone présumé RUS dans l’espace aérien UKR près de la frontière ; deux F-18 ESP de la police du ciel de l’OTAN ont décollé de Mihail Kogălniceanu. Le MApN n’a signalé aucune violation de l’espace aérien ROU."
+      }
      }
-    ]
+    ],
+    "fr": {
+     "title": "Blue Note"
+    }
    }
   ]
  }
