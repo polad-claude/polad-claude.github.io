@@ -114,7 +114,16 @@ details.arch .day>h2{display:none}
 .bsa .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
 .bsa .bar button{font:600 14px var(--f-body);color:#fff;background:var(--navy);border:0;border-radius:6px;padding:0 14px;min-height:40px;cursor:pointer}
 .bsa .st{font:500 12px var(--f-mono);color:var(--muted)}
-body.tab-bluesa .legend,body.tab-bluesa .seg{display:none}
+body.tab-bluesa .legend,body.tab-bluesa .seg,body.tab-outlook .legend,body.tab-outlook .seg{display:none}
+.otl .intro{max-width:75ch;font-size:16px;color:var(--muted);margin:10px 0 0}
+.otl .oq{max-width:75ch;margin:26px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+.otl .oq h3{font:600 19px var(--f-head);color:var(--navy);margin:0 0 6px;text-transform:none;letter-spacing:0}
+.otl .lk{font:600 12px var(--f-mono);letter-spacing:.04em;color:var(--muted);margin:0 0 8px}
+.otl .lk b{color:var(--navy)}
+.otl h4{font:700 11.5px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.otl .oq p{margin:6px 0 0;font-size:16px;line-height:1.55}
+.otl .who{font-weight:600}
+.otl .jd{border-left:3px solid var(--navy);padding-left:12px}
 /* timeline of upcoming international events */
 .tl{margin-top:22px}
 .tl h2{font:600 15px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin:0 0 10px;display:flex;gap:10px;align-items:baseline}
@@ -129,7 +138,7 @@ body.tab-bluesa .legend,body.tab-bluesa .seg{display:none}
 .tl .ti{font-weight:600;font-size:14.5px;line-height:1.3}
 .tl .ti a{color:var(--ink);text-decoration:none}.tl .ti a:hover{text-decoration:underline}
 .tl .pl{font-size:13px;color:var(--muted)}
-body.tab-bluesa .tl{display:none}
+body.tab-bluesa .tl,body.tab-outlook .tl{display:none}
 footer p{margin:0}
 .ico{display:inline-flex;gap:3px;align-items:center;margin-right:6px;vertical-align:-2px}
 .ico .fi{width:1.35em;height:1em;border-radius:2px;box-shadow:0 0 0 1px var(--line);object-fit:cover}
@@ -178,6 +187,7 @@ footer{margin:56px 0 40px;font-size:13px;color:var(--muted);border-top:1px solid
     <button type="button" role="tab" id="t-latest" aria-selected="true" data-i="tabLatest">Latest report</button>
     <button type="button" role="tab" id="t-archive" aria-selected="false" data-i="tabArch">Archive</button>
     <button type="button" role="tab" id="t-bluesa" aria-selected="false" data-i="tabBsa">Blue</button>
+    <button type="button" role="tab" id="t-outlook" aria-selected="false" data-i="tabOtl">Outlook</button>
   </div>
   <div id="days"><p class="empty">Loading reports…</p></div>
   <footer><p data-i="unoff" style="margin-bottom:8px"></p><p data-i="footer">Open-source digest compiled each morning around 07:00 Berlin time. Quotes are in English; translations and paraphrases are flagged. Check each item through its source link before any use. Time windows: 24 h for executive statements, 72 h for think tanks, 96 h for parliaments.</p><button type="button" class="ct" id="contact" data-i="contact">Contact</button></footer>
@@ -185,11 +195,11 @@ footer{margin:56px 0 40px;font-size:13px;color:var(--muted);border-top:1px solid
 
 <script>
 {
-const S={reports:[],bsa:[],events:[],src:"all",q:"",tab:"latest",lang:"en"};
+const S={reports:[],bsa:[],otl:[],events:[],src:"all",q:"",tab:"latest",lang:"en"};
 try{const l=localStorage.getItem("polad-lang");if(l==="fr"||l==="en")S.lang=l}catch(e){}
 const T={
- en:{tagline:"Daily digest of institutional statements on European security (NATO, the EU and member states, Ukraine, the Coalition of the Willing) and of hybrid activity targeting Europe.",latestLbl:"Latest report",all:"All sources",offOnly:"Official only",tagOff:"Official statement",tagMed:"Media-reported",tagPub:"Analysis",legOff:"published on the institution's own channel",legMed:"known through press or agency reporting",legPub:"think tank or research output",tabLatest:"Latest report",tabArch:"Archive",footer:"Open-source digest compiled each morning around 07:00 Berlin time. Quotes are in English; translations and paraphrases are flagged. Check each item through its source link before any use. Time windows: 24 h for executive statements, 72 h for think tanks, 96 h for parliaments.",search:"Search in this tab: country, name, topic",items:"items",official:"official",matching:"matching",kj:"Key judgement.",cov:"Coverage:",src:"Source:",none:"No statement met the time and scope criteria for this cycle.",nomatch:"No item matches these filters in this tab.",noearlier:"No earlier report yet.",loading:"Loading reports…",fail:"The reports could not be loaded. Please reload the page.",first:"first reported",para:"paraphrase",btn:"FR",btnLbl:"Lire en français",locale:"en-GB",title:"EgerIA",sub:"Euro-Atlantic security statements",unoff:"Unofficial open-source watch, compiled automatically with Claude (AI). Not a publication of NATO, the EU or any government.",hyb:"Hybrid activity",hybSub:"incidents against NATO and EU states, last 48 h",attOff:"Officially attributed",attPat:"Fits the pattern",attUnc:"Unconfirmed",tracker:"Flagged by",inc:"incidents",legHyb:"hybrid incident, with its attribution status",upd:"Updated",tabBsa:"Blue",bsaWeek:"Week",bsaDraft:"In progress, updated daily, complete on Friday morning",bsaFinal:"Complete",bsaCopy:"Copy text",bsaCopied:"Copied",bsaLang:"The Blue is written in English.",bsaNone:"No Blue yet.",paras:"paragraphs",contact:"Contact the administrator",contactLbl:"Contact the administrator by email",tlTitle:"Upcoming international events",tlSub:"summits, ministerials and key dates",tlNow:"ongoing",tlTbc:"date to be confirmed"},
- fr:{tagline:"Synthèse quotidienne des déclarations institutionnelles sur la sécurité européenne (OTAN, UE et États membres, Ukraine, Coalition des volontaires) et des activités hybrides visant l’Europe.",latestLbl:"Dernier rapport",all:"Toutes sources",offOnly:"Officiel uniquement",tagOff:"Déclaration officielle",tagMed:"Rapporté par la presse",tagPub:"Analyse",legOff:"publiée sur le canal propre de l’institution",legMed:"connue par la presse ou une agence",legPub:"think tank ou publication de recherche",tabLatest:"Dernier rapport",tabArch:"Archives",footer:"Synthèse en sources ouvertes établie chaque matin vers 7 h (heure de Berlin). Traduction française des citations et des analyses ; la version anglaise fait foi. Traductions et paraphrases signalées. Vérifiez chaque élément via son lien source avant tout usage. Fenêtres : 24 h pour l’exécutif, 72 h pour les think tanks, 96 h pour les parlements.",search:"Rechercher dans cet onglet : pays, nom, thème",items:"éléments",official:"officiels",matching:"correspondants",kj:"Appréciation.",cov:"Couverture :",src:"Source :",none:"Aucune déclaration ne remplit les critères de temps et de périmètre pour ce cycle.",nomatch:"Aucun élément ne correspond à ces filtres dans cet onglet.",noearlier:"Pas encore de rapport antérieur.",loading:"Chargement des rapports…",fail:"Impossible de charger les rapports. Rechargez la page.",first:"première mention",para:"paraphrase",btn:"EN",btnLbl:"Read in English",locale:"fr-FR",title:"EgerIA",sub:"Déclarations sur la sécurité euro-atlantique",unoff:"Veille non officielle en sources ouvertes, compilée automatiquement avec Claude (IA). Ne constitue pas une publication de l’OTAN, de l’UE ni d’aucun gouvernement.",hyb:"Activités hybrides",hybSub:"incidents visant des États de l’OTAN et de l’UE, dernières 48 h",attOff:"Officiellement attribué",attPat:"Compatible avec le schéma",attUnc:"Non confirmé",tracker:"Signalé par",inc:"incidents",legHyb:"incident hybride, avec son statut d’attribution",upd:"Mis à jour le",tabBsa:"Blue",bsaWeek:"Semaine",bsaDraft:"En cours, mis à jour chaque jour, complet le vendredi matin",bsaFinal:"Complet",bsaCopy:"Copier le texte",bsaCopied:"Copié",bsaLang:"Le Blue est rédigé en anglais.",bsaNone:"Pas encore de Blue.",paras:"paragraphes",contact:"Contacter l’administrateur",contactLbl:"Contacter l’administrateur par e-mail",tlTitle:"Prochains événements internationaux",tlSub:"sommets, réunions ministérielles et échéances",tlNow:"en cours",tlTbc:"date à confirmer"}};
+ en:{tagline:"Daily digest of institutional statements on European security (NATO, the EU and member states, Ukraine, the Coalition of the Willing) and of hybrid activity targeting Europe.",latestLbl:"Latest report",all:"All sources",offOnly:"Official only",tagOff:"Official statement",tagMed:"Media-reported",tagPub:"Analysis",legOff:"published on the institution's own channel",legMed:"known through press or agency reporting",legPub:"think tank or research output",tabLatest:"Latest report",tabArch:"Archive",footer:"Open-source digest compiled each morning around 07:00 Berlin time. Quotes are in English; translations and paraphrases are flagged. Check each item through its source link before any use. Time windows: 24 h for executive statements, 72 h for think tanks, 96 h for parliaments.",search:"Search in this tab: country, name, topic",items:"items",official:"official",matching:"matching",kj:"Key judgement.",cov:"Coverage:",src:"Source:",none:"No statement met the time and scope criteria for this cycle.",nomatch:"No item matches these filters in this tab.",noearlier:"No earlier report yet.",loading:"Loading reports…",fail:"The reports could not be loaded. Please reload the page.",first:"first reported",para:"paraphrase",btn:"FR",btnLbl:"Lire en français",locale:"en-GB",title:"EgerIA",sub:"Euro-Atlantic security statements",unoff:"Unofficial open-source watch, compiled automatically with Claude (AI). Not a publication of NATO, the EU or any government.",hyb:"Hybrid activity",hybSub:"incidents against NATO and EU states, last 48 h",attOff:"Officially attributed",attPat:"Fits the pattern",attUnc:"Unconfirmed",tracker:"Flagged by",inc:"incidents",legHyb:"hybrid incident, with its attribution status",upd:"Updated",tabBsa:"Blue",bsaWeek:"Week",bsaDraft:"In progress, updated daily, complete on Friday morning",bsaFinal:"Complete",bsaCopy:"Copy text",bsaCopied:"Copied",bsaLang:"The Blue is written in English.",bsaNone:"No Blue yet.",paras:"paragraphs",contact:"Contact the administrator",contactLbl:"Contact the administrator by email",tlTitle:"Upcoming international events",tlSub:"summits, ministerials and key dates",tlNow:"ongoing",tlTbc:"date to be confirmed",tabOtl:"Outlook",otlSub:"What leading analysts expect, and what to watch",otlHz:"Horizon",otlLk:"Our assessment",otlAn:"What analysts say",otlDiv:"Where they differ",otlInd:"Indicators to watch",otlJd:"Our judgement",otlRev:"Last week\u2019s outlook in review",otlNone:"No outlook yet.",otlQ:"questions",otlNote:"Forward-looking assessments based on published analysis. Analysts\u2019 views are attributed; our own judgement is labelled as such. Not a forecast of certainty.",lkU:"Unlikely",lkE:"Roughly even",lkL:"Likely",lkV:"Very likely"},
+ fr:{tagline:"Synthèse quotidienne des déclarations institutionnelles sur la sécurité européenne (OTAN, UE et États membres, Ukraine, Coalition des volontaires) et des activités hybrides visant l’Europe.",latestLbl:"Dernier rapport",all:"Toutes sources",offOnly:"Officiel uniquement",tagOff:"Déclaration officielle",tagMed:"Rapporté par la presse",tagPub:"Analyse",legOff:"publiée sur le canal propre de l’institution",legMed:"connue par la presse ou une agence",legPub:"think tank ou publication de recherche",tabLatest:"Dernier rapport",tabArch:"Archives",footer:"Synthèse en sources ouvertes établie chaque matin vers 7 h (heure de Berlin). Traduction française des citations et des analyses ; la version anglaise fait foi. Traductions et paraphrases signalées. Vérifiez chaque élément via son lien source avant tout usage. Fenêtres : 24 h pour l’exécutif, 72 h pour les think tanks, 96 h pour les parlements.",search:"Rechercher dans cet onglet : pays, nom, thème",items:"éléments",official:"officiels",matching:"correspondants",kj:"Appréciation.",cov:"Couverture :",src:"Source :",none:"Aucune déclaration ne remplit les critères de temps et de périmètre pour ce cycle.",nomatch:"Aucun élément ne correspond à ces filtres dans cet onglet.",noearlier:"Pas encore de rapport antérieur.",loading:"Chargement des rapports…",fail:"Impossible de charger les rapports. Rechargez la page.",first:"première mention",para:"paraphrase",btn:"EN",btnLbl:"Read in English",locale:"fr-FR",title:"EgerIA",sub:"Déclarations sur la sécurité euro-atlantique",unoff:"Veille non officielle en sources ouvertes, compilée automatiquement avec Claude (IA). Ne constitue pas une publication de l’OTAN, de l’UE ni d’aucun gouvernement.",hyb:"Activités hybrides",hybSub:"incidents visant des États de l’OTAN et de l’UE, dernières 48 h",attOff:"Officiellement attribué",attPat:"Compatible avec le schéma",attUnc:"Non confirmé",tracker:"Signalé par",inc:"incidents",legHyb:"incident hybride, avec son statut d’attribution",upd:"Mis à jour le",tabBsa:"Blue",bsaWeek:"Semaine",bsaDraft:"En cours, mis à jour chaque jour, complet le vendredi matin",bsaFinal:"Complet",bsaCopy:"Copier le texte",bsaCopied:"Copié",bsaLang:"Le Blue est rédigé en anglais.",bsaNone:"Pas encore de Blue.",paras:"paragraphes",contact:"Contacter l’administrateur",contactLbl:"Contacter l’administrateur par e-mail",tlTitle:"Prochains événements internationaux",tlSub:"sommets, réunions ministérielles et échéances",tlNow:"en cours",tlTbc:"date à confirmer",tabOtl:"Perspectives",otlSub:"Ce qu’anticipent les meilleurs analystes, et ce qu’il faut surveiller",otlHz:"Horizon",otlLk:"Notre appréciation",otlAn:"Ce que disent les analystes",otlDiv:"Points de divergence",otlInd:"Indicateurs à surveiller",otlJd:"Notre jugement",otlRev:"Retour sur les perspectives de la semaine passée",otlNone:"Pas encore de perspectives.",otlQ:"questions",otlNote:"Appréciations prospectives fondées sur des analyses publiées. Les vues des analystes sont attribuées ; notre propre jugement est signalé comme tel. Il ne s’agit pas de certitudes.",lkU:"Peu probable",lkE:"Incertain (environ une chance sur deux)",lkL:"Probable",lkV:"Très probable"}};
 const t=k=>T[S.lang][k];
 const offW=n=>S.lang==="fr"?(n>1?"officiels":"officiel"):"official";
 const ENT={"UNITED STATES":"ÉTATS-UNIS","UKRAINE":"UKRAINE","FRANCE":"FRANCE","GERMANY":"ALLEMAGNE","UNITED KINGDOM":"ROYAUME-UNI","POLAND":"POLOGNE","RUSSIA":"RUSSIE","CHINA":"CHINE","ITALY":"ITALIE","DENMARK":"DANEMARK","FINLAND":"FINLANDE","ESTONIA":"ESTONIE","NORWAY":"NORVÈGE","SWEDEN":"SUÈDE","ICELAND":"ISLANDE","EUROPEAN UNION":"UNION EUROPÉENNE","EU":"UE","NATO":"OTAN","PARTNERS":"PARTENAIRES","COALITION OF THE WILLING":"COALITION DES VOLONTAIRES","TURKEY":"TURQUIE","TÜRKIYE":"TURQUIE","CANADA":"CANADA","NETHERLANDS":"PAYS-BAS","BELGIUM":"BELGIQUE","SPAIN":"ESPAGNE","PORTUGAL":"PORTUGAL","GREECE":"GRÈCE","ROMANIA":"ROUMANIE","BULGARIA":"BULGARIE","HUNGARY":"HONGRIE","SLOVAKIA":"SLOVAQUIE","CZECH REPUBLIC":"RÉPUBLIQUE TCHÈQUE","CZECHIA":"TCHÉQUIE","LITHUANIA":"LITUANIE","LATVIA":"LETTONIE","INDIA":"INDE","BRAZIL":"BRÉSIL","SOUTH AFRICA":"AFRIQUE DU SUD","IRAN":"IRAN","EGYPT":"ÉGYPTE","UNITED ARAB EMIRATES":"ÉMIRATS ARABES UNIS","UAE":"ÉMIRATS ARABES UNIS","ETHIOPIA":"ÉTHIOPIE","INDONESIA":"INDONÉSIE","BELARUS":"BIÉLORUSSIE","MOLDOVA":"MOLDAVIE","GEORGIA":"GÉORGIE","CROATIA":"CROATIE","SLOVENIA":"SLOVÉNIE","ALBANIA":"ALBANIE","MONTENEGRO":"MONTÉNÉGRO","NORTH MACEDONIA":"MACÉDOINE DU NORD","LUXEMBOURG":"LUXEMBOURG"};
@@ -309,8 +319,37 @@ function renderBsa(){
     if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(done,()=>{});
   }));
 }
+const LK={unlikely:"lkU",even:"lkE",likely:"lkL","very likely":"lkV"};
+function OF(o,k){return S.lang==="fr"&&o.fr&&o.fr[k]!=null?o.fr[k]:o[k]}
+function otlHtml(w,i,filtering){
+  let n=0;
+  const qs=(w.questions||[]).map(q=>{
+    const fa=S.lang==="fr"&&q.fr&&q.fr.analysts&&q.fr.analysts.length===(q.analysts||[]).length?q.fr.analysts:null;
+    const an=(q.analysts||[]).map((a,j)=>{const tx=fa?fa[j].text:a.text;const qu=fa&&fa[j].quote!=null?fa[j].quote:a.quote;
+      return `<p><span class="who">${esc(a.who)}</span>${S.lang==="fr"?" : ":": "}${esc(tx)}${qu?` ${S.lang==="fr"?`« ${esc(qu)} »`:`“${esc(qu)}”`}`:""}${a.source&&a.source.url?` <span class="src"><a href="${safe(a.source.url)}" target="_blank" rel="noopener noreferrer">${esc(a.source.name)}</a></span>`:""}</p>`}).join("");
+    const div=OF(q,"divergence"),ind=OF(q,"indicators")||[],jd=OF(q,"judgement");
+    const txt=[OF(q,"q"),an,div,ind.join(" "),jd].join(" ").toLowerCase();
+    if(S.q&&!txt.includes(S.q))return "";n++;
+    return `<div class="oq"><h3>${esc(OF(q,"q"))}</h3><p class="lk">${t("otlLk")}${S.lang==="fr"?" : ":": "}<b>${t(LK[q.likelihood]||"lkE")}</b></p>
+    ${an?`<h4>${t("otlAn")}</h4>${an}`:""}${div?`<h4>${t("otlDiv")}</h4><p>${esc(div)}</p>`:""}
+    ${ind.length?`<h4>${t("otlInd")}</h4><p>${ind.map(esc).join(" · ")}</p>`:""}${jd?`<h4>${t("otlJd")}</h4><p class="jd">${esc(jd)}</p>`:""}</div>`}).join("");
+  const rv=OF(w,"review");
+  if(filtering&&!n)return {h:"",n:0};
+  const hz=OF(w,"horizon"),intro=OF(w,"intro");
+  const body=`<section class="day"><h2>${esc(wk(w))}<small>${n} ${t("otlQ")}</small></h2>
+    <p class="st">${hz?t("otlHz")+(S.lang==="fr"?" : ":": ")+esc(hz):""}</p>${intro?`<p class="intro">${esc(intro)}</p>`:""}
+    ${rv?`<div class="oq"><h3>${t("otlRev")}</h3><p>${esc(rv)}</p></div>`:""}${qs}</section>`;
+  return {h:i===0?body:`<details class="arch"${filtering?" open":""}><summary><b>${esc(wk(w))}</b><small>${n} ${t("otlQ")}</small></summary>${body}</details>`,n};
+}
+function renderOtl(){
+  const filtering=!!S.q;let n=0;
+  const parts=S.otl.map((w,i)=>{const r=otlHtml(w,i,filtering);n+=r.n;return r.h}).join("");
+  document.getElementById("days").innerHTML=`<div class="otl"><p class="cover">${t("otlNote")}</p>${parts||`<p class="empty">${filtering?t("nomatch"):t("otlNone")}</p>`}</div>`;
+  document.getElementById("count").textContent=n+" "+t("otlQ");
+}
 function render(){
   if(S.tab==="bluesa")return renderBsa();
+  if(S.tab==="outlook")return renderOtl();
   const filtering=!!S.q||S.src!=="all";
   let n=0;
   const list=S.tab==="latest"?S.reports.slice(0,1):S.reports.slice(1);
@@ -356,7 +395,9 @@ function setTab(t){
   document.getElementById("t-latest").setAttribute("aria-selected",t==="latest");
   document.getElementById("t-archive").setAttribute("aria-selected",t==="archive");
   document.getElementById("t-bluesa").setAttribute("aria-selected",t==="bluesa");
+  document.getElementById("t-outlook").setAttribute("aria-selected",t==="outlook");
   document.body.classList.toggle("tab-bluesa",t==="bluesa");
+  document.body.classList.toggle("tab-outlook",t==="outlook");
   render();
 }
 function applyLang(){
@@ -380,6 +421,11 @@ document.getElementById("lang").addEventListener("click",()=>{
 document.getElementById("t-latest").addEventListener("click",()=>setTab("latest"));
 document.getElementById("t-archive").addEventListener("click",()=>setTab("archive"));
 document.getElementById("t-bluesa").addEventListener("click",()=>setTab("bluesa"));
+document.getElementById("t-outlook").addEventListener("click",()=>setTab("outlook"));
+fetch("data/outlook.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  S.otl=(Array.isArray(d)?d:[]).filter(w=>w&&w.weekStart).sort((a,b)=>b.weekStart.localeCompare(a.weekStart));
+  if(S.tab==="outlook")render();
+}).catch(()=>{});
 fetch("data/events.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   S.events=(Array.isArray(d)?d:[]).filter(e=>e&&e.date&&e.title).sort((a,b)=>a.date.localeCompare(b.date));renderTl();
 }).catch(()=>{});

@@ -1,0 +1,181 @@
+[
+ {
+  "weekStart": "2026-11-28",
+  "weekEnd": "2026-12-04",
+  "updatedAt": "2026-11-28T08:30:00Z",
+  "horizon": "to the end of January 2027",
+  "intro": "Trial edition. Three questions for the coming weeks, based on recent published analysis; probabilities are our own and are stated in plain terms.",
+  "fr": {
+   "horizon": "jusqu’à fin janvier 2027",
+   "intro": "Édition d’essai. Trois questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples."
+  },
+  "questions": [
+   {
+    "q": "Will a ceasefire in Ukraine take effect by the end of January 2027?",
+    "likelihood": "unlikely",
+    "analysts": [
+     {
+      "who": "ISW / Critical Threats",
+      "text": "assesses that the Kremlin is attacking the very premise of meaningful security guarantees for Ukraine while seeking to split NATO, and that the Donbas front line",
+      "quote": "does not support a ceasefire at this time",
+      "source": {
+       "name": "ISW, 23 Nov",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-23-2026"
+      }
+     },
+     {
+      "who": "ISW / Critical Threats",
+      "text": "notes that the Russian command has not formally abandoned its campaign plan against Ukraine’s fortress belt in Donetsk, despite recent setbacks.",
+      "source": {
+       "name": "ISW, 23 Nov",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-23-2026"
+      }
+     }
+    ],
+    "divergence": "Official messaging diverges more than analysis does: Washington speaks of progress and of Article 5-like guarantees, while Moscow calls any “quasi-NATO” arrangement unacceptable.",
+    "indicators": [
+     "a date and venue for the next US–Ukraine–Russia round",
+     "a Russian reply on security guarantees",
+     "European participation confirmed at the table",
+     "a pause in Russian strikes on the energy grid"
+    ],
+    "judgement": "A general ceasefire within two months is unlikely: positions on territory and guarantees remain far apart and Russia still has operational objectives. Limited, local truces or prisoner-exchange arrangements are more plausible.",
+    "fr": {
+     "q": "Un cessez-le-feu entrera-t-il en vigueur en Ukraine d’ici fin janvier 2027 ?",
+     "analysts": [
+      {
+       "text": "estime que le Kremlin s’attaque au principe même de garanties de sécurité substantielles pour l’Ukraine tout en cherchant à diviser l’OTAN, et que la ligne de front du Donbass",
+       "quote": "ne se prête pas à un cessez-le-feu à ce stade (traduit de l’anglais)"
+      },
+      {
+       "text": "relève que le commandement russe n’a pas formellement renoncé à son plan de campagne contre la « ceinture de forteresses » du Donetsk, malgré les revers récents.",
+       "quote": null
+      }
+     ],
+     "divergence": "Les discours officiels divergent davantage que les analyses : Washington évoque des progrès et des garanties de type article 5, Moscou juge inacceptable tout arrangement « quasi-OTAN ».",
+     "indicators": [
+      "une date et un lieu pour le prochain cycle États-Unis–Ukraine–Russie",
+      "une réponse russe sur les garanties de sécurité",
+      "la participation européenne confirmée à la table",
+      "une pause des frappes russes sur le réseau électrique"
+     ],
+     "judgement": "Un cessez-le-feu général d’ici deux mois est peu probable : les positions sur le territoire et les garanties restent éloignées et la Russie poursuit des objectifs opérationnels. Des trêves locales ou des accords d’échange de prisonniers sont plus plausibles."
+    }
+   },
+   {
+    "q": "Will the European Council agree the €45 billion instrument for Ukraine’s 2027 needs at its 17–18 December meeting?",
+    "likelihood": "likely",
+    "analysts": [
+     {
+      "who": "Kiel Institute (Trebesch et al.)",
+      "text": "warns that the decision alone will not close the gap:",
+      "quote": "Even with a new EU loan, Ukraine risks a major funding gap in 2027.",
+      "source": {
+       "name": "Kiel Policy Brief 222, Nov 2026",
+       "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/928db486-4c92-4737-8e25-6ef6a02e82a8-KPB_222.pdf"
+      }
+     },
+     {
+      "who": "Kiel Institute",
+      "text": "adds that the EU has become Ukraine’s last major lender, that no other donor can make up for EU shortfalls, and that payment delays are likely to persist or worsen.",
+      "source": {
+       "name": "Kiel Policy Brief 222",
+       "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/928db486-4c92-4737-8e25-6ef6a02e82a8-KPB_222.pdf"
+      }
+     }
+    ],
+    "indicators": [
+     "the position of Slovakia, Hungary and Czechia before 17 Dec",
+     "any opt-out or reduced-participation formula (Bulgaria limits itself to the non-military part)",
+     "linkage to the 2028–2034 budget talks",
+     "the first disbursement date"
+    ],
+    "judgement": "With 24 member states in favour, an agreement in some form in December is more likely than not, possibly with opt-outs. The bigger risk is timing: late disbursement would leave Kyiv short in the first quarter of 2027.",
+    "fr": {
+     "q": "Le Conseil européen des 17 et 18 décembre adoptera-t-il l’instrument de 45 Md€ pour les besoins ukrainiens de 2027 ?",
+     "analysts": [
+      {
+       "text": "avertit que la décision ne suffira pas à combler le déficit :",
+       "quote": "Même avec un nouveau prêt de l’UE, l’Ukraine risque un important déficit de financement en 2027 (traduit de l’anglais)."
+      },
+      {
+       "text": "ajoute que l’UE est devenue le dernier grand prêteur de l’Ukraine, qu’aucun autre donateur ne peut compenser ses manques et que les retards de paiement devraient persister, voire s’aggraver.",
+       "quote": null
+      }
+     ],
+     "indicators": [
+      "la position de la Slovaquie, de la Hongrie et de la Tchéquie avant le 17 décembre",
+      "une formule de non-participation ou de participation réduite (la Bulgarie se limite au volet non militaire)",
+      "le lien avec la négociation du budget 2028-2034",
+      "la date du premier décaissement"
+     ],
+     "judgement": "Avec 24 États membres favorables, un accord sous une forme ou une autre en décembre est plus probable qu’improbable, éventuellement avec des dérogations. Le risque principal tient au calendrier : un décaissement tardif laisserait Kyiv à court au premier trimestre 2027."
+    }
+   },
+   {
+    "q": "Will Russian hybrid pressure on European NATO states increase over the winter?",
+    "likelihood": "likely",
+    "analysts": [
+     {
+      "who": "IISS",
+      "text": "finds that Russia systematically exploits weaknesses in European infrastructure, recruits proxies online, and faces",
+      "quote": "a lack of coordination, credible deterrence and effective punitive measures",
+      "source": {
+       "name": "IISS report, via Militär Aktuell",
+       "url": "https://militaeraktuell.at/en/iiss-report-russia-wages-sabotage-war-against-europe/"
+      }
+     },
+     {
+      "who": "ISW / Critical Threats",
+      "text": "judges recent Kremlin nuclear rhetoric very likely part of a concerted information strategy to deter Western support, and reports unconfirmed German assessments of a possible Russian nuclear-armed satellite launch within about 60 days.",
+      "source": {
+       "name": "ISW, 23 Nov",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-23-2026"
+      }
+     },
+     {
+      "who": "ISW / Critical Threats",
+      "text": "warns that Moscow may be preparing a false-flag operation against Moldova.",
+      "source": {
+       "name": "ISW, 27 Nov",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-27-2026"
+      }
+     }
+    ],
+    "divergence": "Some critics argue that the IISS overstates the threat to justify rearmament; NATO officers quoted in the same article largely confirm its findings.",
+    "indicators": [
+     "official attributions or arrests in Poland, the Baltic states, Germany and the UK",
+     "drone incursions and GPS interference around the Baltic",
+     "incidents against firms supplying Ukraine",
+     "any European coordinated response (sanctions, expulsions)"
+    ],
+    "judgement": "A sustained or higher level of incidents is likely while Russia seeks to erode European support for Ukraine, especially around the December funding decision. A sharp, overt escalation against a NATO state remains less likely than continued deniable actions.",
+    "fr": {
+     "q": "La pression hybride russe sur les États européens de l’OTAN va-t-elle s’accroître cet hiver ?",
+     "analysts": [
+      {
+       "text": "constate que la Russie exploite systématiquement les faiblesses des infrastructures européennes, recrute des intermédiaires en ligne et se heurte à",
+       "quote": "un manque de coordination, de dissuasion crédible et de mesures punitives efficaces (traduit de l’anglais)"
+      },
+      {
+       "text": "juge la rhétorique nucléaire récente du Kremlin très probablement concertée pour dissuader le soutien occidental, et rapporte des évaluations allemandes non confirmées d’un possible lancement d’un satellite russe à charge nucléaire d’ici une soixantaine de jours.",
+       "quote": null
+      },
+      {
+       "text": "avertit que Moscou pourrait préparer une opération sous faux drapeau contre la Moldavie.",
+       "quote": null
+      }
+     ],
+     "divergence": "Certains critiques estiment que l’IISS exagère la menace pour justifier le réarmement ; des officiers de l’OTAN cités dans le même article confirment pour l’essentiel ses conclusions.",
+     "indicators": [
+      "attributions officielles ou arrestations en Pologne, dans les pays baltes, en Allemagne et au Royaume-Uni",
+      "incursions de drones et brouillages GPS autour de la Baltique",
+      "incidents visant les entreprises qui fournissent l’Ukraine",
+      "une réponse européenne coordonnée (sanctions, expulsions)"
+     ],
+     "judgement": "Un niveau d’incidents soutenu, voire accru, est probable tant que la Russie cherche à éroder le soutien européen à l’Ukraine, notamment autour de la décision de financement de décembre. Une escalade ouverte et brutale contre un État de l’OTAN reste moins probable que la poursuite d’actions déniables."
+    }
+   }
+  ]
+ }
+]
