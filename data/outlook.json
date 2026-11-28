@@ -2,7 +2,7 @@
  {
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
-  "updatedAt": "2026-11-28T08:30:00Z",
+  "updatedAt": "2026-11-28T19:20:00Z",
   "horizon": "to the end of January 2027",
   "intro": "Trial edition. Three questions for the coming weeks, based on recent published analysis; probabilities are our own and are stated in plain terms.",
   "fr": {
@@ -176,6 +176,94 @@
      "judgement": "Un niveau d’incidents soutenu, voire accru, est probable tant que la Russie cherche à éroder le soutien européen à l’Ukraine, notamment autour de la décision de financement de décembre. Une escalade ouverte et brutale contre un État de l’OTAN reste moins probable que la poursuite d’actions déniables."
     }
    }
-  ]
+  ],
+  "cohesion": {
+   "dimensions": [
+    {
+     "key": "transatlantic",
+     "name": "Transatlantic bond",
+     "status": "amber",
+     "trend": "down",
+     "text": "Trump and Rutte jointly pressed for higher spending on 25 Nov, but US Patriot deliveries to UKR remain held up and Kyiv now openly questions Washington’s neutrality as mediator.",
+     "sources": [
+      {
+       "name": "Interfax-Ukraine, 27 Nov",
+       "url": "https://en.interfax.com.ua/news/general/1243247.html"
+      },
+      {
+       "name": "Arab News, 26 Nov",
+       "url": "https://www.arabnews.com/world/trump-nato-chief-urge-russia-not-to-expand-ukraine-war-3014079"
+      }
+     ],
+     "fr": {
+      "name": "Lien transatlantique",
+      "text": "Trump et Rutte ont plaidé ensemble pour une hausse des dépenses le 25 nov., mais les livraisons américaines de Patriot à l’UKR restent bloquées et Kyiv met désormais ouvertement en doute la neutralité de Washington comme médiateur."
+     }
+    },
+    {
+     "key": "eu",
+     "name": "European unity on Ukraine",
+     "status": "amber",
+     "trend": "flat",
+     "text": "24 member states back the €45 billion instrument for 2027, but SVK, HUN and CZE blocked it on 26–27 Nov; the decision is deferred to the 17–18 Dec European Council.",
+     "sources": [
+      {
+       "name": "The Defence Briefing, 27 Nov",
+       "url": "https://warbrief.substack.com/p/the-defence-briefing-i-friday-27"
+      }
+     ],
+     "fr": {
+      "name": "Unité européenne sur l’Ukraine",
+      "text": "24 États membres soutiennent l’instrument de 45 Md€ pour 2027, mais la SVK, la HUN et la CZE l’ont bloqué les 26 et 27 nov. ; la décision est reportée au Conseil européen des 17 et 18 déc."
+     }
+    },
+    {
+     "key": "east",
+     "name": "Eastern flank solidarity",
+     "status": "green",
+     "trend": "flat",
+     "text": "The NAC answered the 20 Nov missile incursion into POL with a common statement and an AWACS deployment, and Baltic Air Policing reacted to the 27 Nov drone over LVA; allies did not, however, back POL’s idea of intercepting RUS missiles over UKR.",
+     "sources": [
+      {
+       "name": "HNGN, 23 Nov",
+       "url": "https://www.hngn.com/articles/273936/20261123/nato-sends-awacs-poland-says-russia-bears-full-responsibility.htm"
+      },
+      {
+       "name": "LSM, 27 Nov",
+       "url": "https://eng.lsm.lv/article/society/defence/27.11.2026-possible-air-threats-in-balvi-and-ludza-municipalities-are-over.a673686/"
+      },
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/ukraine-war-latest-poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine"
+      }
+     ],
+     "fr": {
+      "name": "Solidarité sur le flanc Est",
+      "text": "Le CAN a répondu à l’incursion de missiles en POL du 20 nov. par une déclaration commune et le déploiement d’un AWACS, et la police du ciel balte a réagi au drone du 27 nov. au-dessus de la LVA ; les Alliés n’ont toutefois pas soutenu l’idée polonaise d’intercepter des missiles RUS au-dessus de l’UKR."
+     }
+    },
+    {
+     "key": "effort",
+     "name": "Defence effort",
+     "status": "green",
+     "trend": "up",
+     "text": "The Bundestag adopted a €139.4 billion defence budget for 2027 on 25 Nov, and Rutte urged national parliaments to vote the budgets matching the new NATO spending commitments.",
+     "sources": [
+      {
+       "name": "Bundestag, 25 Nov",
+       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-verteidigung-1232490"
+      },
+      {
+       "name": "NATO, 23 Nov",
+       "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/address-by-the-secretary-general-to-the-npa"
+      }
+     ],
+     "fr": {
+      "name": "Effort de défense",
+      "text": "Le Bundestag a adopté le 25 nov. un budget de la défense de 139,4 Md€ pour 2027, et Rutte a exhorté les parlements nationaux à voter des budgets à la hauteur des nouveaux engagements de dépenses de l’OTAN."
+     }
+    }
+   ]
+  }
  }
 ]
