@@ -3,7 +3,7 @@
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
   "status": "draft",
-  "updatedAt": "2026-11-28T06:50:00Z",
+  "updatedAt": "2026-11-30T06:40:00Z",
   "sections": [
    {
     "title": "",
@@ -43,6 +43,23 @@
       }
      },
      {
+      "date": "2026-11-29",
+      "text": "Zelensky said on 29 Nov that Ukrainian military intelligence indicates RUS is planning new strikes on energy sites as cold weather approaches. Over the past week RUS launched more than 1,960 attack drones, 1,600 guided bombs and 8 missiles; UKR halted electricity exports on 22 Nov and restricted media coverage of infrastructure attacks by decree on 28 Nov. RUS MoD claimed 1,017 UKR drones shot down on 29 Nov and the capture of Kolomiytsi, unverified.",
+      "fr": {
+       "text": "Zelensky a indiqué le 29 nov. que le renseignement militaire ukrainien signale de nouvelles frappes russes prévues contre des sites énergétiques à l’approche du froid. Sur la semaine écoulée, la RUS a lancé plus de 1 960 drones d’attaque, 1 600 bombes guidées et 8 missiles ; l’UKR a suspendu ses exportations d’électricité le 22 nov. et limité par décret, le 28 nov., la couverture médiatique des attaques contre les infrastructures. Le MoD russe a revendiqué 1 017 drones ukrainiens abattus le 29 nov. et la prise de Kolomiytsi, sans vérification."
+      },
+      "sources": [
+       {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-attacked-ukraine-with-over-3-500-drones-bombs-missiles-in-past-week-zelensky-says/"
+       },
+       {
+        "name": "Al Jazeera (AP)",
+        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+       }
+      ]
+     },
+     {
       "date": "2026-11-27",
       "text": "Pressure on LVA is rising on two fronts. RUS MFA spokeswoman Zakharova said on 27 Nov that Riga “stands at the forefront of confrontation with Russia”, that Moscow reserves the right to “decisive retaliatory measures” over the Kulbergs government’s planned declaration on “derussification”, and that LVA would not normalise relations even after a ceasefire. Overnight on 26–27 Nov a UAV briefly entered LVA airspace near Ludza; NATO Baltic Air Policing fighters were scrambled and an interceptor drone launched. The origin was not identified; EST issued a similar air-threat alert in six southern counties the same morning, amid UKR drone strikes on the Leningrad region.",
       "sources": [
@@ -75,6 +92,36 @@
       "fr": {
        "text": "L’instrument de 45 Md€ de l’UE pour l’UKR en 2027 reste en suspens, le Conseil européen extraordinaire des 26 et 27 nov. ayant reporté la décision à décembre. Le président Costa a indiqué que 24 États membres le soutiennent, la BGR limitant sa participation au volet non militaire, tandis que la SVK, la HUN et la CZE résistent ; le chancelier Merz a menacé de suspendre les négociations sur le budget pluriannuel si tous ne contribuent pas. Prochaine étape : le Conseil européen des 17 et 18 déc."
       }
+     },
+     {
+      "date": "2026-11-30",
+      "text": "Investigators confirmed that the three objects that fell in POL on 20 Nov were RUS Kh-101 cruise missiles. Warsaw is reportedly considering a limited no-fly zone along the border, with rules sought by late Dec or early Jan; the US reaction to the incident was described by POL Defence Minister Kosiniak-Kamysz on 26 Nov as not what Poland expected.",
+      "fr": {
+       "text": "Les enquêteurs ont confirmé que les trois objets tombés en POL le 20 nov. étaient des missiles de croisière russes Kh-101. Varsovie envisagerait une zone d’exclusion aérienne limitée le long de la frontière, avec des règles visées pour fin déc. ou début janv. ; le ministre polonais de la Défense Kosiniak-Kamysz a jugé le 26 nov. que la réaction américaine à l’incident n’était pas celle que la Pologne attendait."
+      },
+      "sources": [
+       {
+        "name": "Defence24 (East Front News)",
+        "url": "https://defence24.com/east-front-news/east-front-news-122-nato-30-is-taking-shape-and-three-kh-101-missiles-struck-poland"
+       },
+       {
+        "name": "Defence24",
+        "url": "https://defence24.pl/polityka-obronna/kosiniak-kamysz-o-reakcji-usa-na-rosyjskie-rakiety-nie-taka-jakiej-bysmy-oczekiwali"
+       }
+      ]
+     },
+     {
+      "date": "2026-11-30",
+      "text": "The Pentagon is reportedly shaping a “NATO 3.0” division of labour in which POL, GER, FIN and ROU are expected to take on more responsibility, with DNK joining consultations and the Baltic states expected from 2027. No dates, cost or force commitments were published.",
+      "fr": {
+       "text": "Le Pentagone façonnerait une répartition des tâches « OTAN 3.0 » dans laquelle la POL, l’ALL, la FIN et la ROU sont appelées à assumer davantage de responsabilités, le DNK rejoignant les consultations et les pays baltes étant attendus à partir de 2027. Aucune date, aucun coût ni engagement de forces n’a été publié."
+      },
+      "sources": [
+       {
+        "name": "Defence24 (East Front News)",
+        "url": "https://defence24.com/east-front-news/east-front-news-122-nato-30-is-taking-shape-and-three-kh-101-missiles-struck-poland"
+       }
+      ]
      }
     ],
     "fr": {
