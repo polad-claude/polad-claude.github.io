@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T06:50:00Z",
+  "synthesis": "",
+  "note": "Tuesday edition. One qualifying institutional item found (Ukraine); the NATO Secretary General’s pre-ministerial press conference is scheduled for 1 December at 11:45 CET. No qualifying item found for the United States, France, Germany, the United Kingdom, the EU, Poland, China or the opposition in the window.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. No incident retained; leads on Poland, Latvia, Finland and Germany could not be confirmed by an official or reliable source in the window.",
+  "fr": {
+   "synthesis": "",
+   "note": "Édition du mardi. Un seul élément institutionnel retenu (Ukraine) ; la conférence de presse pré-ministérielle du Secrétaire général de l’OTAN est prévue le 1er décembre à 11 h 45 (CET). Aucun élément retenu pour les États-Unis, la France, l’Allemagne, le Royaume-Uni, l’UE, la Pologne, la Chine ou l’opposition dans la fenêtre.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Aucun incident retenu ; les pistes relatives à la Pologne, à la Lettonie, à la Finlande et à l’Allemagne n’ont pu être confirmées par une source officielle ou fiable dans la fenêtre."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Security guarantees and reconstruction plan discussed with EUCOM commander and EU advisers",
+    "date": "2026-11-30",
+    "quotes": [
+     {
+      "text": "Zelensky said the US and European sides confirmed concrete provisions on security guarantees and that documents are already prepared; teams are to finalise the material in the coming days and weeks for talks at the highest level between Ukraine and Washington. He also pressed for timely Patriot and NASAMS missile decisions.",
+      "label": "paraphrase, official website of the President of Ukraine",
+      "paraphrase": true
+     }
+    ],
+    "context": "Meeting with Gen. Alexus Grynkewich, Commander of US European Command (first visit to Ukraine since the full-scale invasion), and advisers to the presidents of the European Commission and the European Council. Guarantees are being considered alongside a reconstruction plan; Kyiv cited intelligence on new Russian strikes.",
+    "sourceName": "Official website of the President of Ukraine",
+    "url": "https://www.president.gov.ua/en/news/prezident-obgovoriv-z-aleksusom-grinkevichem-i-zovnishnopoli-107577",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Garanties de sécurité et plan de reconstruction examinés avec le commandant d’EUCOM et des conseillers de l’UE",
+     "context": "Rencontre avec le général Alexus Grynkewich, commandant du commandement américain pour l’Europe (première visite en Ukraine depuis l’invasion à grande échelle), et des conseillers des présidents de la Commission et du Conseil européens. Les garanties sont examinées en parallèle d’un plan de reconstruction ; Kyiv a fait état de renseignements sur de nouvelles frappes russes.",
+     "quotes": [
+      {
+       "text": "Zelensky a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité et que les documents sont déjà prêts ; les équipes doivent finaliser le matériel dans les jours et semaines à venir en vue de pourparlers au plus haut niveau entre l’Ukraine et Washington. Il a aussi demandé des décisions rapides sur les missiles Patriot et NASAMS.",
+       "label": "paraphrase, site officiel de la présidence ukrainienne"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-11-30",
   "generatedAt": "2026-11-30T06:20:00Z",
   "synthesis": "",

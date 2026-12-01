@@ -3,7 +3,7 @@
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
   "status": "draft",
-  "updatedAt": "2026-11-30T06:40:00Z",
+  "updatedAt": "2026-12-01T06:55:00Z",
   "sections": [
    {
     "title": "",
@@ -132,16 +132,20 @@
     "title": "RUS-UKR war negotiations",
     "paragraphs": [
      {
-      "date": "2026-11-27",
-      "text": "Zelensky said important meetings on security guarantees are expected in UKR next week and noted progress on prisoner exchanges and on European representation in the talks. No date, venue or list of participants has been announced, and there is no public RUS reply on the guarantees.",
+      "date": "2026-11-30",
+      "text": "Zelensky met US EUCOM commander Gen. Grynkewich and advisers of the European Commission and Council presidents in UKR on 30 Nov, his first such visit since the full-scale invasion. He said the US and European sides confirmed concrete security-guarantee provisions, with documents prepared, and that a reconstruction plan is being drafted alongside; teams are to finalise it in the coming days and weeks for top-level talks with Washington. No date for those talks and no RUS reply on the guarantees have been announced.",
       "sources": [
+       {
+        "name": "Official website of the President of Ukraine",
+        "url": "https://www.president.gov.ua/en/news/prezident-obgovoriv-z-aleksusom-grinkevichem-i-zovnishnopoli-107577"
+       },
        {
         "name": "Interfax-Ukraine",
         "url": "https://en.interfax.com.ua/news/general/1243247.html"
        }
       ],
       "fr": {
-       "text": "Zelensky a annoncé d’importantes réunions sur les garanties de sécurité en UKR la semaine prochaine et relevé des progrès sur les échanges de prisonniers et sur la représentation européenne dans les pourparlers. Aucune date, aucun lieu ni aucune liste de participants n’a été annoncé, et la RUS n’a pas répondu publiquement sur les garanties."
+       "text": "Zelensky a reçu en UKR le 30 nov. le commandant d’EUCOM, le général Grynkewich, et des conseillers des présidents de la Commission et du Conseil européens, première visite de ce type depuis l’invasion à grande échelle. Il a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité, les documents étant prêts, et qu’un plan de reconstruction est élaboré en parallèle ; les équipes doivent le finaliser dans les jours et semaines à venir en vue de pourparlers au plus haut niveau avec Washington. Aucune date n’a été annoncée pour ces pourparlers et la RUS n’a pas répondu publiquement sur les garanties."
       }
      }
     ],
