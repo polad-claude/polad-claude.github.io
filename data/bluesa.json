@@ -3,7 +3,7 @@
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
   "status": "draft",
-  "updatedAt": "2026-12-01T06:55:00Z",
+  "updatedAt": "2026-12-01T08:10:00Z",
   "sections": [
    {
     "title": "",
@@ -132,8 +132,8 @@
     "title": "RUS-UKR war negotiations",
     "paragraphs": [
      {
-      "date": "2026-11-30",
-      "text": "Zelensky met US EUCOM commander Gen. Grynkewich and advisers of the European Commission and Council presidents in UKR on 30 Nov, his first such visit since the full-scale invasion. He said the US and European sides confirmed concrete security-guarantee provisions, with documents prepared, and that a reconstruction plan is being drafted alongside; teams are to finalise it in the coming days and weeks for top-level talks with Washington. No date for those talks and no RUS reply on the guarantees have been announced.",
+      "date": "2026-12-01",
+      "text": "Zelensky met US EUCOM commander Gen. Grynkewich and advisers of the European Commission and Council presidents in UKR on 30 Nov, his first such visit since the full-scale invasion. He said the US and European sides confirmed concrete security-guarantee provisions, with documents prepared, and that a reconstruction plan is being drafted alongside; teams are to finalise it in the coming days and weeks for top-level talks with Washington. No date for those talks and no RUS reply on the guarantees have been announced. On 1 Dec US envoy Kushner said on X that the 30 Nov discussions were “very positive” and that the US and UKR are moving closer to a shared vision of postwar security, with much work remaining.",
       "sources": [
        {
         "name": "Official website of the President of Ukraine",
@@ -142,10 +142,18 @@
        {
         "name": "Interfax-Ukraine",
         "url": "https://en.interfax.com.ua/news/general/1243247.html"
+       },
+       {
+        "name": "Ukrinform",
+        "url": "https://www.ukrinform.net/rubric-polytics/4190280-us-and-ukraine-moving-toward-shared-vision-of-postwar-security-kushner.html"
+       },
+       {
+        "name": "TASS",
+        "url": "https://tass.com/world/2227213"
        }
       ],
       "fr": {
-       "text": "Zelensky a reçu en UKR le 30 nov. le commandant d’EUCOM, le général Grynkewich, et des conseillers des présidents de la Commission et du Conseil européens, première visite de ce type depuis l’invasion à grande échelle. Il a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité, les documents étant prêts, et qu’un plan de reconstruction est élaboré en parallèle ; les équipes doivent le finaliser dans les jours et semaines à venir en vue de pourparlers au plus haut niveau avec Washington. Aucune date n’a été annoncée pour ces pourparlers et la RUS n’a pas répondu publiquement sur les garanties."
+       "text": "Zelensky a reçu en UKR le 30 nov. le commandant d’EUCOM, le général Grynkewich, et des conseillers des présidents de la Commission et du Conseil européens, première visite de ce type depuis l’invasion à grande échelle. Il a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité, les documents étant prêts, et qu’un plan de reconstruction est élaboré en parallèle ; les équipes doivent le finaliser dans les jours et semaines à venir en vue de pourparlers au plus haut niveau avec Washington. Aucune date n’a été annoncée pour ces pourparlers et la RUS n’a pas répondu publiquement sur les garanties. Le 1er déc., l’envoyé américain Kushner a indiqué sur X que les discussions du 30 nov. étaient « très positives » et que les États-Unis et l’UKR se rapprochent d’une vision commune de la sécurité d’après-guerre, tout en soulignant qu’il reste beaucoup à faire."
       }
      }
     ],

@@ -3,11 +3,11 @@
   "date": "2026-12-01",
   "generatedAt": "2026-12-01T06:50:00Z",
   "synthesis": "",
-  "note": "Tuesday edition, partial coverage. Only the Ukrainian presidency’s official site yielded a dated item in the window; searches on the other Tier 1 entities, the opposition and parliaments returned nothing dated, and the Russian foreign ministry’s site could not be read (a 30 Nov article by its minister could not be opened). The NATO Secretary General’s pre-ministerial press conference is scheduled for 1 December at 11:45 CET.",
+  "note": "Tuesday edition. Two qualifying items: Ukraine (official site) and the United States (media-reported). Searches on France, Germany, the United Kingdom, Poland, the EU, China, Tier 2 states, the opposition and parliaments returned nothing dated within the window, and the Russian foreign ministry’s site could not be read (a 30 Nov article by its minister could not be opened). The NATO Secretary General’s pre-ministerial press conference is scheduled for 1 December at 11:45 CET.",
   "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. No incident retained; leads on Poland, Latvia, Finland and Germany could not be confirmed by an official or reliable source in the window.",
   "fr": {
    "synthesis": "",
-   "note": "Édition du mardi, couverture partielle. Seul le site officiel de la présidence ukrainienne a fourni un élément daté dans la fenêtre ; les recherches sur les autres entités de niveau 1, l’opposition et les parlements n’ont rien donné de daté, et le site du ministère russe des Affaires étrangères n’a pu être lu (un article du ministre daté du 30 nov. n’a pu être ouvert). La conférence de presse pré-ministérielle du Secrétaire général de l’OTAN est prévue le 1er décembre à 11 h 45 (CET).",
+   "note": "Édition du mardi. Deux éléments retenus : Ukraine (site officiel) et États-Unis (rapporté par la presse). Les recherches sur la France, l’Allemagne, le Royaume-Uni, la Pologne, l’UE, la Chine, les États de niveau 2, l’opposition et les parlements n’ont rien donné de daté dans la fenêtre, et le site du ministère russe des Affaires étrangères n’a pu être lu (un article du ministre daté du 30 nov. n’a pu être ouvert). La conférence de presse pré-ministérielle du Secrétaire général de l’OTAN est prévue le 1er décembre à 11 h 45 (CET).",
    "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Aucun incident retenu ; les pistes relatives à la Pologne, à la Lettonie, à la Finlande et à l’Allemagne n’ont pu être confirmées par une source officielle ou fiable dans la fenêtre."
   },
   "items": [
@@ -38,6 +38,47 @@
       {
        "text": "Zelensky a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité et que les documents sont déjà prêts ; les équipes doivent finaliser le matériel dans les jours et semaines à venir en vue de pourparlers au plus haut niveau entre l’Ukraine et Washington. Il a aussi demandé des décisions rapides sur les missiles Patriot et NASAMS.",
        "label": "paraphrase, site officiel de la présidence ukrainienne"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED STATES",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Jared Kushner",
+    "role": "US envoy in the Ukraine talks",
+    "topic": "US–Ukraine discussions on postwar security: positions moving closer",
+    "date": "2026-12-01",
+    "firstReported": "2026-12-01",
+    "quotes": [
+     {
+      "text": "intense and serious",
+      "label": "posted on X, as reported by Ukrinform and TASS",
+      "paraphrase": false
+     },
+     {
+      "text": "Kushner described the discussions as very positive and said the US and Ukraine are moving closer to a shared vision of a stable postwar security environment, while much work remains.",
+      "label": "paraphrase, posted on X, as reported by Ukrinform and TASS",
+      "paraphrase": true
+     }
+    ],
+    "context": "The post follows the 30 Nov meeting in Kyiv between President Zelensky, the EUCOM commander and EU advisers on security guarantees; neither outlet links that meeting to Kushner’s talks, and neither says where or with whom he spoke. No official site version was found.",
+    "sourceName": "Ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4190280-us-and-ukraine-moving-toward-shared-vision-of-postwar-security-kushner.html",
+    "fr": {
+     "role": "Envoyé américain dans les pourparlers sur l’Ukraine",
+     "topic": "Discussions États-Unis–Ukraine sur la sécurité d’après-guerre : rapprochement des positions",
+     "context": "Ce message fait suite à la rencontre du 30 nov. à Kyiv entre le président Zelensky, le commandant d’EUCOM et des conseillers de l’UE sur les garanties de sécurité ; aucun des deux médias ne relie cette rencontre aux entretiens de M. Kushner, ni ne précise où ni avec qui il s’est entretenu. Aucune version sur un site officiel n’a été trouvée.",
+     "quotes": [
+      {
+       "text": "échange intense et sérieux",
+       "label": "publié sur X, rapporté par Ukrinform et TASS ; traduit de l’anglais"
+      },
+      {
+       "text": "Kushner a qualifié les discussions de très positives et indiqué que les États-Unis et l’Ukraine se rapprochent d’une vision commune d’un environnement de sécurité stable après la guerre, tout en soulignant qu’il reste beaucoup à faire.",
+       "label": "paraphrase, publié sur X, rapporté par Ukrinform et TASS"
       }
      ]
     }
