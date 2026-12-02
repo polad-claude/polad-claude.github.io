@@ -1,5 +1,183 @@
 [
  {
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:48:00Z",
+  "synthesis": "",
+  "note": "Wednesday edition. Three qualifying items, all from official sites: Ukraine, the United Kingdom and NATO. Searches on the United States, France, Germany, Poland, the EU, China, Tier 2 states, the opposition and parliaments returned nothing dated within the window; the Russian official sites and the Ukrainian foreign ministry page could not be read. The NATO foreign ministers’ meeting is held on 2 December.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. One incident retained (Poland); other tracker leads could not be confirmed by an official or reliable source in the window.",
+  "fr": {
+   "synthesis": "",
+   "note": "Édition du mercredi. Trois éléments retenus, tous issus de sites officiels : Ukraine, Royaume-Uni et OTAN. Les recherches sur les États-Unis, la France, l’Allemagne, la Pologne, l’UE, la Chine, les États de niveau 2, l’opposition et les parlements n’ont rien donné de daté dans la fenêtre ; les sites officiels russes et la page du ministère ukrainien des Affaires étrangères n’ont pu être lus. La réunion des ministres des Affaires étrangères de l’OTAN se tient le 2 décembre.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Un incident retenu (Pologne) ; les autres pistes n’ont pu être confirmées par une source officielle ou fiable dans la fenêtre."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Evening address after large Russian strike: warning of further attacks, prisoner exchange “closer”",
+    "date": "2026-12-01",
+    "quotes": [
+     {
+      "text": "Unfortunately, there may be more Russian strikes.",
+      "label": "official English version, website of the President of Ukraine",
+      "paraphrase": false
+     },
+     {
+      "text": "The exchange is now closer.",
+      "label": "official English version, website of the President of Ukraine",
+      "paraphrase": false
+     },
+     {
+      "text": "Zelensky said Russia struck after the American delegation had left Kyiv, that Russia has prepared missiles for new attacks on cities, bridges and energy sites, and that Ukraine will respond and keep expanding its long-range strike capability.",
+      "label": "paraphrase, official website of the President of Ukraine",
+      "paraphrase": true
+     }
+    ],
+    "context": "Address published 1 Dec at 20:54 after a combined missile and drone attack with damage reported in Cherkasy, Kyiv, Kharkiv and the Dnipro region. He also said his team is in constant contact with US and European partners and preparing meetings, and that air-defence work with partners continues.",
+    "sourceName": "President of Ukraine (official website)",
+    "url": "https://www.president.gov.ua/en/news/na-zhal-mozhut-buti-she-j-inshi-rosijski-udari-rosiyani-pidg-107589",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Allocution du soir après une frappe russe de grande ampleur : avertissement sur de nouvelles attaques, échange de prisonniers « plus proche »",
+     "context": "Allocution publiée le 1er déc. à 20 h 54, après une attaque combinée de missiles et de drones ayant fait des dégâts à Tcherkassy, Kyiv, Kharkiv et dans la région de Dnipro. Il a aussi indiqué que son équipe est en contact constant avec les partenaires américains et européens et prépare des rencontres, et que le travail sur la défense aérienne avec les partenaires se poursuit.",
+     "quotes": [
+      {
+       "text": "Malheureusement, il peut y avoir d’autres frappes russes.",
+       "label": "traduit de l’anglais, version anglaise officielle du site de la présidence ukrainienne"
+      },
+      {
+       "text": "L’échange est maintenant plus proche.",
+       "label": "traduit de l’anglais, version anglaise officielle du site de la présidence ukrainienne"
+      },
+      {
+       "text": "Zelensky a déclaré que la Russie a frappé après le départ de la délégation américaine de Kyiv, qu’elle a préparé des missiles pour de nouvelles attaques contre des villes, des ponts et des sites énergétiques, et que l’Ukraine répondra et continuera d’accroître sa capacité de frappe à longue portée.",
+       "label": "paraphrase, site officiel de la présidence ukrainienne"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED KINGDOM",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Andy Burnham",
+    "role": "Prime Minister of the United Kingdom",
+    "topic": "Statement after Russian attack on Kyiv hits the British Ambassador’s residence",
+    "date": "2026-12-01",
+    "quotes": [
+     {
+      "text": "shrapnel from a reckless Russian attack on Kyiv hit the British Ambassador’s residence",
+      "label": "official statement, GOV.UK",
+      "paraphrase": false
+     },
+     {
+      "text": "They will not be cowed by this attack",
+      "label": "official statement, GOV.UK, on British diplomats in Ukraine",
+      "paraphrase": false
+     }
+    ],
+    "context": "The statement says all staff are safe and accounted for, praises British diplomats serving in Ukraine and says the UK stands with Ukrainians facing the attacks and works towards a just and lasting peace. It announces no new measure.",
+    "sourceName": "GOV.UK (Prime Minister’s Office)",
+    "url": "https://www.gov.uk/government/news/pm-statement-on-attack-on-kyiv-1-december-2026",
+    "fr": {
+     "role": "Premier ministre du Royaume-Uni",
+     "topic": "Déclaration après une attaque russe sur Kyiv ayant touché la résidence de l’ambassadeur britannique",
+     "context": "La déclaration indique que tout le personnel est sain et sauf, salue les diplomates britanniques en poste en Ukraine et affirme que le Royaume-Uni soutient les Ukrainiens visés par ces attaques et œuvre à une paix juste et durable. Elle n’annonce aucune mesure nouvelle.",
+     "quotes": [
+      {
+       "text": "des éclats d’une attaque russe irresponsable sur Kyiv ont touché la résidence de l’ambassadeur britannique",
+       "label": "traduit de l’anglais, déclaration officielle, GOV.UK"
+      },
+      {
+       "text": "Ils ne se laisseront pas intimider par cette attaque",
+       "label": "traduit de l’anglais, déclaration officielle, GOV.UK, à propos des diplomates britanniques en Ukraine"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "NATO",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Mark Rutte",
+    "role": "Secretary General of NATO",
+    "topic": "Pre-ministerial press conference: Russia’s war and hybrid campaign, ahead of the foreign ministers’ meeting",
+    "date": "2026-12-01",
+    "quotes": [
+     {
+      "text": "Ukraine is holding the front line – even pushing back in places.",
+      "label": "NATO transcript, 1 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "Putin is now sacrificing around 50,000 men a month – killed or seriously wounded.",
+      "label": "NATO transcript, 1 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "catching and convicting Russian-backed saboteurs",
+      "label": "NATO transcript, 1 Dec, on Allied responses to hybrid activity",
+      "paraphrase": false
+     }
+    ],
+    "context": "Delivered in Brussels the day before the meeting of NATO foreign ministers on 2 Dec. Rutte also said Ukraine needs more air defences and listed covert Russian actions (sabotage, cyber-attacks, arson, assassination attempts). The transcript gives no spending figures.",
+    "sourceName": "NATO (official transcript)",
+    "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general",
+    "fr": {
+     "role": "Secrétaire général de l’OTAN",
+     "topic": "Conférence de presse pré-ministérielle : guerre de la Russie et campagne hybride, avant la réunion des ministres des Affaires étrangères",
+     "context": "Prononcée à Bruxelles la veille de la réunion des ministres des Affaires étrangères de l’OTAN du 2 déc. Rutte a aussi dit que l’Ukraine a besoin de davantage de défenses aériennes et énuméré des actions russes clandestines (sabotage, cyberattaques, incendies criminels, tentatives d’assassinat). La transcription ne donne aucun chiffre de dépenses.",
+     "quotes": [
+      {
+       "text": "L’Ukraine tient la ligne de front, et repousse même l’adversaire par endroits.",
+       "label": "traduit de l’anglais, transcription de l’OTAN, 1er déc."
+      },
+      {
+       "text": "Poutine sacrifie désormais environ 50 000 hommes par mois, tués ou grièvement blessés.",
+       "label": "traduit de l’anglais, transcription de l’OTAN, 1er déc."
+      },
+      {
+       "text": "arrêter et condamner les saboteurs soutenus par la Russie",
+       "label": "traduit de l’anglais, transcription de l’OTAN, 1er déc., sur les réponses des Alliés à l’activité hybride"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": [
+   {
+    "date": "2026-12-01",
+    "country": "POLAND",
+    "attribution": "pattern",
+    "type": "Russian reconnaissance aircraft intercepted over the Baltic (no airspace violation)",
+    "summary": "Defence24 reports that two Polish fighters from Malbork intercepted a Russian Il-20 reconnaissance aircraft over international Baltic waters, about 50 km north of Ustka, on the afternoon of 1 Dec; after the intervention the aircraft flew back towards Russia. According to the minister’s post on X, it had no locator switched on and no flight plan filed and endangered civil aviation, and Polish airspace was not violated. Single source (Defence24, relaying the minister’s post); no attribution beyond the minister’s description. Defence24 notes a similar interception on 14 July.",
+    "actor": "Władysław Kosiniak-Kamysz",
+    "actorRole": "Deputy Prime Minister and Minister of National Defence",
+    "sourceName": "Defence24",
+    "url": "https://defence24.pl/sily-zbrojne/polskie-mysliwce-przechwycily-rosyjski-il-20-byl-50-km-od-ustki",
+    "quote": {
+     "text": "No violation of our airspace occurred.",
+     "label": "translated from Polish, posted on X by the minister, as reported by Defence24"
+    },
+    "fr": {
+     "type": "Avion de reconnaissance russe intercepté au-dessus de la Baltique (pas de violation de l’espace aérien)",
+     "summary": "Defence24 rapporte que deux chasseurs polonais basés à Malbork ont intercepté un avion de reconnaissance russe Il-20 au-dessus des eaux internationales de la Baltique, à environ 50 km au nord d’Ustka, dans l’après-midi du 1er déc. ; après l’intervention, l’appareil est reparti vers la Russie. Selon le message du ministre sur X, il n’avait ni balise activée ni plan de vol déposé et menaçait l’aviation civile, et l’espace aérien polonais n’a pas été violé. Source unique (Defence24, relayant le message du ministre) ; aucune attribution au-delà de la description du ministre. Defence24 note une interception similaire le 14 juillet.",
+     "actorRole": "Vice-Premier ministre et ministre de la Défense nationale",
+     "quote": {
+      "text": "Notre espace aérien n’a pas été violé.",
+      "label": "traduit du polonais, message du ministre sur X, rapporté par Defence24"
+     }
+    }
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "generatedAt": "2026-12-01T06:50:00Z",
   "synthesis": "",
