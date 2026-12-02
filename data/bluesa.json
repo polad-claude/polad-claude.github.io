@@ -3,11 +3,45 @@
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
   "status": "draft",
-  "updatedAt": "2026-12-01T08:10:00Z",
+  "updatedAt": "2026-12-02T05:48:00Z",
   "sections": [
    {
     "title": "",
     "paragraphs": [
+     {
+      "date": "2026-12-01",
+      "text": "RUS carried out a large combined strike on UKR on 1 Dec with cruise and ballistic missiles and Shahed drones, with damage reported in Cherkasy (a bridge crossing), Kyiv, Kharkiv and the Dnipro region. Zelensky said the attack came after the US delegation had left Kyiv, warned that further strikes on cities, bridges and energy sites are likely, and said UKR “will certainly respond”. Shrapnel also hit the British Ambassador’s residence in Kyiv; PM Burnham called the attack “reckless”, said all staff are safe and that British diplomats “will not be cowed”.",
+      "fr": {
+       "text": "La RUS a mené le 1er déc. une frappe combinée de grande ampleur contre l’UKR, avec des missiles de croisière et balistiques et des drones Shahed ; des dégâts ont été signalés à Tcherkassy (un pont), à Kyiv, à Kharkiv et dans la région de Dnipro. Zelensky a déclaré que l’attaque est survenue après le départ de la délégation américaine de Kyiv, a averti que de nouvelles frappes contre des villes, des ponts et des sites énergétiques sont probables et a affirmé que l’UKR « répondra certainement ». Des éclats ont aussi touché la résidence de l’ambassadeur britannique à Kyiv ; le Premier ministre Burnham a qualifié l’attaque d’« irresponsable », indiqué que tout le personnel est sain et sauf et que les diplomates britanniques « ne se laisseront pas intimider »."
+      },
+      "sources": [
+       {
+        "name": "President of Ukraine",
+        "url": "https://www.president.gov.ua/en/news/na-zhal-mozhut-buti-she-j-inshi-rosijski-udari-rosiyani-pidg-107589"
+       },
+       {
+        "name": "GOV.UK",
+        "url": "https://www.gov.uk/government/news/pm-statement-on-attack-on-kyiv-1-december-2026"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-01",
+      "text": "NATO Secretary General Rutte told the 1 Dec pre-ministerial press conference, ahead of the 2 Dec foreign ministers’ meeting, that Ukraine “is holding the front line – even pushing back in places” and that Putin is “sacrificing around 50,000 men a month – killed or seriously wounded”. On hybrid activity he said Allies are “catching and convicting Russian-backed saboteurs”. The transcript gives no spending figures.",
+      "fr": {
+       "text": "Le Secrétaire général de l’OTAN Rutte a déclaré lors de la conférence de presse pré-ministérielle du 1er déc., avant la réunion des ministres des Affaires étrangères du 2 déc., que l’Ukraine « tient la ligne de front, et repousse même l’adversaire par endroits » et que Poutine « sacrifie environ 50 000 hommes par mois, tués ou grièvement blessés ». Sur l’activité hybride, il a dit que les Alliés « arrêtent et condamnent les saboteurs soutenus par la Russie ». La transcription ne donne aucun chiffre de dépenses."
+      },
+      "sources": [
+       {
+        "name": "NATO transcript",
+        "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general"
+       },
+       {
+        "name": "NATO",
+        "url": "https://nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers"
+       }
+      ]
+     },
      {
       "date": "2026-11-27",
       "text": "Zelensky hardened his tone towards Washington. In BBC interviews published on 26–27 Nov he said “The United States cannot simply be a mediator, a neutral one”, called Putin “an aggressor and a killer” in reply to Trump’s “friend” remark at Shenzhen, and pointed to a severe shortage of Patriot and anti-ballistic interceptors as the US prioritises the Middle East. Patriot transfers still await sign-off by Secretary of War Hegseth, and Starshield restrictions continue to hamper UKR interceptions of jet-powered drones.",
@@ -133,7 +167,7 @@
     "paragraphs": [
      {
       "date": "2026-12-01",
-      "text": "Zelensky met US EUCOM commander Gen. Grynkewich and advisers of the European Commission and Council presidents in UKR on 30 Nov, his first such visit since the full-scale invasion. He said the US and European sides confirmed concrete security-guarantee provisions, with documents prepared, and that a reconstruction plan is being drafted alongside; teams are to finalise it in the coming days and weeks for top-level talks with Washington. No date for those talks and no RUS reply on the guarantees have been announced. On 1 Dec US envoy Kushner said on X that the 30 Nov discussions were “very positive” and that the US and UKR are moving closer to a shared vision of postwar security, with much work remaining.",
+      "text": "Zelensky met US EUCOM commander Gen. Grynkewich and advisers of the European Commission and Council presidents in UKR on 30 Nov, his first such visit since the full-scale invasion. He said the US and European sides confirmed concrete security-guarantee provisions, with documents prepared, and that a reconstruction plan is being drafted alongside; teams are to finalise it in the coming days and weeks for top-level talks with Washington. No date for those talks and no RUS reply on the guarantees have been announced. On 1 Dec US envoy Kushner said on X that the 30 Nov discussions were “very positive” and that the US and UKR are moving closer to a shared vision of postwar security, with much work remaining. On 1 Dec Zelensky also said a prisoner exchange “is now closer” and that his team is preparing meetings with US and European partners; no dates were given.",
       "sources": [
        {
         "name": "Official website of the President of Ukraine",
@@ -150,10 +184,14 @@
        {
         "name": "TASS",
         "url": "https://tass.com/world/2227213"
+       },
+       {
+        "name": "President of Ukraine",
+        "url": "https://www.president.gov.ua/en/news/na-zhal-mozhut-buti-she-j-inshi-rosijski-udari-rosiyani-pidg-107589"
        }
       ],
       "fr": {
-       "text": "Zelensky a reçu en UKR le 30 nov. le commandant d’EUCOM, le général Grynkewich, et des conseillers des présidents de la Commission et du Conseil européens, première visite de ce type depuis l’invasion à grande échelle. Il a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité, les documents étant prêts, et qu’un plan de reconstruction est élaboré en parallèle ; les équipes doivent le finaliser dans les jours et semaines à venir en vue de pourparlers au plus haut niveau avec Washington. Aucune date n’a été annoncée pour ces pourparlers et la RUS n’a pas répondu publiquement sur les garanties. Le 1er déc., l’envoyé américain Kushner a indiqué sur X que les discussions du 30 nov. étaient « très positives » et que les États-Unis et l’UKR se rapprochent d’une vision commune de la sécurité d’après-guerre, tout en soulignant qu’il reste beaucoup à faire."
+       "text": "Zelensky a reçu en UKR le 30 nov. le commandant d’EUCOM, le général Grynkewich, et des conseillers des présidents de la Commission et du Conseil européens, première visite de ce type depuis l’invasion à grande échelle. Il a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité, les documents étant prêts, et qu’un plan de reconstruction est élaboré en parallèle ; les équipes doivent le finaliser dans les jours et semaines à venir en vue de pourparlers au plus haut niveau avec Washington. Aucune date n’a été annoncée pour ces pourparlers et la RUS n’a pas répondu publiquement sur les garanties. Le 1er déc., l’envoyé américain Kushner a indiqué sur X que les discussions du 30 nov. étaient « très positives » et que les États-Unis et l’UKR se rapprochent d’une vision commune de la sécurité d’après-guerre, tout en soulignant qu’il reste beaucoup à faire. Le 1er déc., Zelensky a aussi indiqué qu’un échange de prisonniers est « maintenant plus proche » et que son équipe prépare des rencontres avec les partenaires américains et européens ; aucune date n’a été donnée."
       }
      }
     ],
@@ -164,6 +202,19 @@
    {
     "title": "Blue Note",
     "paragraphs": [
+     {
+      "date": "2026-12-01",
+      "text": "POL: on 1 Dec two Polish fighters from Malbork intercepted a Russian Il-20 reconnaissance aircraft over international Baltic waters, about 50 km north of Ustka. Defence Minister Kosiniak-Kamysz said on X that it had no locator active and no flight plan filed, endangered civil aviation, and that Polish airspace was not violated (as reported by Defence24). Defence24 notes a similar interception on 14 July.",
+      "fr": {
+       "text": "POL : le 1er déc., deux chasseurs polonais de Malbork ont intercepté un avion de reconnaissance russe Il-20 au-dessus des eaux internationales de la Baltique, à environ 50 km au nord d’Ustka. Le ministre de la Défense Kosiniak-Kamysz a indiqué sur X que l’appareil n’avait ni balise active ni plan de vol déposé, menaçait l’aviation civile et que l’espace aérien polonais n’a pas été violé (selon Defence24). Defence24 rappelle une interception similaire le 14 juillet."
+      },
+      "sources": [
+       {
+        "name": "Defence24",
+        "url": "https://defence24.pl/sily-zbrojne/polskie-mysliwce-przechwycily-rosyjski-il-20-byl-50-km-od-ustki"
+       }
+      ]
+     },
      {
       "date": "2026-11-27",
       "text": "ISW assessed on 27 Nov that Moscow “may be preparing a false flag operation” against MDA, after the RUS Embassy in Chisinau warned on 26 Nov of a possible “provocation”. MDA, bordering ROU, has seen repeated RUS drone incursions this autumn. ISW also links the arrest of Col. Grekhov, deputy head of the RUS Aerospace Forces, to possible scapegoating for air defence failures.",
