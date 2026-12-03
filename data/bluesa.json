@@ -3,7 +3,7 @@
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
   "status": "draft",
-  "updatedAt": "2026-12-02T05:48:00Z",
+  "updatedAt": "2026-12-03T05:45:00Z",
   "sections": [
    {
     "title": "",
@@ -26,21 +26,42 @@
       ]
      },
      {
-      "date": "2026-12-01",
-      "text": "NATO Secretary General Rutte told the 1 Dec pre-ministerial press conference, ahead of the 2 Dec foreign ministers’ meeting, that Ukraine “is holding the front line – even pushing back in places” and that Putin is “sacrificing around 50,000 men a month – killed or seriously wounded”. On hybrid activity he said Allies are “catching and convicting Russian-backed saboteurs”. The transcript gives no spending figures.",
-      "fr": {
-       "text": "Le Secrétaire général de l’OTAN Rutte a déclaré lors de la conférence de presse pré-ministérielle du 1er déc., avant la réunion des ministres des Affaires étrangères du 2 déc., que l’Ukraine « tient la ligne de front, et repousse même l’adversaire par endroits » et que Poutine « sacrifie environ 50 000 hommes par mois, tués ou grièvement blessés ». Sur l’activité hybride, il a dit que les Alliés « arrêtent et condamnent les saboteurs soutenus par la Russie ». La transcription ne donne aucun chiffre de dépenses."
-      },
+      "date": "2026-12-02",
+      "text": "NATO foreign ministers met in Brussels on 2 Dec. Rutte said all Allies agree that RUS “poses a long-term threat to Euro-Atlantic security” and that RUS “has to end this war, it has to play ball”; a NATO-UKR Council heard FM Sybiha on winter needs, and NATO’s account gives no new aid package, spending figure or formal decision. The day before, Rutte had said Putin is “sacrificing around 50,000 men a month – killed or seriously wounded”. Kremlin spokesman Peskov replied (TASS) that Moscow does not agree NATO is purely defensive and that NATO’s use of UKR requires “continuation of the special military operation”.",
       "sources": [
        {
+        "name": "NATO",
+        "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine"
+       },
+       {
         "name": "NATO transcript",
+        "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/remarks-by-nato-secretary-general-and-us-secretary-of-state"
+       },
+       {
+        "name": "NATO transcript (1 Dec)",
         "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general"
        },
        {
-        "name": "NATO",
-        "url": "https://nato.int/en/news-and-events/articles/news/2026/12/01/nato-secretary-general-previews-meeting-of-allied-foreign-ministers"
+        "name": "TASS",
+        "url": "https://tass.ru/politika/28377921"
        }
-      ]
+      ],
+      "fr": {
+       "text": "Les ministres des Affaires étrangères de l’OTAN se sont réunis à Bruxelles le 2 déc. Rutte a déclaré que tous les Alliés s’accordent à dire que la RUS « représente une menace à long terme pour la sécurité euro-atlantique » et qu’elle « doit mettre fin à cette guerre, elle doit jouer le jeu » ; un Conseil OTAN-UKR a entendu le ministre Sybiha sur les besoins hivernaux, et le compte rendu de l’OTAN ne mentionne ni nouveau paquet d’aide, ni chiffre de dépenses, ni décision formelle. La veille, Rutte avait dit que Poutine « sacrifie environ 50 000 hommes par mois, tués ou grièvement blessés ». Le porte-parole du Kremlin Peskov a répondu (TASS) que Moscou n’admet pas que l’OTAN soit purement défensive et que l’usage de l’UKR par l’OTAN exige « la poursuite de l’opération militaire spéciale »."
+      }
+     },
+     {
+      "date": "2026-12-02",
+      "text": "FRA and NLD signed a Letter of Intent on Defence Cooperation at their government consultations in Paris on 2 Dec, focused on naval interoperability, and set up a bilateral strategic dialogue on “Forward deterrence”. The joint declaration also calls for an “ambitious 22nd sanctions package” by the end of the year and restates readiness to give UKR security guarantees once hostilities end. The text names no individuals and gives no cost or timeline.",
+      "sources": [
+       {
+        "name": "Élysée",
+        "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/declaration-conjointe-government-consultations-france-netherlands"
+       }
+      ],
+      "fr": {
+       "text": "La FRA et les PAYS-BAS ont signé une lettre d’intention sur la coopération de défense lors de leurs consultations gouvernementales à Paris le 2 déc., axée sur l’interopérabilité navale, et créé un dialogue stratégique bilatéral sur la « Forward deterrence ». La déclaration commune appelle aussi à un « 22e paquet de sanctions ambitieux » d’ici la fin de l’année et réaffirme la disposition à donner à l’UKR des garanties de sécurité à la fin des hostilités. Le texte ne nomme aucune personne et ne donne ni coût ni calendrier."
+      }
      },
      {
       "date": "2026-11-27",
@@ -94,8 +115,8 @@
       ]
      },
      {
-      "date": "2026-11-27",
-      "text": "Pressure on LVA is rising on two fronts. RUS MFA spokeswoman Zakharova said on 27 Nov that Riga “stands at the forefront of confrontation with Russia”, that Moscow reserves the right to “decisive retaliatory measures” over the Kulbergs government’s planned declaration on “derussification”, and that LVA would not normalise relations even after a ceasefire. Overnight on 26–27 Nov a UAV briefly entered LVA airspace near Ludza; NATO Baltic Air Policing fighters were scrambled and an interceptor drone launched. The origin was not identified; EST issued a similar air-threat alert in six southern counties the same morning, amid UKR drone strikes on the Leningrad region.",
+      "date": "2026-12-02",
+      "text": "Pressure on LVA is rising on two fronts. RUS MFA spokeswoman Zakharova said on 27 Nov that Riga “stands at the forefront of confrontation with Russia”, that Moscow reserves the right to “decisive retaliatory measures” over the Kulbergs government’s planned declaration on “derussification”, and that LVA would not normalise relations even after a ceasefire. Overnight on 26–27 Nov a UAV briefly entered LVA airspace near Ludza; NATO Baltic Air Policing fighters were scrambled and an interceptor drone launched. The origin was not identified; EST issued a similar air-threat alert in six southern counties the same morning, amid UKR drone strikes on the Leningrad region. On 2 Dec LVA’s National Security Council decided to keep its crossings with RUS and BLR open for now, tighten border control and have the Interior Ministry prepare proposals for the Cabinet, after EST closed its land crossings with RUS following suspected sabotage against defence firms (reports give 30 Nov or 1 Dec). President Rinkēvičs said the issue could be revisited after “further hybrid attacks”.",
       "sources": [
        {
         "name": "TASS",
@@ -108,10 +129,18 @@
        {
         "name": "ERR News",
         "url": "https://news.err.ee/1610208679/potential-air-threat-alert-warning-issued-across-south-estonia"
+       },
+       {
+        "name": "LSM (2 Dec)",
+        "url": "https://eng.lsm.lv/article/economy/transport/02.12.2026-latvia-will-not-close-russian-border-for-now.a674366/"
+       },
+       {
+        "name": "jauns.lv",
+        "url": "https://jauns.lv/raksts/arzemes/740693-krievija-uzbruk-eiropai-igaunijas-arlietu-ministrs-aicina-ari-citas-valstis-slegt-robezu-ar-krieviju"
        }
       ],
       "fr": {
-       "text": "La pression sur la LVA s’accroît sur deux fronts. La porte-parole du MAE RUS Zakharova a déclaré le 27 nov. que Riga « se tient en première ligne de la confrontation avec la Russie », que Moscou se réserve le droit de prendre des « mesures de rétorsion décisives » face au projet du gouvernement Kulbergs de déclaration de « dérussification », et que la LVA ne normaliserait pas ses relations même après un cessez-le-feu. Dans la nuit du 26 au 27 nov., un drone a brièvement pénétré l’espace aérien LVA près de Ludza ; des chasseurs de la police du ciel balte de l’OTAN ont décollé et un drone intercepteur a été lancé. L’origine n’a pas été identifiée ; l’EST a émis le même matin une alerte similaire dans six comtés du sud, sur fond de frappes de drones UKR dans la région de Léningrad."
+       "text": "La pression sur la LVA s’accroît sur deux fronts. La porte-parole du MAE RUS Zakharova a déclaré le 27 nov. que Riga « se tient en première ligne de la confrontation avec la Russie », que Moscou se réserve le droit de prendre des « mesures de rétorsion décisives » face au projet du gouvernement Kulbergs de déclaration de « dérussification », et que la LVA ne normaliserait pas ses relations même après un cessez-le-feu. Dans la nuit du 26 au 27 nov., un drone a brièvement pénétré l’espace aérien LVA près de Ludza ; des chasseurs de la police du ciel balte de l’OTAN ont décollé et un drone intercepteur a été lancé. L’origine n’a pas été identifiée ; l’EST a émis le même matin une alerte similaire dans six comtés du sud, sur fond de frappes de drones UKR dans la région de Léningrad. Le 2 déc., le Conseil de sécurité nationale de la LVA a décidé de maintenir ouverts pour l’instant ses points de passage avec la RUS et la BLR, de renforcer le contrôle frontalier et de charger le ministère de l’Intérieur de préparer des propositions pour le gouvernement, après la fermeture par l’EST de ses points de passage terrestres avec la RUS à la suite de sabotages présumés contre des entreprises de défense (les sources donnent le 30 nov. ou le 1er déc.). Le président Rinkēvičs a dit que la question pourrait être réexaminée en cas de « nouvelles attaques hybrides »."
       }
      },
      {
@@ -202,6 +231,27 @@
    {
     "title": "Blue Note",
     "paragraphs": [
+     {
+      "date": "2026-12-02",
+      "text": "RUS summoned the ambassadors of ALB (NATO) and Libya on 2 Dec, protesting at the alleged use of their territory for the 22 Nov Ukrainian naval-drone attack on Benghazi; the RUS MFA said the drones were “launched from the Albanian coast”. ALB’s foreign ministry denied any involvement and said its territory was not used. Libya’s reaction was not reported.",
+      "sources": [
+       {
+        "name": "TASS",
+        "url": "https://tass.com/politics/2228369"
+       },
+       {
+        "name": "Kyiv Independent",
+        "url": "https://kyivindependent.com/russia-claims-ukraine-attacked-ships-from-albanian-ports-summons-ambassadors/"
+       },
+       {
+        "name": "RIA Novosti",
+        "url": "https://ria.ru/20261203/albanija-2135715973.html"
+       }
+      ],
+      "fr": {
+       "text": "La RUS a convoqué le 2 déc. les ambassadeurs de l’ALB (OTAN) et de Libye, protestant contre l’utilisation alléguée de leur territoire pour l’attaque ukrainienne de drones navals du 22 nov. contre Benghazi ; le MAE russe a affirmé que les drones avaient été « lancés depuis la côte albanaise ». Le ministère albanais des Affaires étrangères a nié toute implication et dit que son territoire n’avait pas été utilisé. La réaction de la Libye n’a pas été rapportée."
+      }
+     },
      {
       "date": "2026-12-01",
       "text": "POL: on 1 Dec two Polish fighters from Malbork intercepted a Russian Il-20 reconnaissance aircraft over international Baltic waters, about 50 km north of Ustka. Defence Minister Kosiniak-Kamysz said on X that it had no locator active and no flight plan filed, endangered civil aviation, and that Polish airspace was not violated (as reported by Defence24). Defence24 notes a similar interception on 14 July.",
