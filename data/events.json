@@ -106,16 +106,16 @@
   }
  },
  {
-  "date": "2027-03",
+  "date": "2027-03-09",
   "category": "conf",
-  "tbc": true,
   "title": "Paris Defence and Strategy Forum 2027",
   "place": "Paris",
   "url": "https://www.defense.gouv.fr/academ/evenements/forum-paris-defense-strategie-pdsf-0",
   "fr": {
    "title": "Forum de Paris pour la défense et la stratégie 2027",
    "place": "Paris"
-  }
+  },
+  "endDate": "2027-03-11"
  },
  {
   "date": "2027-03-18",
