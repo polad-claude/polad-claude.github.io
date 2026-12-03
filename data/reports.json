@@ -3,11 +3,11 @@
   "date": "2026-12-03",
   "generatedAt": "2026-12-03T05:45:00Z",
   "synthesis": "",
-  "note": "Thursday edition. Eight qualifying items from the United States, Ukraine, France/Netherlands, Germany, NATO, Russia and Latvia. Nothing qualifying was found for Poland, the EU institutions, China, the opposition or the other Tier 2 states; State Department pages, the Russian foreign ministry site and the Ukrainian foreign ministry page could not be read.",
+  "note": "Thursday edition. Nine qualifying items from the United States, Ukraine, France/Netherlands, Germany, NATO, Russia, Latvia and one think-tank paper (IISS). Nothing qualifying was found for Poland, the EU institutions, China, the opposition or the other Tier 2 states; State Department pages, the Russian foreign ministry site and the Ukrainian foreign ministry page could not be read.",
   "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. No incident retained; leads on drones over Sweden and Paris and on Estonia could not be confirmed by an official or reliable source in the window.",
   "fr": {
    "synthesis": "",
-   "note": "Édition du jeudi. Huit éléments retenus : États-Unis, Ukraine, France/Pays-Bas, Allemagne, OTAN, Russie et Lettonie. Rien de qualifiant n’a été trouvé pour la Pologne, les institutions de l’UE, la Chine, l’opposition et les autres États de niveau 2 ; les pages du Département d’État, le site du ministère russe des Affaires étrangères et la page du ministère ukrainien n’ont pu être lus.",
+   "note": "Édition du jeudi. Neuf éléments retenus : États-Unis, Ukraine, France/Pays-Bas, Allemagne, OTAN, Russie, Lettonie et une publication de think tank (IISS). Rien de qualifiant n’a été trouvé pour la Pologne, les institutions de l’UE, la Chine, l’opposition et les autres États de niveau 2 ; les pages du Département d’État, le site du ministère russe des Affaires étrangères et la page du ministère ukrainien n’ont pu être lus.",
    "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Aucun incident retenu ; les pistes sur des drones au-dessus de la Suède et de Paris et sur l’Estonie n’ont pu être confirmées par une source officielle ou fiable dans la fenêtre."
   },
   "items": [
@@ -322,6 +322,48 @@
       {
        "text": "Le conseil a jugé « raisonnable et proportionné » de maintenir ouverts les points de passage avec la Russie et la Biélorussie ; les contrôles seront renforcés et le ministère de l’Intérieur préparera des propositions pour le gouvernement.",
        "label": "paraphrase, rapporté par LSM"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "INTERNATIONAL INSTITUTE FOR STRATEGIC STUDIES (IISS)",
+    "tier": 1,
+    "category": "thinktank",
+    "sourceType": "publication",
+    "actor": "IISS (Ruben Stewart, Senior Fellow for Land Warfare)",
+    "role": "Research paper, December 2026",
+    "topic": "Table-top exercise on the defence of Estonia against a Russian attack in 2029",
+    "date": "2026-12-02",
+    "docType": "Research paper",
+    "quotes": [
+     {
+      "text": "Russia would fail to secure a significant proportion of Estonian territory before its offensive force was exhausted.",
+      "label": "IISS paper, executive summary (the exercise result)",
+      "paraphrase": false
+     },
+     {
+      "text": "In the exercise, Russian forces crossed the Narva River and held about 135 km² of Estonian territory after 72 hours, without taking any principal urban objective; the IISS says the results are expert judgements, not forecasts.",
+      "label": "paraphrase",
+      "paraphrase": true
+     }
+    ],
+    "context": "One-day exercise held in London on 25 September 2026, three turns of 24 hours, with a six-month warning for Estonia. The IISS concludes that Estonia can gain time but not defend every metre alone: NATO reserves were detected and struck while moving, and the outcome depends on warnings being acted on and allied cohesion. The exercise did not test a shorter warning. Publication date taken from the file name (2 Dec) and the cover (December 2026); the web page itself could not be opened.",
+    "sourceName": "IISS (research paper, PDF read in full)",
+    "url": "https://www.iiss.org/research-paper/2026/12/testing-preparedness-and-forward-defence-in-europe-a-2029-scenario/",
+    "fr": {
+     "role": "Document de recherche, décembre 2026",
+     "topic": "Exercice sur table sur la défense de l’Estonie face à une attaque russe en 2029",
+     "docType": "Document de recherche",
+     "context": "Exercice d’une journée tenu à Londres le 25 septembre 2026, trois tours de 24 h, avec six mois d’alerte pour l’Estonie. L’IISS conclut que l’Estonie peut gagner du temps mais pas défendre seule chaque mètre : les réserves de l’OTAN ont été repérées et frappées pendant leurs mouvements, et le résultat dépend de la prise en compte des alertes et de la cohésion alliée. L’exercice n’a pas testé une alerte plus courte. Date de publication tirée du nom du fichier (2 déc.) et de la couverture (décembre 2026) ; la page web n’a pu être ouverte.",
+     "quotes": [
+      {
+       "text": "La Russie échouerait à s’emparer d’une part significative du territoire estonien avant l’épuisement de sa force offensive.",
+       "label": "document de l’IISS, résumé (résultat de l’exercice) ; traduit de l’anglais"
+      },
+      {
+       "text": "Dans l’exercice, les forces russes ont franchi la Narva et tenu environ 135 km² de territoire estonien après 72 h, sans prendre aucun objectif urbain principal ; l’IISS précise que les résultats sont des jugements d’experts, non des prévisions.",
+       "label": "paraphrase"
       }
      ]
     }
