@@ -1,5 +1,335 @@
 [
  {
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:45:00Z",
+  "synthesis": "",
+  "note": "Thursday edition. Eight qualifying items from the United States, Ukraine, France/Netherlands, Germany, NATO, Russia and Latvia. Nothing qualifying was found for Poland, the EU institutions, China, the opposition or the other Tier 2 states; State Department pages, the Russian foreign ministry site and the Ukrainian foreign ministry page could not be read.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. No incident retained; leads on drones over Sweden and Paris and on Estonia could not be confirmed by an official or reliable source in the window.",
+  "fr": {
+   "synthesis": "",
+   "note": "Édition du jeudi. Huit éléments retenus : États-Unis, Ukraine, France/Pays-Bas, Allemagne, OTAN, Russie et Lettonie. Rien de qualifiant n’a été trouvé pour la Pologne, les institutions de l’UE, la Chine, l’opposition et les autres États de niveau 2 ; les pages du Département d’État, le site du ministère russe des Affaires étrangères et la page du ministère ukrainien n’ont pu être lus.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Aucun incident retenu ; les pistes sur des drones au-dessus de la Suède et de Paris et sur l’Estonie n’ont pu être confirmées par une source officielle ou fiable dans la fenêtre."
+  },
+  "items": [
+   {
+    "entity": "UNITED STATES",
+    "tier": 1,
+    "category": "parliament",
+    "sourceType": "official",
+    "actor": "Senate Committee on Foreign Relations",
+    "role": "US Senate committee (witnesses listed: Steve Witkoff, Jared Kushner)",
+    "topic": "Closed briefing “Update on Ukraine” with the US envoys",
+    "date": "2026-12-01",
+    "quotes": [
+     {
+      "text": "The committee’s page lists a closed briefing titled “Update on Ukraine” on 1 December, classified TS/SCI and not broadcast, with Steve Witkoff and Jared Kushner as witnesses.",
+      "label": "paraphrase, Senate Foreign Relations Committee website",
+      "paraphrase": true
+     }
+    ],
+    "context": "The page gives no description and no content; it shows two different start times (9:15 AM in the summary, 02:15pm in the body). What was said in the room was not confirmed by an opened source. Kushner’s own 1 Dec comments on the talks are in the previous edition.",
+    "sourceName": "US Senate Committee on Foreign Relations (official website)",
+    "url": "https://www.foreign.senate.gov/hearings/update-on-ukraine",
+    "docType": "Closed briefing",
+    "status": "Held or scheduled on 1 Dec (page does not say whether it took place)",
+    "fr": {
+     "role": "Commission sénatoriale américaine (témoins indiqués : Steve Witkoff, Jared Kushner)",
+     "topic": "Briefing à huis clos « Update on Ukraine » avec les émissaires américains",
+     "context": "La page ne donne ni description ni contenu ; elle indique deux horaires différents (9 h 15 dans le résumé, 14 h 15 dans le corps). Ce qui s’est dit en séance n’a pas été confirmé par une source ouverte. Les propos de M. Kushner du 1er déc. sur les pourparlers figurent dans l’édition précédente.",
+     "quotes": [
+      {
+       "text": "La page de la commission indique un briefing à huis clos intitulé « Update on Ukraine » le 1er décembre, classifié TS/SCI et non diffusé, avec Steve Witkoff et Jared Kushner comme témoins.",
+       "label": "paraphrase, site de la commission des Affaires étrangères du Sénat américain"
+      }
+     ],
+     "docType": "Briefing à huis clos",
+     "status": "Tenu ou programmé le 1er déc. (la page ne précise pas s’il a eu lieu)"
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Meeting in Dnipro: air defence, generators and a bill on veterans as security instructors abroad",
+    "date": "2026-12-02",
+    "quotes": [
+     {
+      "text": "Zelensky met community representatives from the Dnipro and Zaporizhzhia regions on air defence for logistics and energy sites and generators for heating and transport. A draft law would let Ukrainian servicemembers work as security instructors for partner countries after the war, which he said is in high demand.",
+      "label": "paraphrase, official website of the President of Ukraine",
+      "paraphrase": true
+     }
+    ],
+    "context": "Page published 2 Dec at 21:43. It also covers a bill giving frontline medical workers special status and extra buses for Dnipro and Zaporizhzhia; the page gives no timetable for either bill.",
+    "sourceName": "President of Ukraine (official website)",
+    "url": "https://www.president.gov.ua/en/news/prezident-obgovoriv-iz-predstavnikami-gromad-dniprovshini-ta-107629",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Réunion à Dnipro : défense aérienne, groupes électrogènes et projet de loi sur les vétérans instructeurs de sécurité à l’étranger",
+     "context": "Page publiée le 2 déc. à 21 h 43. Elle traite aussi d’un projet de loi donnant un statut spécial aux personnels médicaux de première ligne et de bus supplémentaires à Dnipro et Zaporijjia ; la page ne donne aucun calendrier pour ces textes.",
+     "quotes": [
+      {
+       "text": "Zelensky a rencontré des représentants des communautés des régions de Dnipro et de Zaporijjia sur la défense aérienne des sites logistiques et énergétiques et sur des groupes électrogènes pour le chauffage et les transports. Un projet de loi permettrait aux militaires ukrainiens de travailler comme instructeurs de sécurité pour des pays partenaires après la guerre, ce qui, selon lui, est très demandé.",
+       "label": "paraphrase, site officiel de la présidence ukrainienne"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "FRANCE / NETHERLANDS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Governments of France and the Netherlands",
+    "role": "Joint declaration, third French-Dutch government consultations, Paris",
+    "topic": "Defence cooperation letter of intent, “Forward deterrence” dialogue and call for a 22nd sanctions package",
+    "date": "2026-12-02",
+    "quotes": [
+     {
+      "text": "an ambitious 22nd sanctions package",
+      "label": "official English text, Élysée website",
+      "paraphrase": false
+     },
+     {
+      "text": "a bilateral strategic dialogue on « Forward deterrence »",
+      "label": "official English text, Élysée website",
+      "paraphrase": false
+     },
+     {
+      "text": "The declaration says the French armed forces minister and the Dutch defence minister signed a Letter of Intent on Defence Cooperation, with a focus on naval interoperability, and that both countries stand ready to provide security guarantees for Ukraine once hostilities end.",
+      "label": "paraphrase, official Élysée text",
+      "paraphrase": true
+     }
+    ],
+    "context": "The text calls for the 22nd package by the end of the year and welcomes the Council proposal on the Instrument for Coordinated Support to Ukraine. It names no individuals; the signatories are identified only by office.",
+    "sourceName": "Élysée (official website)",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/declaration-conjointe-government-consultations-france-netherlands",
+    "fr": {
+     "role": "Déclaration conjointe, troisièmes consultations gouvernementales franco-néerlandaises, Paris",
+     "topic": "Lettre d’intention sur la coopération de défense, dialogue « Forward deterrence » et appel à un 22e paquet de sanctions",
+     "context": "Le texte appelle à adopter le 22e paquet d’ici la fin de l’année et salue la proposition du Conseil sur l’instrument de soutien coordonné à l’Ukraine. Il ne nomme aucune personne ; les signataires ne sont identifiés que par leur fonction.",
+     "quotes": [
+      {
+       "text": "un 22e paquet de sanctions ambitieux",
+       "label": "traduit de l’anglais, texte anglais officiel, site de l’Élysée"
+      },
+      {
+       "text": "un dialogue stratégique bilatéral sur la « Forward deterrence »",
+       "label": "traduit de l’anglais, texte anglais officiel, site de l’Élysée"
+      },
+      {
+       "text": "La déclaration indique que le ministre français des Armées et le ministre néerlandais de la Défense ont signé une lettre d’intention sur la coopération de défense, axée sur l’interopérabilité navale, et que les deux pays se disent prêts à fournir des garanties de sécurité à l’Ukraine à la fin des hostilités.",
+       "label": "paraphrase, texte officiel de l’Élysée"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "GERMANY",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Johann Wadephul",
+    "role": "Federal Foreign Minister",
+    "topic": "Departure statements for the NATO foreign ministers’ meeting and the OSCE ministerial",
+    "date": "2026-12-02",
+    "quotes": [
+     {
+      "text": "If the war of conquest sets a precedent, the next aggressions will follow.",
+      "label": "translated from German, Federal Foreign Office website",
+      "paraphrase": false
+     },
+     {
+      "text": "NATO is our most important insurance.",
+      "label": "translated from German, Federal Foreign Office website",
+      "paraphrase": false
+     }
+    ],
+    "context": "He travelled to Brussels on 2 Dec and was due in Lugano for the OSCE Ministerial Council on Thursday; the page ties the statements to his departure and does not say where or to whom he spoke.",
+    "sourceName": "Auswärtiges Amt (official website)",
+    "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/sicherheitspolitik/2813896-2813896",
+    "fr": {
+     "role": "Ministre fédéral des Affaires étrangères",
+     "topic": "Déclarations au départ pour la réunion des ministres des Affaires étrangères de l’OTAN et le Conseil ministériel de l’OSCE",
+     "context": "Il s’est rendu à Bruxelles le 2 déc. et devait être à Lugano jeudi pour le Conseil ministériel de l’OSCE ; la page rattache ces propos à son départ et ne précise ni où ni devant qui il s’est exprimé.",
+     "quotes": [
+      {
+       "text": "Si la guerre de conquête fait école, les prochaines agressions suivront.",
+       "label": "traduit de l’allemand, site de l’Auswärtiges Amt"
+      },
+      {
+       "text": "L’OTAN est notre assurance la plus importante.",
+       "label": "traduit de l’allemand, site de l’Auswärtiges Amt"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "NATO",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Mark Rutte",
+    "role": "NATO Secretary General",
+    "topic": "Foreign ministers’ meeting: Russia a long-term threat, Ukraine winter support, European burden-sharing",
+    "date": "2026-12-02",
+    "quotes": [
+     {
+      "text": "All Allies agree that Russia poses a long-term threat to Euro-Atlantic security.",
+      "label": "NATO news article, 2 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "Russia has to end this war, it has to play ball.",
+      "label": "NATO transcript, remarks with the US Secretary of State, 2 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "Rutte said European Allies and Canada, working with the United States, are taking on more responsibility for their own security.",
+      "label": "paraphrase, NATO news article",
+      "paraphrase": true
+     }
+    ],
+    "context": "Foreign Minister Sybiha briefed the NATO-Ukraine Council. NATO’s article gives no new aid package, spending figure or formal decision; the transcript of the Rutte–Rubio remarks contains only Rutte’s words.",
+    "sourceName": "NATO (official website)",
+    "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+    "fr": {
+     "role": "Secrétaire général de l’OTAN",
+     "topic": "Réunion des ministres des Affaires étrangères : la Russie, menace de long terme ; soutien hivernal à l’Ukraine ; partage du fardeau européen",
+     "context": "Le ministre des Affaires étrangères Sybiha a informé le Conseil OTAN-Ukraine. L’article de l’OTAN ne mentionne ni nouveau paquet d’aide, ni chiffre de dépenses, ni décision formelle ; la transcription des remarques Rutte–Rubio ne contient que les propos de M. Rutte.",
+     "quotes": [
+      {
+       "text": "Tous les Alliés s’accordent à dire que la Russie représente une menace à long terme pour la sécurité euro-atlantique.",
+       "label": "traduit de l’anglais, article de l’OTAN, 2 déc."
+      },
+      {
+       "text": "La Russie doit mettre fin à cette guerre, elle doit jouer le jeu.",
+       "label": "traduit de l’anglais, transcription de l’OTAN, remarques avec le secrétaire d’État américain, 2 déc."
+      },
+      {
+       "text": "M. Rutte a indiqué que les Alliés européens et le Canada, en coopération avec les États-Unis, assument davantage de responsabilité pour leur propre sécurité.",
+       "label": "paraphrase, article de l’OTAN"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Dmitry Peskov",
+    "role": "Kremlin press secretary",
+    "topic": "Rejects Rutte’s “defensive alliance” claim; says NATO’s use of Ukraine requires continuing the military operation",
+    "date": "2026-12-02",
+    "quotes": [
+     {
+      "text": "We do not agree.",
+      "label": "translated from Russian, as reported by TASS (2 Dec, 06:07 Moscow time)",
+      "paraphrase": false
+     },
+     {
+      "text": "This requires additional measures, continuation of the special military operation.",
+      "label": "translated from Russian, as reported by TASS (2 Dec, 15:11 Moscow time)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Single source (TASS) for each remark; the first, to Life, says the bloc “was created as a product of confrontation”, the second, to Vesti, calls NATO’s use of Ukraine an anti-Russia outpost. No kremlin.ru version was found; the Euronews page on Rutte’s statement carries no Kremlin reaction.",
+    "sourceName": "TASS",
+    "url": "https://tass.ru/politika/28377921",
+    "fr": {
+     "role": "Porte-parole du Kremlin",
+     "topic": "Rejette l’affirmation de M. Rutte sur une alliance « défensive » ; juge que l’usage de l’Ukraine par l’OTAN impose de poursuivre l’opération militaire",
+     "context": "Source unique (TASS) pour chaque propos ; le premier, à Life, dit que le bloc « a été créé comme un produit de la confrontation », le second, à Vesti, qualifie l’usage de l’Ukraine par l’OTAN d’avant-poste antirusse. Aucune version kremlin.ru n’a été trouvée ; la page Euronews sur les propos de M. Rutte ne contient aucune réaction du Kremlin.",
+     "quotes": [
+      {
+       "text": "Nous ne sommes pas d’accord.",
+       "label": "traduit du russe, rapporté par TASS (2 déc., 6 h 07 heure de Moscou)"
+      },
+      {
+       "text": "Cela exige des mesures supplémentaires, la poursuite de l’opération militaire spéciale.",
+       "label": "traduit du russe, rapporté par TASS (2 déc., 15 h 11 heure de Moscou)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Ministry of Foreign Affairs of the Russian Federation",
+    "role": "Protest to the ambassadors of Albania (NATO) and Libya",
+    "topic": "Summons over alleged use of their territory for the 22 Nov Ukrainian naval-drone attack on Benghazi",
+    "date": "2026-12-02",
+    "quotes": [
+     {
+      "text": "launched from the Albanian coast",
+      "label": "as quoted by Kyiv Independent from the Russian MFA statement",
+      "paraphrase": false
+     },
+     {
+      "text": "Russia summoned Albanian Ambassador Genc Pecani and Libyan envoy Emhemed Almaghrawi and lodged a protest over Ukraine’s alleged use of their territory to attack Benghazi port and Russian ships.",
+      "label": "paraphrase, as reported by TASS",
+      "paraphrase": true
+     }
+    ],
+    "context": "Albania’s foreign ministry denied any involvement and said its territory was not used (RIA, 3 Dec; Kyiv Independent). Kyiv Independent adds that Russia also alleged NATO-member contingents in western Libya; TASS does not mention this. The official mid.ru statement appeared in search results but could not be opened.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2228369",
+    "fr": {
+     "role": "Protestation auprès des ambassadeurs d’Albanie (OTAN) et de Libye",
+     "topic": "Convocation au sujet d’une utilisation alléguée de leur territoire pour l’attaque ukrainienne de drones navals du 22 nov. contre Benghazi",
+     "context": "Le ministère albanais des Affaires étrangères a nié toute implication et dit que son territoire n’a pas été utilisé (RIA, 3 déc. ; Kyiv Independent). Kyiv Independent ajoute que la Russie a aussi évoqué des contingents de pays de l’OTAN dans l’ouest de la Libye ; TASS ne le mentionne pas. La déclaration officielle du mid.ru est apparue dans les résultats de recherche mais n’a pu être ouverte.",
+     "quotes": [
+      {
+       "text": "lancés depuis la côte albanaise",
+       "label": "traduit de l’anglais, cité par Kyiv Independent d’après la déclaration du MAE russe"
+      },
+      {
+       "text": "La Russie a convoqué l’ambassadeur d’Albanie Genc Pecani et l’émissaire libyen Emhemed Almaghrawi et déposé une protestation au sujet de l’utilisation alléguée de leur territoire par l’Ukraine pour attaquer le port de Benghazi et des navires russes.",
+       "label": "paraphrase, rapporté par TASS"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "LATVIA",
+    "tier": 2,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "National Security Council of Latvia",
+    "role": "Decision reported by the presidential spokesperson; President Edgars Rinkēvičs commented",
+    "topic": "Border with Russia stays open for now, controls tightened, after Estonia’s closure",
+    "date": "2026-12-02",
+    "quotes": [
+     {
+      "text": "The council considered keeping the Russian and Belarusian crossings open “reasonable and proportionate”; border control will be stepped up and the Interior Ministry will prepare proposals for the Cabinet.",
+      "label": "paraphrase, as reported by LSM",
+      "paraphrase": true
+     }
+    ],
+    "context": "The president said the issue could be revisited after “further hybrid attacks”. Estonia closed its crossings with Russia after suspected sabotage against defence companies; reports give the date as 30 Nov or 1 Dec. A second outlet (jauns.lv) reports the same Latvian decision.",
+    "sourceName": "LSM (Latvian public broadcaster)",
+    "url": "https://eng.lsm.lv/article/economy/transport/02.12.2026-latvia-will-not-close-russian-border-for-now.a674366/",
+    "fr": {
+     "role": "Décision rapportée par le porte-parole de la présidence ; le président Edgars Rinkēvičs a commenté",
+     "topic": "La frontière avec la Russie reste ouverte pour l’instant, contrôles renforcés, après la fermeture estonienne",
+     "context": "Le président a dit que la question pourrait être réexaminée en cas de « nouvelles attaques hybrides ». L’Estonie a fermé ses points de passage avec la Russie après des sabotages présumés contre des entreprises de défense ; les sources donnent le 30 nov. ou le 1er déc. Un second média (jauns.lv) rapporte la même décision lettone.",
+     "quotes": [
+      {
+       "text": "Le conseil a jugé « raisonnable et proportionné » de maintenir ouverts les points de passage avec la Russie et la Biélorussie ; les contrôles seront renforcés et le ministère de l’Intérieur préparera des propositions pour le gouvernement.",
+       "label": "paraphrase, rapporté par LSM"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-12-02",
   "generatedAt": "2026-12-02T05:48:00Z",
   "synthesis": "",
