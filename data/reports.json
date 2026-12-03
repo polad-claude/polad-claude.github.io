@@ -3,11 +3,11 @@
   "date": "2026-12-03",
   "generatedAt": "2026-12-03T05:45:00Z",
   "synthesis": "",
-  "note": "Thursday edition. Nine qualifying items from the United States, Ukraine, France/Netherlands, Germany, NATO, Russia, Latvia and one think-tank paper (IISS). Nothing qualifying was found for Poland, the EU institutions, China, the opposition or the other Tier 2 states; State Department pages, the Russian foreign ministry site and the Ukrainian foreign ministry page could not be read.",
+  "note": "Thursday edition. Eleven qualifying items from the United States, Ukraine, France/Netherlands, Germany, NATO, Russia, Latvia and three think-tank publications (IISS, ISW, ICDS). Nothing qualifying was found for Poland, the EU institutions, China, the opposition or the other Tier 2 states; State Department pages, the Russian foreign ministry site and the Ukrainian foreign ministry page could not be read.",
   "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. No incident retained; leads on drones over Sweden and Paris and on Estonia could not be confirmed by an official or reliable source in the window.",
   "fr": {
    "synthesis": "",
-   "note": "Édition du jeudi. Neuf éléments retenus : États-Unis, Ukraine, France/Pays-Bas, Allemagne, OTAN, Russie, Lettonie et une publication de think tank (IISS). Rien de qualifiant n’a été trouvé pour la Pologne, les institutions de l’UE, la Chine, l’opposition et les autres États de niveau 2 ; les pages du Département d’État, le site du ministère russe des Affaires étrangères et la page du ministère ukrainien n’ont pu être lus.",
+   "note": "Édition du jeudi. Onze éléments retenus : États-Unis, Ukraine, France/Pays-Bas, Allemagne, OTAN, Russie, Lettonie et trois publications de think tanks (IISS, ISW, ICDS). Rien de qualifiant n’a été trouvé pour la Pologne, les institutions de l’UE, la Chine, l’opposition et les autres États de niveau 2 ; les pages du Département d’État, le site du ministère russe des Affaires étrangères et la page du ministère ukrainien n’ont pu être lus.",
    "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Aucun incident retenu ; les pistes sur des drones au-dessus de la Suède et de Paris et sur l’Estonie n’ont pu être confirmées par une source officielle ou fiable dans la fenêtre."
   },
   "items": [
@@ -363,6 +363,90 @@
       },
       {
        "text": "Dans l’exercice, les forces russes ont franchi la Narva et tenu environ 135 km² de territoire estonien après 72 h, sans prendre aucun objectif urbain principal ; l’IISS précise que les résultats sont des jugements d’experts, non des prévisions.",
+       "label": "paraphrase"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "INSTITUTE FOR THE STUDY OF WAR (ISW)",
+    "tier": 1,
+    "category": "thinktank",
+    "sourceType": "publication",
+    "actor": "Institute for the Study of War / Critical Threats",
+    "role": "Russian Offensive Campaign Assessment, 1 December 2026",
+    "topic": "November 2026 balance on the front and Russian strategic bombing",
+    "date": "2026-12-01",
+    "docType": "Daily assessment",
+    "quotes": [
+     {
+      "text": "failed to secure any operationally significant objectives in the theater in November 2026",
+      "label": "ISW assessment, on Russian forces",
+      "paraphrase": false
+     },
+     {
+      "text": "ISW assesses that Ukraine’s intermediate-range strikes disrupted Russian air interdiction and logistics, and that Russian strategic bombing damaged Ukrainian infrastructure without degrading Ukraine’s ability to hold the front.",
+      "label": "paraphrase",
+      "paraphrase": true
+     }
+    ],
+    "context": "ISW also states that Russian casualties in November were the highest of the war so far. Single source (ISW’s own page). The page also gives a figure on the share of Russia’s 2027 military budget that is not used here because it does not match other reporting (about 35% of federal spending, not of GDP).",
+    "sourceName": "Critical Threats (AEI) / ISW",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-1-2026",
+    "fr": {
+     "role": "Évaluation de l’offensive russe, 1er décembre 2026",
+     "topic": "Bilan de novembre 2026 sur le front et bombardements stratégiques russes",
+     "docType": "Évaluation quotidienne",
+     "context": "L’ISW indique aussi que les pertes russes de novembre sont les plus élevées de la guerre à ce jour. Source unique (page de l’ISW). La page donne aussi un chiffre sur la part du budget militaire russe 2027 qui n’est pas repris ici car il ne correspond pas aux autres sources (environ 35 % des dépenses fédérales, et non du PIB).",
+     "quotes": [
+      {
+       "text": "n’a atteint aucun objectif opérationnellement significatif sur le théâtre en novembre 2026",
+       "label": "évaluation de l’ISW, sur les forces russes ; traduit de l’anglais"
+      },
+      {
+       "text": "L’ISW estime que les frappes ukrainiennes de moyenne portée ont perturbé l’interdiction aérienne et la logistique russes, et que les bombardements stratégiques russes ont endommagé les infrastructures ukrainiennes sans réduire la capacité de l’Ukraine à tenir le front.",
+       "label": "paraphrase"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "INTERNATIONAL CENTRE FOR DEFENCE AND SECURITY (ICDS)",
+    "tier": 2,
+    "category": "thinktank",
+    "sourceType": "publication",
+    "actor": "ICDS (Henrik Praks, Research Fellow)",
+    "role": "Commentary, 1 December 2026",
+    "topic": "Estonia’s border closure as a response to Russian hostile activities",
+    "date": "2026-12-01",
+    "docType": "Commentary",
+    "quotes": [
+     {
+      "text": "sends a political message that hostile Russian activities go unanswered",
+      "label": "ICDS commentary, on the border closure",
+      "paraphrase": false
+     },
+     {
+      "text": "The author cautions that the closure is unlikely in itself to significantly reduce the risk of further sabotage, and recommends that European countries reassess the conditions under which Russian nationals access the Schengen area.",
+      "label": "paraphrase",
+      "paraphrase": true
+     }
+    ],
+    "context": "The commentary reads the closure as the result of a sustained Russian campaign against Estonia and of wider Russian shadow warfare in Europe, not as a reaction to a single attack. It is the author’s view, not an Estonian government position.",
+    "sourceName": "International Centre for Defence and Security (ICDS)",
+    "url": "https://icds.ee/en/closing-estonias-border-with-russia-a-response-to-escalating-russian-hostile-activities/",
+    "fr": {
+     "role": "Commentaire, 1er décembre 2026",
+     "topic": "La fermeture de la frontière estonienne comme réponse aux activités hostiles russes",
+     "docType": "Commentaire",
+     "context": "Le commentaire lit la fermeture comme le résultat d’une campagne russe durable contre l’Estonie et d’une guerre de l’ombre plus large en Europe, et non comme la réaction à une seule attaque. C’est l’analyse de l’auteur, non une position du gouvernement estonien.",
+     "quotes": [
+      {
+       "text": "envoie un message politique : les activités hostiles russes ne restent pas sans réponse",
+       "label": "commentaire de l’ICDS, sur la fermeture de la frontière ; traduit de l’anglais"
+      },
+      {
+       "text": "L’auteur prévient que la fermeture ne réduira guère, en soi, le risque de nouveaux sabotages, et recommande aux pays européens de réexaminer les conditions d’accès des ressortissants russes à l’espace Schengen.",
        "label": "paraphrase"
       }
      ]
