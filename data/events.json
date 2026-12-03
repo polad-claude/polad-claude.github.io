@@ -35,6 +35,18 @@
   }
  },
  {
+  "date": "2026-12-04",
+  "endDate": "2026-12-05",
+  "category": "conf",
+  "title": "Reagan National Defense Forum",
+  "place": "Simi Valley",
+  "url": "https://www.reaganfoundation.org/reagan-institute/programs/reagan-national-defense-forum/",
+  "fr": {
+   "title": "Reagan National Defense Forum",
+   "place": "Simi Valley"
+  }
+ },
+ {
   "date": "2026-12-14",
   "category": "eu",
   "title": "EU Foreign Affairs Council",
@@ -150,6 +162,30 @@
   "fr": {
    "title": "Conseil européen",
    "place": "Bruxelles"
+  }
+ },
+ {
+  "date": "2027-07-18",
+  "endDate": "2027-07-20",
+  "category": "conf",
+  "title": "Aspen Security Forum 2027",
+  "place": "Aspen",
+  "url": "https://www.aspeninstitute.org/events/2027-aspen-security-forum/",
+  "fr": {
+   "title": "Aspen Security Forum 2027",
+   "place": "Aspen"
+  }
+ },
+ {
+  "date": "2027-09-27",
+  "endDate": "2027-09-28",
+  "category": "conf",
+  "title": "Warsaw Security Forum 2027",
+  "place": "Warsaw",
+  "url": "https://warsawsecurityforum.org",
+  "fr": {
+   "title": "Warsaw Security Forum 2027",
+   "place": "Varsovie"
   }
  }
 ]
