@@ -81,6 +81,18 @@
   }
  },
  {
+  "date": "2027-01-28",
+  "endDate": "2027-01-29",
+  "category": "conf",
+  "title": "Ukraine Recovery Conference 2027",
+  "place": "Tallinn",
+  "url": "https://www.kmu.gov.ua/en/news/ukraina-ta-estoniia-hotuiut-uchast-hromad-i-rehioniv-u-konferentsii-z-vidnovlennia-urc-2027",
+  "fr": {
+   "title": "Conférence sur le relèvement de l’Ukraine 2027",
+   "place": "Tallinn"
+  }
+ },
+ {
   "date": "2027-02-12",
   "endDate": "2027-02-14",
   "category": "conf",
@@ -91,6 +103,18 @@
   "fr": {
    "title": "Conférence de Munich sur la sécurité",
    "place": "Munich"
+  }
+ },
+ {
+  "date": "2027-03",
+  "category": "conf",
+  "tbc": true,
+  "title": "Paris Defence and Strategy Forum 2027",
+  "place": "Paris",
+  "url": "https://www.defense.gouv.fr/academ/evenements/forum-paris-defense-strategie-pdsf-0",
+  "fr": {
+   "title": "Forum de Paris pour la défense et la stratégie 2027",
+   "place": "Paris"
   }
  },
  {
