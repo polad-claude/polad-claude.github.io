@@ -1,5 +1,204 @@
 [
  {
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:30:00Z",
+  "synthesis": "",
+  "note": "Friday edition. Five qualifying items: Ukraine, Russia (two), the French, German and UK national security advisors in Washington, and one think-tank publication (ISW). Nothing qualifying was found for the US, Poland, the EU institutions, China, parliaments or the other Tier 2 states; opposition coverage is incomplete because several searches could not be run; the State Department, War Department and Ukrainian foreign ministry pages could not be read.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. No incident retained; leads on drone sightings in Sweden and Paris and on a disinformation case in Ireland could not be confirmed by an official or reliable source within the window.",
+  "fr": {
+   "synthesis": "",
+   "note": "Édition du vendredi. Cinq éléments retenus : Ukraine, Russie (deux), les conseillers à la sécurité nationale français, allemand et britannique à Washington, et une publication de think tank (ISW). Rien de qualifiant n’a été trouvé pour les États-Unis, la Pologne, les institutions de l’UE, la Chine, les parlements et les autres États de niveau 2 ; la couverture de l’opposition est incomplète, plusieurs recherches n’ayant pu être menées ; les pages du Département d’État, du Département de la Guerre et du ministère ukrainien des Affaires étrangères n’ont pu être lues.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Aucun incident retenu ; les pistes sur des survols de drones en Suède et à Paris et sur un cas de désinformation en Irlande n’ont pu être confirmées par une source officielle ou fiable dans la fenêtre."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Evening address: still waiting for the Pentagon’s sign-off on anti-ballistic interceptors; more F-16s and Gripens; call for new US sanctions",
+    "date": "2026-12-03",
+    "quotes": [
+     {
+      "text": "we are still waiting for the Pentagon’s sign-off on anti-ballistic interceptors",
+      "label": "address, president.gov.ua (3 Dec, 19:46 Kyiv)",
+      "paraphrase": false
+     },
+     {
+      "text": "He thanked the UK and Canada for new sanctions on Russian missile production and communications and called for new, strong US sanctions; he said the F-16s are shooting down jet-powered Shaheds and that work with Sweden is being accelerated so that Gripens arrive sooner.",
+      "label": "paraphrase",
+      "paraphrase": true
+     }
+    ],
+    "context": "Some packages discussed with partners have not been delivered, he said, and he urged faster defence deliveries. He also reported visits to troops in the Zaporizhzhia and Dnipro regions and a claim by the Airborne Assault Forces of 37 settlements and 875 km² liberated; that claim is the President’s own and was not independently verified here. Ukrinform (3 Dec, 21:00) carries the same sentence on the Pentagon.",
+    "sourceName": "Official website of the President of Ukraine (confirmed by Ukrinform)",
+    "url": "https://www.president.gov.ua/en/news/na-zhal-mi-dosi-chekayemo-pidpisu-pentagonu-shodo-perehoplyu-107637",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Adresse du soir : l’Ukraine attend toujours l’aval du Pentagone pour les intercepteurs antibalistiques ; davantage de F-16 et de Gripen ; appel à de nouvelles sanctions américaines",
+     "context": "Certains paquets discutés avec les partenaires n’ont pas été livrés, dit-il, et il demande d’accélérer les livraisons de défense. Il a aussi fait état de visites auprès des troupes dans les régions de Zaporijjia et de Dnipro et d’une affirmation des Forces d’assaut aéroportées : 37 localités et 875 km² libérés ; cette affirmation est celle du Président et n’a pas été vérifiée de façon indépendante ici. Ukrinform (3 déc., 21 h 00) reprend la même phrase sur le Pentagone.",
+     "quotes": [
+      {
+       "text": "nous attendons toujours l’aval du Pentagone pour les intercepteurs antibalistiques",
+       "label": "adresse, president.gov.ua (3 déc., 19 h 46 heure de Kyiv)"
+      },
+      {
+       "text": "Il a remercié le Royaume-Uni et le Canada pour de nouvelles sanctions visant la production de missiles et les communications russes et réclamé de nouvelles sanctions américaines fortes ; il dit que les F-16 abattent des Shahed à réaction et que le travail avec la Suède est accéléré pour que les Gripen arrivent plus tôt.",
+       "label": "paraphrase"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Dmitry Peskov",
+    "role": "Kremlin press secretary",
+    "topic": "Calls a possible Polish decision to help shoot down missiles over Ukraine a “confrontational” step",
+    "date": "2026-12-03",
+    "quotes": [
+     {
+      "text": "a very confrontational step, a confrontational decision",
+      "label": "translated from Russian, as reported by TASS (3 Dec, 10:24 Moscow time)",
+      "paraphrase": false
+     },
+     {
+      "text": "Per TASS, he added that such a move would lead Russia to symmetric actions and that Russian forces closely follow cases of European airspace being used for Ukrainian drone flights.",
+      "label": "paraphrase",
+      "paraphrase": true
+     }
+    ],
+    "context": "Single source (TASS) for Peskov’s remarks; no kremlin.ru version was found. Background read in two Polish outlets: on 2 Dec in Brussels, Secretary of State Rubio told reporters he saw no reason for controversy and that a shoot-down over Ukraine would need agreement with Ukraine; Foreign Minister Sikorski said shooting down drones or missiles over Ukraine is a Ukrainian proposal that must be analysed first. No Polish decision was reported.",
+    "sourceName": "TASS (background: Defence24, RMF24)",
+    "url": "https://tass.ru/politika/28380675",
+    "fr": {
+     "role": "Porte-parole du Kremlin",
+     "topic": "Qualifie de « conflictuelle » une éventuelle décision polonaise d’aider à abattre des missiles au-dessus de l’Ukraine",
+     "context": "Source unique (TASS) pour les propos de M. Peskov ; aucune version kremlin.ru n’a été trouvée. Contexte lu dans deux médias polonais : le 2 déc. à Bruxelles, le secrétaire d’État Rubio a dit à la presse ne voir aucune raison de polémique et qu’un tir au-dessus de l’Ukraine devrait être convenu avec l’Ukraine ; le ministre des Affaires étrangères Sikorski a dit que l’abattage de drones ou de missiles au-dessus de l’Ukraine est une proposition ukrainienne à analyser d’abord. Aucune décision polonaise n’a été rapportée.",
+     "quotes": [
+      {
+       "text": "une mesure très conflictuelle, une décision conflictuelle",
+       "label": "traduit du russe, rapporté par TASS (3 déc., 10 h 24 heure de Moscou)"
+      },
+      {
+       "text": "Selon TASS, il ajoute qu’une telle mesure conduirait la Russie à des actions symétriques et que les militaires russes suivent de près les cas d’utilisation de l’espace aérien européen pour des vols de drones ukrainiens.",
+       "label": "paraphrase"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Sergey Lavrov and Maria Zakharova (Russian Ministry of Foreign Affairs)",
+    "role": "Foreign Minister; Foreign Ministry spokeswoman",
+    "topic": "Say a published transcript of an alleged 16 Oct Macron–Burnham call is authentic; France and the UK reportedly call it fake",
+    "date": "2026-12-03",
+    "quotes": [
+     {
+      "text": "we have every reason to believe that it is authentic",
+      "label": "Lavrov, TASS English wording (3 Dec)",
+      "paraphrase": false
+     },
+     {
+      "text": "Zakharova said the statements attributed to the two leaders would not go unanswered and that Lavrov would give a detailed official comment; she called it only the start of Russia’s reaction.",
+      "label": "paraphrase, TASS (3 Dec, 15:41 Moscow time)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Authenticity is not established by any source read. TASS says a transcript circulating on German, French and Polish websites covers prolonging the conflict, blockading Russia and seizing Kaliningrad and Crimea (the contents are reported through the Russian military correspondent Kots). TASS also reports that Macron’s office called the publications false and “Russian propaganda”, that the French Foreign Ministry rejected them (citing Le Parisien) and that the UK Prime Minister’s office, named by TASS as Andy Burnham, called them false. All of this is Russian state media; no French or UK official page and no Western outlet carrying the denials could be read in this run. Treat all claims as unverified.",
+    "sourceName": "TASS (English and Russian editions)",
+    "url": "https://tass.com/politics/2229269",
+    "fr": {
+     "role": "Ministre des Affaires étrangères ; porte-parole du ministère des Affaires étrangères",
+     "topic": "Affirment qu’une transcription publiée d’un appel présumé Macron–Burnham du 16 oct. est authentique ; la France et le Royaume-Uni la qualifieraient de fausse",
+     "context": "L’authenticité n’est établie par aucune source lue. Selon TASS, une transcription circule sur des sites allemands, français et polonais ; elle évoque la prolongation du conflit, un blocus de la Russie et la saisie de Kaliningrad et de la Crimée (contenu rapporté par le correspondant militaire russe Kots). TASS rapporte aussi que le cabinet de M. Macron a jugé les publications fausses et relevant de la « propagande russe », que le ministère français des Affaires étrangères les a rejetées (citant Le Parisien) et que le cabinet du Premier ministre britannique, que TASS nomme Andy Burnham, les a jugées fausses. Tout cela vient des médias d’État russes ; aucune page officielle française ou britannique ni aucun média occidental portant ces démentis n’a pu être lu dans ce passage. Toutes les affirmations sont à tenir pour non vérifiées.",
+     "quotes": [
+      {
+       "text": "nous avons toutes les raisons de croire qu’elle est authentique",
+       "label": "M. Lavrov, formulation de TASS en anglais (3 déc.)"
+      },
+      {
+       "text": "Mme Zakharova dit que les propos attribués aux deux dirigeants ne resteront pas sans réponse et que M. Lavrov fera un commentaire officiel détaillé ; elle parle d’un simple début de la réaction russe.",
+       "label": "paraphrase, TASS (3 déc., 15 h 41 heure de Moscou)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "FRANCE / GERMANY / UNITED KINGDOM",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "National security advisors of France, Germany and the United Kingdom",
+    "role": "Advisors to heads of government (names not given in the source read)",
+    "topic": "In Washington for talks on Ukraine and European–Russian security architecture, with envoys Kushner and Witkoff and Secretary of State Rubio",
+    "date": "2026-12-03",
+    "quotes": [
+     {
+      "text": "Per Axios, the three advisors were to meet envoys Jared Kushner and Steve Witkoff and several members of Congress on Thursday 3 Dec and Secretary of State and National Security Advisor Marco Rubio on Friday 4 Dec.",
+      "label": "paraphrase, Ukrinform citing Axios (3 Dec, 21:37)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Single source: Ukrinform relaying an Axios report (journalist Barak Ravid, three unnamed sources); the Axios page itself was not read and no official readout was found. The topics are given as Ukraine and “the security architecture governing relations between Europe and Russia”. Nothing is reported on outcomes.",
+    "sourceName": "Ukrinform (citing Axios)",
+    "url": "https://www.ukrinform.net/rubric-polytics/4191510-national-security-advisors-from-three-european-countries-arrive-in-us-for-ukraine-talks-axios.html",
+    "fr": {
+     "role": "Conseillers des chefs de gouvernement (noms non donnés dans la source lue)",
+     "topic": "À Washington pour des entretiens sur l’Ukraine et l’architecture de sécurité entre l’Europe et la Russie, avec les émissaires Kushner et Witkoff et le secrétaire d’État Rubio",
+     "context": "Source unique : Ukrinform reprend un article d’Axios (journaliste Barak Ravid, trois sources anonymes) ; la page d’Axios n’a pas été lue et aucun compte rendu officiel n’a été trouvé. Les sujets sont donnés comme l’Ukraine et « l’architecture de sécurité régissant les relations entre l’Europe et la Russie ». Aucun résultat n’est rapporté.",
+     "quotes": [
+      {
+       "text": "Selon Axios, les trois conseillers devaient rencontrer les émissaires Jared Kushner et Steve Witkoff et plusieurs parlementaires jeudi 3 déc., puis le secrétaire d’État et conseiller à la sécurité nationale Marco Rubio vendredi 4 déc.",
+       "label": "paraphrase, Ukrinform citant Axios (3 déc., 21 h 37)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "INSTITUTE FOR THE STUDY OF WAR (ISW)",
+    "tier": 1,
+    "category": "thinktank",
+    "sourceType": "publication",
+    "actor": "Institute for the Study of War / Critical Threats",
+    "role": "Daily assessment, 2 December 2026",
+    "docType": "Daily assessment",
+    "topic": "Kremlin accepts the risk of its strikes endangering foreign diplomatic missions; first EU flag-verification boarding of a suspected shadow-fleet tanker",
+    "date": "2026-12-02",
+    "quotes": [
+     {
+      "text": "ISW says the Kremlin has publicly accepted the risk of its long-range strikes endangering foreign diplomatic missions and assesses this is likely meant to push foreign officials to leave Ukraine; it reports that EUNAVFOR Somalia carried out its first flag-verification boarding of a suspected Russian shadow-fleet tanker in the Arabian Sea on 1 Dec.",
+      "label": "paraphrase, ISW assessment as of 2 Dec, 6:45 PM ET",
+      "paraphrase": true
+     }
+    ],
+    "context": "Daily assessment of the war; included for two findings distinct from the 1 Dec edition already reported. The judgement on Moscow’s intent is ISW’s own assessment, not an official statement. The page was read once, in full; the boarding and the Zakharova remarks it cites were not checked against another source.",
+    "sourceName": "Institute for the Study of War / Critical Threats",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-2-2026",
+    "fr": {
+     "role": "Évaluation quotidienne, 2 décembre 2026",
+     "docType": "Évaluation quotidienne",
+     "topic": "Le Kremlin accepte le risque que ses frappes mettent en danger des missions diplomatiques étrangères ; première visite de vérification de pavillon de l’UE sur un pétrolier suspecté de la flotte fantôme",
+     "context": "Évaluation quotidienne de la guerre ; retenue pour deux constats distincts de l’édition du 1er déc. déjà rapportée. Le jugement sur l’intention de Moscou est l’évaluation propre de l’ISW, pas une déclaration officielle. La page a été lue une fois, en entier ; la visite à bord et les propos de Mme Zakharova qu’elle cite n’ont pas été recoupés avec une autre source.",
+     "quotes": [
+      {
+       "text": "L’ISW dit que le Kremlin a publiquement accepté le risque que ses frappes à longue portée mettent en danger des missions diplomatiques étrangères et estime que cela vise probablement à pousser les responsables étrangers à quitter l’Ukraine ; il rapporte qu’EUNAVFOR Somalie a mené le 1er déc. sa première visite de vérification de pavillon d’un pétrolier russe de la flotte fantôme présumé, en mer d’Arabie.",
+       "label": "paraphrase, évaluation de l’ISW arrêtée le 2 déc., 18 h 45 (heure de l’Est)"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-12-03",
   "generatedAt": "2026-12-03T05:45:00Z",
   "synthesis": "",
