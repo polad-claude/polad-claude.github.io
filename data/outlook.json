@@ -2,12 +2,12 @@
  {
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
-  "updatedAt": "2026-11-28T19:20:00Z",
+  "updatedAt": "2026-12-04T06:32:54Z",
   "horizon": "to the end of January 2027",
-  "intro": "Trial edition. Three questions for the coming weeks, based on recent published analysis; probabilities are our own and are stated in plain terms.",
+  "intro": "Friday update of the trial edition. Three questions for the coming weeks, based on recent published analysis; likelihoods are our own and are stated in plain terms.",
   "fr": {
    "horizon": "jusqu’à fin janvier 2027",
-   "intro": "Édition d’essai. Trois questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples."
+   "intro": "Mise à jour du vendredi de l’édition d’essai. Trois questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples."
   },
   "questions": [
    {
@@ -24,22 +24,32 @@
       }
      },
      {
-      "who": "ISW / Critical Threats",
-      "text": "notes that the Russian command has not formally abandoned its campaign plan against Ukraine’s fortress belt in Donetsk, despite recent setbacks.",
+      "who": "FIIA (Sinikukka Saari)",
+      "text": "argues that Moscow seeks to tie a Ukraine settlement to a wider renegotiation of Europe’s security order and uses the prospect of a broad deal to divide the West, while Washington",
+      "quote": "cannot negotiate on Europe’s behalf",
       "source": {
-       "name": "ISW, 23 Nov",
-       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-23-2026"
+       "name": "FIIA Comment, 24 Nov",
+       "url": "https://fiia.fi/en/publication/europe-under-pressure-from-russia-and-the-us"
+      }
+     },
+     {
+      "who": "Carnegie Russia Eurasia Center (Konstantin Skorkin)",
+      "text": "finds growing Ukrainian openness to compromise but sees the main obstacle in",
+      "quote": "the Kremlin's unwillingness to discuss anything other than capitulation",
+      "source": {
+       "name": "Carnegie Politika, 18 Nov",
+       "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/ukraine-politics-among-russia-war"
       }
      }
     ],
-    "divergence": "Official messaging diverges more than analysis does: Washington speaks of progress and of Article 5-like guarantees, while Moscow calls any “quasi-NATO” arrangement unacceptable.",
+    "divergence": "US envoys Kushner and Witkoff told senators on 1 Dec that talks with Russia were very detailed and that progress was being made on post-war security; Senator Coons said he left without a clearer picture of what is on the table, and Kremlin spokesman Peskov said on 2 Dec that NATO’s use of Ukraine requires continuing the military operation.",
     "indicators": [
-     "a date and venue for the next US–Ukraine–Russia round",
+     "a date for top-level US–Ukraine talks on the security-guarantee documents",
      "a Russian reply on security guarantees",
-     "European participation confirmed at the table",
+     "a readout of the French, German and UK national security advisors’ talks in Washington",
      "a pause in Russian strikes on the energy grid"
     ],
-    "judgement": "A general ceasefire within two months is unlikely: positions on territory and guarantees remain far apart and Russia still has operational objectives. Limited, local truces or prisoner-exchange arrangements are more plausible.",
+    "judgement": "A general ceasefire within two months remains unlikely: Russia launched a large combined strike on 1 Dec, just after the US delegation left Kyiv, and has given no public reply on guarantees. US–Ukraine–European work on guarantee texts is real but does not bind Moscow; a prisoner exchange or local arrangements are more plausible. A Russian acceptance of a guarantee framework with a date for talks would change this view.",
     "fr": {
      "q": "Un cessez-le-feu entrera-t-il en vigueur en Ukraine d’ici fin janvier 2027 ?",
      "analysts": [
@@ -48,18 +58,22 @@
        "quote": "ne se prête pas à un cessez-le-feu à ce stade (traduit de l’anglais)"
       },
       {
-       "text": "relève que le commandement russe n’a pas formellement renoncé à son plan de campagne contre la « ceinture de forteresses » du Donetsk, malgré les revers récents.",
-       "quote": null
+       "text": "soutient que Moscou cherche à lier un règlement en Ukraine à une renégociation plus large de l’ordre de sécurité européen et se sert de la perspective d’un grand accord pour diviser l’Occident, alors que Washington",
+       "quote": "ne peut pas négocier au nom de l’Europe (traduit de l’anglais)"
+      },
+      {
+       "text": "constate une ouverture croissante des Ukrainiens au compromis mais voit le principal obstacle dans",
+       "quote": "le refus du Kremlin de discuter d’autre chose que d’une capitulation (traduit de l’anglais)"
       }
      ],
-     "divergence": "Les discours officiels divergent davantage que les analyses : Washington évoque des progrès et des garanties de type article 5, Moscou juge inacceptable tout arrangement « quasi-OTAN ».",
+     "divergence": "Les émissaires américains Kushner et Witkoff ont dit aux sénateurs le 1er déc. que les discussions avec la Russie étaient très détaillées et que l’architecture de sécurité d’après-guerre progressait ; le sénateur Coons a dit n’en être pas ressorti avec une idée plus claire de ce qui est sur la table, et le porte-parole du Kremlin Peskov a affirmé le 2 déc. que l’usage de l’Ukraine par l’OTAN impose de poursuivre l’opération militaire.",
      "indicators": [
-      "une date et un lieu pour le prochain cycle États-Unis–Ukraine–Russie",
+      "une date pour des pourparlers au plus haut niveau États-Unis–Ukraine sur les documents de garanties de sécurité",
       "une réponse russe sur les garanties de sécurité",
-      "la participation européenne confirmée à la table",
+      "un compte rendu des entretiens des conseillers à la sécurité nationale français, allemand et britannique à Washington",
       "une pause des frappes russes sur le réseau électrique"
      ],
-     "judgement": "Un cessez-le-feu général d’ici deux mois est peu probable : les positions sur le territoire et les garanties restent éloignées et la Russie poursuit des objectifs opérationnels. Des trêves locales ou des accords d’échange de prisonniers sont plus plausibles."
+     "judgement": "Un cessez-le-feu général d’ici deux mois reste peu probable : la Russie a mené une frappe combinée de grande ampleur le 1er déc., juste après le départ de la délégation américaine de Kyiv, et n’a donné aucune réponse publique sur les garanties. Le travail américano-ukraino-européen sur les textes de garanties est réel mais n’engage pas Moscou ; un échange de prisonniers ou des arrangements locaux sont plus plausibles. Une acceptation russe d’un cadre de garanties assortie d’une date de pourparlers modifierait cette appréciation."
     }
    },
    {
@@ -79,18 +93,19 @@
       "who": "Kiel Institute",
       "text": "adds that the EU has become Ukraine’s last major lender, that no other donor can make up for EU shortfalls, and that payment delays are likely to persist or worsen.",
       "source": {
-       "name": "Kiel Policy Brief 222",
+       "name": "Kiel Policy Brief 222, Nov 2026",
        "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/928db486-4c92-4737-8e25-6ef6a02e82a8-KPB_222.pdf"
       }
      }
     ],
+    "divergence": "Chancellor Merz wants all member states to share the cost and has threatened to hold up the 2028–2034 budget; PM Babiš called this “completely absurd”, PM Fico called the civilian-only option a trick, and PM Magyar wants each state to decide how its money is used (as reported by Kyiv Independent, 27 Nov).",
     "indicators": [
-     "the position of Slovakia, Hungary and Czechia before 17 Dec",
-     "any opt-out or reduced-participation formula (Bulgaria limits itself to the non-military part)",
-     "linkage to the 2028–2034 budget talks",
+     "a new exemption formula for SVK, HUN and CZE, as for the €90 billion loan in December 2025",
+     "BGR’s participation limited to the non-military component",
+     "linkage to the 2028–2034 budget and its €100 billion Ukraine reserve",
      "the first disbursement date"
     ],
-    "judgement": "With 24 member states in favour, an agreement in some form in December is more likely than not, possibly with opt-outs. The bigger risk is timing: late disbursement would leave Kyiv short in the first quarter of 2027.",
+    "judgement": "With 24 member states in favour and last year’s precedent of an opt-out for the same three states, an agreement in some form in December remains more likely than not. The holdouts’ positions have hardened, however, and a slide past the summit or a narrower deal is a real risk; the bigger risk for Kyiv is late disbursement in the first quarter of 2027. A refusal by the holdouts to accept any exemption formula would lower this to even.",
     "fr": {
      "q": "Le Conseil européen des 17 et 18 décembre adoptera-t-il l’instrument de 45 Md€ pour les besoins ukrainiens de 2027 ?",
      "analysts": [
@@ -103,13 +118,14 @@
        "quote": null
       }
      ],
+     "divergence": "Le chancelier Merz veut que tous les États membres partagent le coût et a menacé de bloquer le budget 2028-2034 ; le Premier ministre Babiš a jugé cela « complètement absurde », le Premier ministre Fico a qualifié l’option purement civile de manœuvre, et le Premier ministre Magyar veut que chaque État décide de l’usage de sa contribution (selon Kyiv Independent, 27 nov.).",
      "indicators": [
-      "la position de la Slovaquie, de la Hongrie et de la Tchéquie avant le 17 décembre",
-      "une formule de non-participation ou de participation réduite (la Bulgarie se limite au volet non militaire)",
-      "le lien avec la négociation du budget 2028-2034",
+      "une nouvelle formule d’exemption pour la SVK, la HUN et la CZE, comme pour le prêt de 90 Md€ de décembre 2025",
+      "la participation de la BGR limitée au volet non militaire",
+      "le lien avec le budget 2028-2034 et sa réserve de 100 Md€ pour l’Ukraine",
       "la date du premier décaissement"
      ],
-     "judgement": "Avec 24 États membres favorables, un accord sous une forme ou une autre en décembre est plus probable qu’improbable, éventuellement avec des dérogations. Le risque principal tient au calendrier : un décaissement tardif laisserait Kyiv à court au premier trimestre 2027."
+     "judgement": "Avec 24 États membres favorables et le précédent de l’an dernier, où les trois mêmes États avaient obtenu une exemption, un accord sous une forme ou une autre en décembre reste plus probable qu’improbable. Les positions des récalcitrants se sont toutefois durcies, et un report au-delà du sommet ou un accord plus étroit est un risque réel ; le risque principal pour Kyiv reste un décaissement tardif au premier trimestre 2027. Un refus des récalcitrants d’accepter toute formule d’exemption ramènerait cette probabilité à égalité."
     }
    },
    {
@@ -126,30 +142,30 @@
       }
      },
      {
-      "who": "ISW / Critical Threats",
-      "text": "judges recent Kremlin nuclear rhetoric very likely part of a concerted information strategy to deter Western support, and reports unconfirmed German assessments of a possible Russian nuclear-armed satellite launch within about 60 days.",
+      "who": "ICDS (Henrik Praks)",
+      "text": "judges that Estonia’s border closure will not by itself much reduce sabotage risk, since Russian services increasingly recruit people already inside Schengen, and that its purpose is to raise the Kremlin’s costs; he calls for coordinated EU sanctions.",
       "source": {
-       "name": "ISW, 23 Nov",
-       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-23-2026"
+       "name": "ICDS, 1 Dec",
+       "url": "https://icds.ee/en/closing-estonias-border-with-russia-a-response-to-escalating-russian-hostile-activities/"
       }
      },
      {
-      "who": "ISW / Critical Threats",
-      "text": "warns that Moscow may be preparing a false-flag operation against Moldova.",
+      "who": "OSW (Bartosz Chmielewski)",
+      "text": "reports that EST attributes the 14 Nov arson attempt on drone maker Threod Systems to eight Latvian residents acting for the GRU, and does not expect other Baltic states to follow EST in closing their borders.",
       "source": {
-       "name": "ISW, 27 Nov",
-       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-27-2026"
+       "name": "OSW, 2 Dec",
+       "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-02/estonia-closes-its-road-border-crossings-russia"
       }
      }
     ],
-    "divergence": "Some critics argue that the IISS overstates the threat to justify rearmament; NATO officers quoted in the same article largely confirm its findings.",
+    "divergence": "Front-line responses differ: EST closed its road crossings with RUS for six months from 30 Nov–1 Dec, while LVA called the move hasty and taken without consultation and kept its own crossings open with tighter controls, and LTU plans no change (OSW, 2 Dec; LSM, 2 Dec).",
     "indicators": [
-     "official attributions or arrests in Poland, the Baltic states, Germany and the UK",
-     "drone incursions and GPS interference around the Baltic",
-     "incidents against firms supplying Ukraine",
-     "any European coordinated response (sanctions, expulsions)"
+     "official attributions or arrests in POL, the Baltic states, GER and the UK",
+     "drone incursions, reconnaissance flights and GPS interference around the Baltic",
+     "incidents against firms supplying UKR",
+     "a coordinated European response (sanctions on sabotage networks, Schengen access rules)"
     ],
-    "judgement": "A sustained or higher level of incidents is likely while Russia seeks to erode European support for Ukraine, especially around the December funding decision. A sharp, overt escalation against a NATO state remains less likely than continued deniable actions.",
+    "judgement": "A sustained or higher level of incidents remains likely: the GRU-attributed plot against an Estonian drone maker, the confirmed Kh-101 missiles in POL and the 1 Dec Il-20 flight off the Polish coast fit a pattern that is unlikely to ease before the December funding decision. Continued deniable actions remain more likely than overt escalation against a NATO state. A clear drop in attributed incidents through January would change this view.",
     "fr": {
      "q": "La pression hybride russe sur les États européens de l’OTAN va-t-elle s’accroître cet hiver ?",
      "analysts": [
@@ -158,22 +174,22 @@
        "quote": "un manque de coordination, de dissuasion crédible et de mesures punitives efficaces (traduit de l’anglais)"
       },
       {
-       "text": "juge la rhétorique nucléaire récente du Kremlin très probablement concertée pour dissuader le soutien occidental, et rapporte des évaluations allemandes non confirmées d’un possible lancement d’un satellite russe à charge nucléaire d’ici une soixantaine de jours.",
+       "text": "estime que la fermeture de la frontière estonienne ne réduira pas beaucoup à elle seule le risque de sabotage, les services russes recrutant de plus en plus des personnes déjà présentes dans l’espace Schengen, et qu’elle vise à alourdir le coût pour le Kremlin ; il appelle à des sanctions coordonnées de l’UE.",
        "quote": null
       },
       {
-       "text": "avertit que Moscou pourrait préparer une opération sous faux drapeau contre la Moldavie.",
+       "text": "indique que l’EST attribue la tentative d’incendie du 14 nov. contre le fabricant de drones Threod Systems à huit résidents lettons agissant pour le GRU, et ne s’attend pas à ce que les autres États baltes ferment à leur tour leurs frontières.",
        "quote": null
       }
      ],
-     "divergence": "Certains critiques estiment que l’IISS exagère la menace pour justifier le réarmement ; des officiers de l’OTAN cités dans le même article confirment pour l’essentiel ses conclusions.",
+     "divergence": "Les réponses des pays de première ligne divergent : l’EST a fermé ses points de passage routiers avec la RUS pour six mois à partir du 30 nov.–1er déc., tandis que la LVA a jugé la décision hâtive et prise sans concertation et a maintenu ses propres points de passage ouverts avec des contrôles renforcés, et la LTU ne prévoit aucun changement (OSW, 2 déc. ; LSM, 2 déc.).",
      "indicators": [
-      "attributions officielles ou arrestations en Pologne, dans les pays baltes, en Allemagne et au Royaume-Uni",
-      "incursions de drones et brouillages GPS autour de la Baltique",
-      "incidents visant les entreprises qui fournissent l’Ukraine",
-      "une réponse européenne coordonnée (sanctions, expulsions)"
+      "attributions officielles ou arrestations en POL, dans les pays baltes, en GER et au Royaume-Uni",
+      "incursions de drones, vols de reconnaissance et brouillages GPS autour de la Baltique",
+      "incidents visant les entreprises qui fournissent l’UKR",
+      "une réponse européenne coordonnée (sanctions contre les réseaux de sabotage, règles d’accès à Schengen)"
      ],
-     "judgement": "Un niveau d’incidents soutenu, voire accru, est probable tant que la Russie cherche à éroder le soutien européen à l’Ukraine, notamment autour de la décision de financement de décembre. Une escalade ouverte et brutale contre un État de l’OTAN reste moins probable que la poursuite d’actions déniables."
+     "judgement": "Un niveau d’incidents soutenu, voire accru, reste probable : le projet attribué au GRU contre un fabricant de drones estonien, les missiles Kh-101 confirmés en POL et le vol d’un Il-20 au large des côtes polonaises le 1er déc. s’inscrivent dans une tendance qui a peu de chances de s’atténuer avant la décision de financement de décembre. La poursuite d’actions déniables reste plus probable qu’une escalade ouverte contre un État de l’OTAN. Une nette baisse des incidents attribués d’ici janvier modifierait cette appréciation."
     }
    }
   ],
@@ -183,21 +199,25 @@
      "key": "transatlantic",
      "name": "Transatlantic bond",
      "status": "amber",
-     "trend": "down",
-     "text": "Trump and Rutte jointly pressed for higher spending on 25 Nov, but US Patriot deliveries to UKR remain held up and Kyiv now openly questions Washington’s neutrality as mediator.",
+     "trend": "flat",
+     "text": "Rubio joined NATO foreign ministers on 2 Dec in agreeing that RUS is a long-term threat, and EUCOM’s commander visited Kyiv on 30 Nov, but on 3 Dec Kyiv was still awaiting Pentagon sign-off on anti-ballistic interceptors.",
      "sources": [
       {
-       "name": "Interfax-Ukraine, 27 Nov",
-       "url": "https://en.interfax.com.ua/news/general/1243247.html"
+       "name": "NATO, 2 Dec",
+       "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine"
       },
       {
-       "name": "Arab News, 26 Nov",
-       "url": "https://www.arabnews.com/world/trump-nato-chief-urge-russia-not-to-expand-ukraine-war-3014079"
+       "name": "President of Ukraine, 3 Dec",
+       "url": "https://www.president.gov.ua/en/news/na-zhal-mi-dosi-chekayemo-pidpisu-pentagonu-shodo-perehoplyu-107637"
+      },
+      {
+       "name": "President of Ukraine, 30 Nov",
+       "url": "https://www.president.gov.ua/en/news/prezident-obgovoriv-z-aleksusom-grinkevichem-i-zovnishnopoli-107577"
       }
      ],
      "fr": {
       "name": "Lien transatlantique",
-      "text": "Trump et Rutte ont plaidé ensemble pour une hausse des dépenses le 25 nov., mais les livraisons américaines de Patriot à l’UKR restent bloquées et Kyiv met désormais ouvertement en doute la neutralité de Washington comme médiateur."
+      "text": "Rubio s’est joint le 2 déc. aux ministres des Affaires étrangères de l’OTAN pour reconnaître la RUS comme une menace à long terme, et le général Grynkewich, à la tête d’EUCOM, s’est rendu à Kyiv le 30 nov., mais le 3 déc. Kyiv attendait toujours l’aval du Pentagone pour les intercepteurs antibalistiques."
      }
     },
     {
@@ -205,62 +225,66 @@
      "name": "European unity on Ukraine",
      "status": "amber",
      "trend": "flat",
-     "text": "24 member states back the €45 billion instrument for 2027, but SVK, HUN and CZE blocked it on 26–27 Nov; the decision is deferred to the 17–18 Dec European Council.",
+     "text": "24 member states back the €45 billion instrument for 2027; the leaders of SVK and CZE restated their refusal after the 26–27 Nov summit, HUN seeks control over use of funds, and the decision rests with the 17–18 Dec European Council.",
      "sources": [
       {
-       "name": "The Defence Briefing, 27 Nov",
-       "url": "https://warbrief.substack.com/p/the-defence-briefing-i-friday-27"
+       "name": "Kyiv Independent, 27 Nov",
+       "url": "https://kyivindependent.com/why-bulgaria-czechia-hungary-and-slovakia-are-complicating-the-latest-eu-push-for-a-ukraine-loan/"
+      },
+      {
+       "name": "Il Foglio, 30 Nov",
+       "url": "https://www.ilfoglio.it/en/world/2026/11/30/news/there-is-no-agreement-on-the-eu-budget-nor-on-kyiv--415168"
       }
      ],
      "fr": {
       "name": "Unité européenne sur l’Ukraine",
-      "text": "24 États membres soutiennent l’instrument de 45 Md€ pour 2027, mais la SVK, la HUN et la CZE l’ont bloqué les 26 et 27 nov. ; la décision est reportée au Conseil européen des 17 et 18 déc."
+      "text": "24 États membres soutiennent l’instrument de 45 Md€ pour 2027 ; les dirigeants de la SVK et de la CZE ont réaffirmé leur refus après le sommet des 26 et 27 nov., la HUN veut décider de l’usage des fonds, et la décision revient au Conseil européen des 17 et 18 déc."
      }
     },
     {
      "key": "east",
      "name": "Eastern flank solidarity",
      "status": "green",
-     "trend": "flat",
-     "text": "The NAC answered the 20 Nov missile incursion into POL with a common statement and an AWACS deployment, and Baltic Air Policing reacted to the 27 Nov drone over LVA; allies did not, however, back POL’s idea of intercepting RUS missiles over UKR.",
+     "trend": "down",
+     "text": "NATO foreign ministers restated on 2 Dec that RUS is a long-term threat, but EST closed its road crossings with RUS on 30 Nov–1 Dec after a GRU-attributed plot while LVA called the move hasty and kept its border open, and POL said the US reaction to the 20 Nov missiles fell short.",
      "sources": [
       {
-       "name": "HNGN, 23 Nov",
-       "url": "https://www.hngn.com/articles/273936/20261123/nato-sends-awacs-poland-says-russia-bears-full-responsibility.htm"
+       "name": "OSW, 2 Dec",
+       "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-02/estonia-closes-its-road-border-crossings-russia"
       },
       {
-       "name": "LSM, 27 Nov",
-       "url": "https://eng.lsm.lv/article/society/defence/27.11.2026-possible-air-threats-in-balvi-and-ludza-municipalities-are-over.a673686/"
+       "name": "LSM, 2 Dec",
+       "url": "https://eng.lsm.lv/article/economy/transport/02.12.2026-latvia-will-not-close-russian-border-for-now.a674366/"
       },
       {
-       "name": "Kyiv Independent",
-       "url": "https://kyivindependent.com/ukraine-war-latest-poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine"
+       "name": "Defence24, 26 Nov",
+       "url": "https://defence24.pl/polityka-obronna/kosiniak-kamysz-o-reakcji-usa-na-rosyjskie-rakiety-nie-taka-jakiej-bysmy-oczekiwali"
       }
      ],
      "fr": {
       "name": "Solidarité sur le flanc Est",
-      "text": "Le CAN a répondu à l’incursion de missiles en POL du 20 nov. par une déclaration commune et le déploiement d’un AWACS, et la police du ciel balte a réagi au drone du 27 nov. au-dessus de la LVA ; les Alliés n’ont toutefois pas soutenu l’idée polonaise d’intercepter des missiles RUS au-dessus de l’UKR."
+      "text": "Les ministres des Affaires étrangères de l’OTAN ont réaffirmé le 2 déc. que la RUS est une menace à long terme, mais l’EST a fermé ses points de passage routiers avec la RUS les 30 nov.–1er déc. après un projet attribué au GRU tandis que la LVA a jugé la décision hâtive et maintenu sa frontière ouverte, et la POL a estimé insuffisante la réaction américaine aux missiles du 20 nov."
      }
     },
     {
      "key": "effort",
      "name": "Defence effort",
      "status": "green",
-     "trend": "up",
-     "text": "The Bundestag adopted a €139.4 billion defence budget for 2027 on 25 Nov, and Rutte urged national parliaments to vote the budgets matching the new NATO spending commitments.",
+     "trend": "flat",
+     "text": "The Bundestag passed the full 2027 federal budget on 27 Nov, including €139.4 billion for defence rising to €183.7 billion in 2030, and FRA and NLD signed a defence cooperation letter of intent on 2 Dec.",
      "sources": [
       {
-       "name": "Bundestag, 25 Nov",
-       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-verteidigung-1232490"
+       "name": "The Defense Post, 28 Nov",
+       "url": "https://thedefensepost.com/2026/11/28/germany-budget-defense-spending/"
       },
       {
-       "name": "NATO, 23 Nov",
-       "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/11/23/address-by-the-secretary-general-to-the-npa"
+       "name": "Élysée, 2 Dec",
+       "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/declaration-conjointe-government-consultations-france-netherlands"
       }
      ],
      "fr": {
       "name": "Effort de défense",
-      "text": "Le Bundestag a adopté le 25 nov. un budget de la défense de 139,4 Md€ pour 2027, et Rutte a exhorté les parlements nationaux à voter des budgets à la hauteur des nouveaux engagements de dépenses de l’OTAN."
+      "text": "Le Bundestag a adopté le 27 nov. l’ensemble du budget fédéral 2027, dont 139,4 Md€ pour la défense, portés à 183,7 Md€ en 2030, et la FRA et les NLD ont signé le 2 déc. une lettre d’intention de coopération de défense."
      }
     }
    ]
