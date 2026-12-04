@@ -2,12 +2,33 @@
  {
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
-  "status": "draft",
-  "updatedAt": "2026-12-03T05:45:00Z",
+  "status": "final",
+  "updatedAt": "2026-12-04T06:45:00Z",
   "sections": [
    {
     "title": "",
     "paragraphs": [
+     {
+      "date": "2026-12-03",
+      "text": "RUS FM Lavrov said on 3 Dec that Moscow has “every reason to believe” that a transcript of an alleged 16 Oct call between President Macron and PM Burnham is authentic, and spokeswoman Zakharova said the statements attributed to them “will not go unanswered”. The transcript, circulating on German, French and Polish websites, reportedly covers prolonging the war and seizing Kaliningrad and Crimea. TASS reports that Macron’s office and the French MFA called it false and that Burnham’s office did the same. Authenticity is not established: all reporting read comes from RUS state media and no independent outlet or official FRA or UK page was found.",
+      "fr": {
+       "text": "Le 3 déc., le ministre russe Lavrov a dit que Moscou a « toutes les raisons de croire » qu’une transcription d’un appel présumé du 16 oct. entre le président Macron et le Premier ministre Burnham est authentique, et la porte-parole Zakharova a dit que les propos qui leur sont attribués « ne resteront pas sans réponse ». La transcription, qui circule sur des sites allemands, français et polonais, évoquerait la prolongation de la guerre et la saisie de Kaliningrad et de la Crimée. Selon TASS, le cabinet de M. Macron et le ministère français des Affaires étrangères l’ont jugée fausse, de même que le cabinet de M. Burnham. L’authenticité n’est pas établie : tous les éléments lus viennent des médias d’État russes et aucun média indépendant ni page officielle française ou britannique n’a été trouvé."
+      },
+      "sources": [
+       {
+        "name": "TASS (Lavrov)",
+        "url": "https://tass.com/politics/2229269"
+       },
+       {
+        "name": "TASS (Macron’s office)",
+        "url": "https://tass.com/world/2229287"
+       },
+       {
+        "name": "TASS (transcript)",
+        "url": "https://tass.com/politics/2228545"
+       }
+      ]
+     },
      {
       "date": "2026-12-01",
       "text": "RUS carried out a large combined strike on UKR on 1 Dec with cruise and ballistic missiles and Shahed drones, with damage reported in Cherkasy (a bridge crossing), Kyiv, Kharkiv and the Dnipro region. Zelensky said the attack came after the US delegation had left Kyiv, warned that further strikes on cities, bridges and energy sites are likely, and said UKR “will certainly respond”. Shrapnel also hit the British Ambassador’s residence in Kyiv; PM Burnham called the attack “reckless”, said all staff are safe and that British diplomats “will not be cowed”.",
@@ -65,7 +86,7 @@
      },
      {
       "date": "2026-11-27",
-      "text": "Zelensky hardened his tone towards Washington. In BBC interviews published on 26–27 Nov he said “The United States cannot simply be a mediator, a neutral one”, called Putin “an aggressor and a killer” in reply to Trump’s “friend” remark at Shenzhen, and pointed to a severe shortage of Patriot and anti-ballistic interceptors as the US prioritises the Middle East. Patriot transfers still await sign-off by Secretary of War Hegseth, and Starshield restrictions continue to hamper UKR interceptions of jet-powered drones.",
+      "text": "Zelensky hardened his tone towards Washington. In BBC interviews published on 26–27 Nov he said “The United States cannot simply be a mediator, a neutral one”, called Putin “an aggressor and a killer” in reply to Trump’s “friend” remark at Shenzhen, and pointed to a severe shortage of Patriot and anti-ballistic interceptors as the US prioritises the Middle East. Patriot transfers still await sign-off by Secretary of War Hegseth, and Starshield restrictions continue to hamper UKR interceptions of jet-powered drones. On 3 Dec Zelensky said UKR is “still waiting for the Pentagon’s sign-off on anti-ballistic interceptors” and urged faster deliveries; he also pressed for more F-16s and earlier Gripen deliveries and thanked the UK and Canada for new sanctions.",
       "sources": [
        {
         "name": "Interfax-Ukraine",
@@ -74,10 +95,18 @@
        {
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/starshield-restrictions-still-hampering-ukraines-drone-defenses-zelensky-tells-bbc/"
+       },
+       {
+        "name": "President of Ukraine (3 Dec address)",
+        "url": "https://www.president.gov.ua/en/news/na-zhal-mi-dosi-chekayemo-pidpisu-pentagonu-shodo-perehoplyu-107637"
+       },
+       {
+        "name": "Ukrinform",
+        "url": "https://www.ukrinform.net/rubric-polytics/4191497-ukraine-still-awaiting-pentagon-signoff-on-interceptors-to-counter-ballistic-missiles-zelensky.html"
        }
       ],
       "fr": {
-       "text": "Zelensky a durci le ton envers Washington. Dans des entretiens à la BBC publiés les 26 et 27 nov., il a déclaré que « les États-Unis ne peuvent pas être simplement un médiateur, un médiateur neutre », qualifié Poutine d’« agresseur et d’assassin » en réponse au mot d’« ami » employé par Trump à Shenzhen, et souligné une grave pénurie d’intercepteurs Patriot et antibalistiques, les États-Unis donnant la priorité au Moyen-Orient. Les transferts de Patriot attendent toujours le feu vert du secrétaire à la Guerre Hegseth, et les restrictions Starshield continuent d’entraver l’interception par l’UKR des drones à réaction."
+       "text": "Zelensky a durci le ton envers Washington. Dans des entretiens à la BBC publiés les 26 et 27 nov., il a déclaré que « les États-Unis ne peuvent pas être simplement un médiateur, un médiateur neutre », qualifié Poutine d’« agresseur et d’assassin » en réponse au mot d’« ami » employé par Trump à Shenzhen, et souligné une grave pénurie d’intercepteurs Patriot et antibalistiques, les États-Unis donnant la priorité au Moyen-Orient. Les transferts de Patriot attendent toujours le feu vert du secrétaire à la Guerre Hegseth, et les restrictions Starshield continuent d’entraver l’interception par l’UKR des drones à réaction. Le 3 déc., M. Zelensky a dit que l’UKR attend « toujours l’aval du Pentagone pour les intercepteurs antibalistiques » et demandé d’accélérer les livraisons ; il a aussi réclamé davantage de F-16 et des Gripen plus tôt, et remercié le Royaume-Uni et le Canada pour de nouvelles sanctions."
       }
      },
      {
@@ -157,10 +186,10 @@
       }
      },
      {
-      "date": "2026-11-30",
-      "text": "Investigators confirmed that the three objects that fell in POL on 20 Nov were RUS Kh-101 cruise missiles. Warsaw is reportedly considering a limited no-fly zone along the border, with rules sought by late Dec or early Jan; the US reaction to the incident was described by POL Defence Minister Kosiniak-Kamysz on 26 Nov as not what Poland expected.",
+      "date": "2026-12-03",
+      "text": "Investigators confirmed that the three objects that fell in POL on 20 Nov were RUS Kh-101 cruise missiles. Warsaw is reportedly considering a limited no-fly zone along the border, with rules sought by late Dec or early Jan; the US reaction to the incident was described by POL Defence Minister Kosiniak-Kamysz on 26 Nov as not what Poland expected. On 1–2 Dec Secretary of State Rubio said each country may shoot down missiles in its own airspace and that a shoot-down over UKR would need agreement with UKR; FM Sikorski called shooting down missiles or drones over UKR a Ukrainian proposal still to be analysed, and no Polish decision was reported (Defence24, RMF24). On 3 Dec Kremlin spokesman Peskov called such a step “very confrontational” (TASS).",
       "fr": {
-       "text": "Les enquêteurs ont confirmé que les trois objets tombés en POL le 20 nov. étaient des missiles de croisière russes Kh-101. Varsovie envisagerait une zone d’exclusion aérienne limitée le long de la frontière, avec des règles visées pour fin déc. ou début janv. ; le ministre polonais de la Défense Kosiniak-Kamysz a jugé le 26 nov. que la réaction américaine à l’incident n’était pas celle que la Pologne attendait."
+       "text": "Les enquêteurs ont confirmé que les trois objets tombés en POL le 20 nov. étaient des missiles de croisière russes Kh-101. Varsovie envisagerait une zone d’exclusion aérienne limitée le long de la frontière, avec des règles visées pour fin déc. ou début janv. ; le ministre polonais de la Défense Kosiniak-Kamysz a jugé le 26 nov. que la réaction américaine à l’incident n’était pas celle que la Pologne attendait. Les 1er et 2 déc., le secrétaire d’État Rubio a dit que chaque pays peut abattre des missiles dans son propre espace aérien et qu’un tir au-dessus de l’UKR devrait être convenu avec l’UKR ; le ministre Sikorski a qualifié l’abattage de missiles ou de drones au-dessus de l’UKR de proposition ukrainienne encore à analyser, et aucune décision polonaise n’a été rapportée (Defence24, RMF24). Le 3 déc., le porte-parole du Kremlin Peskov a jugé une telle mesure « très conflictuelle » (TASS)."
       },
       "sources": [
        {
@@ -170,6 +199,18 @@
        {
         "name": "Defence24",
         "url": "https://defence24.pl/polityka-obronna/kosiniak-kamysz-o-reakcji-usa-na-rosyjskie-rakiety-nie-taka-jakiej-bysmy-oczekiwali"
+       },
+       {
+        "name": "Defence24",
+        "url": "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/usa-daja-polsce-zielone-swiatlo-do-zestrzeliwania-rosyjskich-zagrozen-nad-ukraina"
+       },
+       {
+        "name": "RMF24",
+        "url": "https://www.rmf24.pl/fakty/swiat/news-zielone-swiatlo-dla-polski-marco-rubio-o-zestrzeliwaniu-rosy,nIdn,1028658"
+       },
+       {
+        "name": "TASS",
+        "url": "https://tass.ru/politika/28380675"
        }
       ]
      },
@@ -195,8 +236,8 @@
     "title": "RUS-UKR war negotiations",
     "paragraphs": [
      {
-      "date": "2026-12-01",
-      "text": "Zelensky met US EUCOM commander Gen. Grynkewich and advisers of the European Commission and Council presidents in UKR on 30 Nov, his first such visit since the full-scale invasion. He said the US and European sides confirmed concrete security-guarantee provisions, with documents prepared, and that a reconstruction plan is being drafted alongside; teams are to finalise it in the coming days and weeks for top-level talks with Washington. No date for those talks and no RUS reply on the guarantees have been announced. On 1 Dec US envoy Kushner said on X that the 30 Nov discussions were “very positive” and that the US and UKR are moving closer to a shared vision of postwar security, with much work remaining. On 1 Dec Zelensky also said a prisoner exchange “is now closer” and that his team is preparing meetings with US and European partners; no dates were given.",
+      "date": "2026-12-03",
+      "text": "Zelensky met US EUCOM commander Gen. Grynkewich and advisers of the European Commission and Council presidents in UKR on 30 Nov, his first such visit since the full-scale invasion. He said the US and European sides confirmed concrete security-guarantee provisions, with documents prepared, and that a reconstruction plan is being drafted alongside; teams are to finalise it in the coming days and weeks for top-level talks with Washington. No date for those talks and no RUS reply on the guarantees have been announced. On 1 Dec US envoy Kushner said on X that the 30 Nov discussions were “very positive” and that the US and UKR are moving closer to a shared vision of postwar security, with much work remaining. On 1 Dec Zelensky also said a prisoner exchange “is now closer” and that his team is preparing meetings with US and European partners; no dates were given. On 3 Dec the French, German and UK national security advisors were reported (Axios, via Ukrinform) to be in Washington for talks with Kushner, Witkoff and members of Congress, with Secretary Rubio due on 4 Dec; no readout or outcome has been published.",
       "sources": [
        {
         "name": "Official website of the President of Ukraine",
@@ -217,10 +258,14 @@
        {
         "name": "President of Ukraine",
         "url": "https://www.president.gov.ua/en/news/na-zhal-mozhut-buti-she-j-inshi-rosijski-udari-rosiyani-pidg-107589"
+       },
+       {
+        "name": "Ukrinform (citing Axios)",
+        "url": "https://www.ukrinform.net/rubric-polytics/4191510-national-security-advisors-from-three-european-countries-arrive-in-us-for-ukraine-talks-axios.html"
        }
       ],
       "fr": {
-       "text": "Zelensky a reçu en UKR le 30 nov. le commandant d’EUCOM, le général Grynkewich, et des conseillers des présidents de la Commission et du Conseil européens, première visite de ce type depuis l’invasion à grande échelle. Il a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité, les documents étant prêts, et qu’un plan de reconstruction est élaboré en parallèle ; les équipes doivent le finaliser dans les jours et semaines à venir en vue de pourparlers au plus haut niveau avec Washington. Aucune date n’a été annoncée pour ces pourparlers et la RUS n’a pas répondu publiquement sur les garanties. Le 1er déc., l’envoyé américain Kushner a indiqué sur X que les discussions du 30 nov. étaient « très positives » et que les États-Unis et l’UKR se rapprochent d’une vision commune de la sécurité d’après-guerre, tout en soulignant qu’il reste beaucoup à faire. Le 1er déc., Zelensky a aussi indiqué qu’un échange de prisonniers est « maintenant plus proche » et que son équipe prépare des rencontres avec les partenaires américains et européens ; aucune date n’a été donnée."
+       "text": "Zelensky a reçu en UKR le 30 nov. le commandant d’EUCOM, le général Grynkewich, et des conseillers des présidents de la Commission et du Conseil européens, première visite de ce type depuis l’invasion à grande échelle. Il a indiqué que les parties américaine et européenne ont confirmé des dispositions concrètes sur les garanties de sécurité, les documents étant prêts, et qu’un plan de reconstruction est élaboré en parallèle ; les équipes doivent le finaliser dans les jours et semaines à venir en vue de pourparlers au plus haut niveau avec Washington. Aucune date n’a été annoncée pour ces pourparlers et la RUS n’a pas répondu publiquement sur les garanties. Le 1er déc., l’envoyé américain Kushner a indiqué sur X que les discussions du 30 nov. étaient « très positives » et que les États-Unis et l’UKR se rapprochent d’une vision commune de la sécurité d’après-guerre, tout en soulignant qu’il reste beaucoup à faire. Le 1er déc., Zelensky a aussi indiqué qu’un échange de prisonniers est « maintenant plus proche » et que son équipe prépare des rencontres avec les partenaires américains et européens ; aucune date n’a été donnée. Le 3 déc., les conseillers à la sécurité nationale français, allemand et britannique étaient, selon Axios relayé par Ukrinform, à Washington pour des entretiens avec MM. Kushner et Witkoff et des parlementaires, le secrétaire d’État Rubio étant attendu le 4 déc. ; aucun compte rendu ni résultat n’a été publié."
       }
      }
     ],
