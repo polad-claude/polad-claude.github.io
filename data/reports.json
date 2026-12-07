@@ -1,5 +1,394 @@
 [
  {
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T06:50:00Z",
+  "synthesis": "Moscow’s answer to the 4 Dec European call for envoy-level talks has been to question European participation (Peskov, 4 Dec) rather than to name a date; ISW assesses it is trying to split the European and US negotiating teams.",
+  "note": "Monday edition, covering the weekend. Nine items: Ukraine (two), France and the UK, the EU–E5–NATO–Ukraine statement, the US, Germany, Russia (two) and one ISW publication. Nothing qualifying was found for NATO, the EU institutions, China, parliaments or the other Tier 2 states; opposition coverage could not be run; the Russian and Council of the EU official pages, the State Department and the War Department could not be read.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. Three incidents retained (Poland two, France one); leads in Estonia, Norway, Sweden and Germany could not be confirmed by an official or reliable source within the window.",
+  "fr": {
+   "synthesis": "La réponse de Moscou à l’appel européen du 4 déc. à des pourparlers au niveau des émissaires a été de mettre en doute la participation des Européens (Peskov, 4 déc.) plutôt que de fixer une date ; l’ISW estime qu’elle cherche à diviser les équipes européenne et américaine.",
+   "note": "Édition du lundi, couvrant le week-end. Neuf éléments : Ukraine (deux), France et Royaume-Uni, la déclaration UE–E5–OTAN–Ukraine, les États-Unis, l’Allemagne, la Russie (deux) et une publication de l’ISW. Rien de qualifiant n’a été trouvé pour l’OTAN, les institutions de l’UE, la Chine, les parlements et les autres États de niveau 2 ; la couverture de l’opposition n’a pu être menée ; les pages officielles russes et du Conseil de l’UE, du Département d’État et du Département de la Guerre n’ont pu être lues.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Trois incidents retenus (Pologne deux, France un) ; les pistes en Estonie, Norvège, Suède et Allemagne n’ont pu être confirmées par une source officielle ou fiable dans la fenêtre."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Armed Forces Day address: Ukraine “defending a free Europe”, first Gripens to join air defence",
+    "date": "2026-12-06",
+    "quotes": [
+     {
+      "text": "defending itself and a free Europe – defending it here and now",
+      "label": "address, president.gov.ua (6 Dec, 09:29)",
+      "paraphrase": false
+     },
+     {
+      "text": "we will bring the first Gripens",
+      "label": "address, president.gov.ua (6 Dec, 09:29)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The address thanks the armed forces and lists the year’s operations; it says Ukraine learned from NATO to use HIMARS, Patriots and F-16s and now trains and advises NATO personnel, and that 29 Russian aircraft were destroyed this year. It does not mention peace talks. A second page of the same day (09:40) carries the same message of thanks.",
+    "sourceName": "Official website of the President of Ukraine",
+    "url": "https://www.president.gov.ua/en/news/zvernennya-prezidenta-ukrayini-z-nagodi-dnya-zbrojnih-sil-uk-107661",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Allocution pour la Journée des forces armées : l’Ukraine « défend une Europe libre », premiers Gripen pour la défense aérienne",
+     "context": "L’allocution remercie les forces armées et rappelle les opérations de l’année ; elle dit que l’Ukraine a appris de l’OTAN à utiliser HIMARS, Patriot et F-16 et forme et conseille désormais des militaires de l’OTAN, et que 29 aéronefs russes ont été détruits cette année. Elle ne mentionne pas les pourparlers de paix. Une seconde page du même jour (09 h 40) porte le même message de remerciement.",
+     "quotes": [
+      {
+       "text": "se défendre et défendre une Europe libre – la défendre ici et maintenant",
+       "label": "allocution, president.gov.ua (6 déc., 09 h 29), traduit de l’anglais"
+      },
+      {
+       "text": "nous apporterons les premiers Gripen",
+       "label": "allocution, president.gov.ua (6 déc., 09 h 29), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Decision to raise minimum take-home pay in the defence forces to 40,000 hryvnia from 1 January",
+    "date": "2026-12-04",
+    "quotes": [
+     {
+      "text": "Minimum monthly take-home pay across all components of the Defense Forces will be 40,000 hryvnia from 1 January; the increase involves more than 100 billion hryvnia; he expects the Government to include the funds in next year’s budget and asks MPs to support the decision.",
+      "label": "paraphrase, president.gov.ua (4 Dec, 21:17)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Service members now paid 20,000–30,000 hryvnia a month would receive at least 40,000. A budget and legislative step is still required; the page gives no breakdown by component.",
+    "sourceName": "Official website of the President of Ukraine",
+    "url": "https://www.president.gov.ua/en/news/virishili-sho-z-1-sichnya-nastupnogo-roku-v-usih-skladovih-s-107653",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Décision de porter à 40 000 hryvnias la solde nette minimale dans les forces de défense à partir du 1er janvier",
+     "context": "Les militaires qui perçoivent aujourd’hui 20 000 à 30 000 hryvnias par mois recevraient au moins 40 000. Une étape budgétaire et législative reste nécessaire ; la page ne donne pas de ventilation par composante.",
+     "quotes": [
+      {
+       "text": "La solde nette mensuelle minimale de toutes les composantes des forces de défense sera de 40 000 hryvnias dès le 1er janvier ; la hausse représente plus de 100 milliards de hryvnias ; il attend du gouvernement qu’il inscrive ces fonds au budget de l’an prochain et demande aux députés de soutenir la décision.",
+       "label": "paraphrase, president.gov.ua (4 déc., 21 h 17)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "FRANCE / UNITED KINGDOM",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Downing Street and the Élysée Palace",
+    "role": "Joint statement of the UK Prime Minister’s Office and the French Presidency",
+    "topic": "Deny the alleged Macron–Burnham call cited by Moscow; call for an immediate ceasefire and for Russia to commit to the next round of talks",
+    "date": "2026-12-04",
+    "quotes": [
+     {
+      "text": "a new low for the Kremlin",
+      "label": "joint statement, gov.uk (4 Dec, first published 16:03 UTC)",
+      "paraphrase": false
+     },
+     {
+      "text": "nous voulons un cessez-le-feu immédiat en Ukraine",
+      "label": "translated from French, joint statement, elysee.fr (4 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Issued after Russia summoned the British and French ambassadors on the same day. The statement says the call did not take place, treats the accusations as disinformation, and asks Moscow to drop stalling tactics and nuclear threats and to commit to the next round of talks with Ukraine, the US and the European negotiating team. The French and English texts were both read and agree.",
+    "sourceName": "Élysée / GOV.UK",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee",
+    "fr": {
+     "role": "Déclaration conjointe du bureau du Premier ministre britannique et de la Présidence française",
+     "topic": "Démentent l’appel Macron–Burnham invoqué par Moscou ; demandent un cessez-le-feu immédiat et que la Russie s’engage dans le prochain cycle de pourparlers",
+     "context": "Publiée après la convocation, le même jour, des ambassadeurs britannique et français à Moscou. La déclaration affirme que l’appel n’a pas eu lieu, traite les accusations de désinformation et demande à Moscou d’abandonner ses manœuvres dilatoires et ses menaces nucléaires et de s’engager dans le prochain cycle de pourparlers avec l’Ukraine, les États-Unis et l’équipe de négociation européenne. Les textes français et anglais ont été lus et concordent.",
+     "quotes": [
+      {
+       "text": "un nouveau plus bas pour le Kremlin",
+       "label": "traduit de l’anglais, déclaration conjointe, gov.uk (4 déc.)"
+      },
+      {
+       "text": "nous voulons un cessez-le-feu immédiat en Ukraine",
+       "label": "déclaration conjointe, elysee.fr (4 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU / E5 / NATO / UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Statement by the EU, the E5 (France, Germany, Italy, Poland, UK), NATO and Ukraine",
+    "role": "Joint statement after a virtual Ukraine peace and security consultation with US envoys",
+    "topic": "Say they are ready for envoy-level peace talks with Russia and ask Moscow to set a date",
+    "date": "2026-12-04",
+    "quotes": [
+     {
+      "text": "fully aligned and fully prepared for peace talks with Russia",
+      "label": "joint statement, bundesregierung.de (4 Dec)",
+      "paraphrase": false
+     },
+     {
+      "text": "The statement asks Russia to agree on a date and to engage meaningfully in negotiations without further delay, and says post-war security guarantees are essential to a comprehensive settlement.",
+      "label": "paraphrase, bundesregierung.de (4 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Held by video link with the national security advisors of the five states, Ukrainian negotiators, EU and NATO representatives, and for the US envoys Witkoff and Kushner and Gen. Grynkewich. The Kyiv Independent reports no date or place has been set for the next round. TASS and ISW report that the German government replaced a first version that listed the US as a signatory with one that omits it (TASS: a press-office error); this was not checked on an official page. The Council of the EU copy was returned by search but could not be opened.",
+    "sourceName": "German Federal Government (press release 211)",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/e5-nato-eu-ukraine-statement-on-today-s-ukraine-peace-and-security-consultation-2463910",
+    "fr": {
+     "role": "Déclaration conjointe après une consultation virtuelle sur la paix et la sécurité en Ukraine avec les émissaires américains",
+     "topic": "Se disent prêts à des pourparlers de paix avec la Russie au niveau des émissaires et demandent à Moscou de fixer une date",
+     "context": "Tenue par visioconférence avec les conseillers à la sécurité nationale des cinq États, des négociateurs ukrainiens, des représentants de l’UE et de l’OTAN et, pour les États-Unis, les émissaires Witkoff et Kushner et le général Grynkewich. Le Kyiv Independent indique qu’aucune date ni aucun lieu n’est fixé pour le prochain cycle. TASS et l’ISW rapportent que le gouvernement allemand a remplacé une première version qui citait les États-Unis comme signataire par une version qui les omet (TASS : erreur du service de presse) ; non vérifié sur une page officielle. La copie du Conseil de l’UE a été renvoyée par la recherche mais n’a pu être ouverte.",
+     "quotes": [
+      {
+       "text": "pleinement alignés et pleinement prêts à des pourparlers de paix avec la Russie",
+       "label": "traduit de l’anglais, déclaration conjointe, bundesregierung.de (4 déc.)"
+      },
+      {
+       "text": "La déclaration demande à la Russie de convenir d’une date et de s’engager sérieusement dans les négociations sans plus tarder, et dit que les garanties de sécurité d’après-guerre sont essentielles à un règlement global.",
+       "label": "paraphrase, bundesregierung.de (4 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED STATES",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Jared Kushner",
+    "role": "US envoy in the Ukraine talks",
+    "topic": "After the 4 Dec consultation, says US and European teams are working intensively on a joint negotiating position",
+    "date": "2026-12-04",
+    "quotes": [
+     {
+      "text": "Kushner said the US and European teams are working intensively together to enter negotiations with Russia with a substantive, well-defined position; TASS quotes a post saying coordinating such a large negotiating group “is never easy”.",
+      "label": "paraphrase, posted on X as reported by the Kyiv Independent (4–5 Dec) and TASS (5 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "The post itself was not read and the two outlets word it differently, so the exact text is not established. The Kyiv Independent quotes the sentence only in part; TASS (Russian state outlet) adds that his post differs from the joint statement on the wording of European security. No Colby statement was found in the window.",
+    "sourceName": "Kyiv Independent",
+    "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+    "fr": {
+     "role": "Émissaire américain dans les pourparlers sur l’Ukraine",
+     "topic": "Après la consultation du 4 déc., dit que les équipes américaine et européennes travaillent intensivement à une position de négociation commune",
+     "context": "Le message lui-même n’a pas été lu et les deux médias le formulent différemment ; le texte exact n’est donc pas établi. Le Kyiv Independent ne cite la phrase qu’en partie ; TASS (média d’État russe) ajoute que son message diffère de la déclaration commune sur la formulation relative à la sécurité européenne. Aucune déclaration de M. Colby n’a été trouvée dans la fenêtre.",
+     "quotes": [
+      {
+       "text": "M. Kushner dit que les équipes américaine et européennes travaillent intensivement ensemble pour entrer en négociation avec la Russie avec une position substantielle et bien définie ; TASS cite un message disant que coordonner un groupe de négociation aussi large « n’est jamais facile ».",
+       "label": "paraphrase, publié sur X, rapporté par le Kyiv Independent (4–5 déc.) et TASS (5 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "GERMANY",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Johann Wadephul",
+    "role": "Foreign Minister",
+    "topic": "Trip to Pakistan and China (5–7 Dec): will urge Beijing to press Moscow towards serious negotiations",
+    "date": "2026-12-05",
+    "quotes": [
+     {
+      "text": "Whoever has influence on Russia’s president must also use it",
+      "label": "translated from German, auswaertiges-amt.de (5 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The ministry says he will meet Wang Yi and press German and European interests on trade, and the trip also covers free shipping and the Middle East. The Chinese foreign ministry said on 4 Dec that he visits China on 7 Dec for the ninth China–Germany strategic dialogue on diplomacy and security, covering China–Europe relations; asked about Poland’s PM visit on 7–9 Dec, its spokesperson did not address Ukraine.",
+    "sourceName": "Auswärtiges Amt / Chinese Ministry of Foreign Affairs",
+    "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/asien/2814258-2814258",
+    "fr": {
+     "role": "Ministre fédéral des Affaires étrangères",
+     "topic": "Déplacement au Pakistan et en Chine (5–7 déc.) : il demandera à Pékin d’inciter Moscou à de vraies négociations",
+     "context": "Le ministère indique qu’il rencontrera Wang Yi et défendra les intérêts allemands et européens en matière commerciale ; le déplacement porte aussi sur la liberté de navigation et le Moyen-Orient. Le ministère chinois des Affaires étrangères a indiqué le 4 déc. qu’il se rend en Chine le 7 déc. pour le 9e dialogue stratégique sino-allemand sur la diplomatie et la sécurité, qui couvrira les relations Chine–Europe ; interrogé sur la visite du Premier ministre polonais du 7 au 9 déc., son porte-parole n’a pas abordé l’Ukraine.",
+     "quotes": [
+      {
+       "text": "Quiconque a de l’influence sur le président russe doit aussi l’utiliser",
+       "label": "traduit de l’allemand, auswaertiges-amt.de (5 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Dmitry Peskov",
+    "role": "Kremlin spokesman",
+    "topic": "Says the Macron–Burnham call makes it questionable whether Europeans should take part in Ukraine talks",
+    "date": "2026-12-04",
+    "quotes": [
+     {
+      "text": "clarification is needed as to what the Europeans’ true intentions actually are",
+      "label": "TASS, English (4 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Single source (TASS, answering its own question); the Kremlin page was not read. It follows the 4 Dec France–UK joint statement denying the call, which was posted the same day. No date for the next round of talks is given.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2229571",
+    "fr": {
+     "role": "Porte-parole du Kremlin",
+     "topic": "Dit que l’appel Macron–Burnham rend discutable la participation des Européens aux pourparlers sur l’Ukraine",
+     "context": "Source unique (TASS, répondant à sa propre question) ; la page du Kremlin n’a pas été lue. Intervient le jour de la déclaration conjointe franco-britannique démentant l’appel. Aucune date n’est donnée pour le prochain cycle de pourparlers.",
+     "quotes": [
+      {
+       "text": "il faut clarifier quelles sont réellement les intentions des Européens",
+       "label": "traduit de l’anglais, TASS (4 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Sergey Lavrov",
+    "role": "Foreign Minister",
+    "topic": "At the Doha Forum: Ukraine in NATO “never”; criticises French and British stabilisation-force plans",
+    "date": "2026-12-05",
+    "quotes": [
+     {
+      "text": "Never, under no circumstances. We will not allow this.",
+      "label": "TASS, Doha (5 Dec), on Ukraine joining NATO",
+      "paraphrase": false
+     },
+     {
+      "text": "He also criticised French and British plans for “stabilization forces” in Ukraine and said Europeans never provided evidence for their accusations against Russia.",
+      "label": "paraphrase, TASS, Doha (5 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Read through two TASS articles (same outlet). The Russian foreign ministry’s transcript page of 5 Dec was returned by search but could not be opened, so the wording is TASS’s. TASS also reports him calling Lithuania, Latvia and Estonia leading proponents of Russophobic policies and discussing France’s nuclear umbrella.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2230099",
+    "fr": {
+     "role": "Ministre des Affaires étrangères",
+     "topic": "Au Forum de Doha : l’Ukraine dans l’OTAN « jamais » ; critique les projets français et britanniques de forces de stabilisation",
+     "context": "Lu à travers deux articles de TASS (même média). La page de transcription du ministère russe des Affaires étrangères du 5 déc. a été renvoyée par la recherche mais n’a pu être ouverte ; la formulation est donc celle de TASS. TASS rapporte aussi qu’il qualifie la Lituanie, la Lettonie et l’Estonie de principales promotrices de politiques russophobes et évoque le parapluie nucléaire français.",
+     "quotes": [
+      {
+       "text": "Jamais, en aucun cas. Nous ne le permettrons pas.",
+       "label": "traduit de l’anglais, TASS, Doha (5 déc.), sur l’adhésion de l’Ukraine à l’OTAN"
+      },
+      {
+       "text": "Il a aussi critiqué les projets français et britanniques de « forces de stabilisation » en Ukraine et dit que les Européens n’ont jamais fourni de preuves de leurs accusations contre la Russie.",
+       "label": "paraphrase, TASS, Doha (5 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "INSTITUTE FOR THE STUDY OF WAR (ISW)",
+    "tier": 1,
+    "category": "thinktank",
+    "sourceType": "publication",
+    "actor": "Institute for the Study of War / Critical Threats",
+    "role": "Daily assessment, 5 December 2026",
+    "docType": "Daily assessment",
+    "topic": "Assesses the Kremlin is exploiting the missing US signature on the 4 Dec European statement to split the European and US teams",
+    "date": "2026-12-05",
+    "quotes": [
+     {
+      "text": "drive a wedge between the European and US negotiating teams",
+      "label": "ISW assessment, 5 Dec (assessment time 5:00 PM ET)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The judgement on the Kremlin’s intent is ISW’s own assessment, not an official statement. The page was read twice; the underlying fact (a version of the statement without the US) is also reported by TASS but was not checked on an official page. The same edition reports the 4–5 Dec Russian strike (123 drones, 25 Kh-101 missiles) and a regiment commander reportedly relieved over AI-altered footage; ISW says it cannot verify the latter.",
+    "sourceName": "Institute for the Study of War / Critical Threats",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026",
+    "fr": {
+     "role": "Évaluation quotidienne, 5 décembre 2026",
+     "docType": "Évaluation quotidienne",
+     "topic": "Estime que le Kremlin exploite l’absence de signature américaine sur la déclaration européenne du 4 déc. pour diviser les équipes européenne et américaine",
+     "context": "Le jugement sur l’intention du Kremlin est l’évaluation propre de l’ISW, pas une déclaration officielle. La page a été lue deux fois ; le fait sous-jacent (une version de la déclaration sans les États-Unis) est aussi rapporté par TASS mais n’a pas été vérifié sur une page officielle. La même édition rapporte la frappe russe des 4–5 déc. (123 drones, 25 missiles Kh-101) et le limogeage rapporté d’un commandant de régiment pour des images retouchées par IA ; l’ISW dit ne pas pouvoir vérifier ce dernier point.",
+     "quotes": [
+      {
+       "text": "creuser un fossé entre les équipes de négociation européenne et américaine",
+       "label": "traduit de l’anglais, évaluation de l’ISW, 5 déc. (arrêtée à 17 h, heure de l’Est)"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": [
+   {
+    "date": "2026-12-06",
+    "country": "POLAND",
+    "attribution": "pattern",
+    "type": "Russian Il-20 reconnaissance aircraft intercepted again over the Baltic (fourth in six days, no airspace violation)",
+    "summary": "Defence24 (6 Dec, 13:35) reports that the defence minister announced on Sunday 6 Dec that a Polish duty pair from Malbork intercepted a Russian Il-20 about 20 km north-west of Ustka, the fourth such interception in six days after those on 1, 2 and 4 Dec. Polskie Radio (4 Dec) reports the 4 Dec interception about 40 km north of Jarosławiec. The aircraft flew without transponder or flight plan, did not enter Polish airspace and turned back towards Russia. Follow-up to the 1 Dec incident already reported; no attribution beyond the minister’s description.",
+    "actor": "Władysław Kosiniak-Kamysz",
+    "actorRole": "Deputy Prime Minister and Minister of National Defence",
+    "sourceName": "Defence24 / Polskie Radio",
+    "url": "https://defence24.pl/polityka-obronna/rosyjski-il-20-coraz-blizej-polskiego-wybrzeza-kolejne-przechwycenie-nad-baltykiem",
+    "quote": {
+     "text": "Russia is once again testing Poland’s and NATO’s air defence systems.",
+     "label": "posted on X by the minister (4 Dec), as reported by Polskie Radio"
+    },
+    "fr": {
+     "type": "Avion de reconnaissance russe Il-20 de nouveau intercepté au-dessus de la Baltique (quatrième en six jours, pas de violation de l’espace aérien)",
+     "summary": "Defence24 (6 déc., 13 h 35) rapporte que le ministre de la Défense a annoncé dimanche 6 déc. qu’une patrouille polonaise de Malbork a intercepté un Il-20 russe à environ 20 km au nord-ouest d’Ustka, quatrième interception en six jours après celles des 1er, 2 et 4 déc. Polskie Radio (4 déc.) rapporte l’interception du 4 déc. à environ 40 km au nord de Jarosławiec. L’appareil volait sans transpondeur ni plan de vol, n’est pas entré dans l’espace aérien polonais et est reparti vers la Russie. Suite de l’incident du 1er déc. déjà rapporté ; aucune attribution au-delà de la description du ministre.",
+     "actorRole": "Vice-Premier ministre et ministre de la Défense nationale",
+     "quote": {
+      "text": "La Russie teste une fois de plus les systèmes de défense aérienne de la Pologne et de l’OTAN.",
+      "label": "traduit de l’anglais, message du ministre sur X (4 déc.), rapporté par Polskie Radio"
+     }
+    }
+   },
+   {
+    "date": "2026-12-03",
+    "country": "POLAND",
+    "attribution": "official",
+    "type": "Follow-up: two suspects in the Starlink ground-station arson handed over by Germany",
+    "summary": "Germany handed two Turkish citizens to Polish officers on 3 Dec (Polskie Radio, TVN24, 4 Dec) over the 23 Sept fire at a Starlink station in Wola Krobowska. They were arrested on 12 Oct in Nürtingen; a Stuttgart court approved the transfer on 19 Nov; the prosecutor charged them on 7 Oct with acting for foreign intelligence and sabotage. Police Headquarters says investigators established that they acted on the orders of Russian special services, to disrupt Starlink communications in Poland and other Central and Eastern European countries. New element: the transfer to Poland; the attribution is the Polish police’s own account.",
+    "actor": "Monika Matyjewicz",
+    "actorRole": "Polish Police Headquarters (as quoted by TVN24)",
+    "sourceName": "Policja.pl / TVN24",
+    "url": "https://policja.pl/pol/aktualnosci/284712,Podejrzani-o-podpalenie-stacji-Starlink-zostali-przekazani-Polsce.html",
+    "fr": {
+     "type": "Suite : deux suspects de l’incendie de la station Starlink remis par l’Allemagne",
+     "summary": "L’Allemagne a remis deux ressortissants turcs aux policiers polonais le 3 déc. (Polskie Radio, TVN24, 4 déc.) à propos de l’incendie du 23 sept. d’une station Starlink à Wola Krobowska. Ils avaient été arrêtés le 12 oct. à Nürtingen ; un tribunal de Stuttgart a approuvé le transfert le 19 nov. ; le parquet les a mis en cause le 7 oct. pour action pour le compte d’un service de renseignement étranger et sabotage. La direction de la police affirme que les enquêteurs ont établi qu’ils agissaient sur ordre des services spéciaux russes, afin de perturber les communications Starlink en Pologne et dans d’autres pays d’Europe centrale et orientale. Élément nouveau : le transfert en Pologne ; l’attribution est le propre récit de la police polonaise.",
+     "actorRole": "Direction de la police polonaise (citée par TVN24)"
+    }
+   },
+   {
+    "date": "2026-12-05",
+    "country": "FRANCE",
+    "attribution": "pattern",
+    "type": "Information operation: attempt to spread the forged Macron–Burnham “transcript” through an impersonated journalist on Signal",
+    "summary": "Meduza (5 Dec, citing Le Monde) reports that a Le Figaro journalist received a Signal message from someone using the name of a real Le Monde journalist, claiming French authorities were hiding a “leak” and had orchestrated a campaign to call the transcript fake; Le Monde saw it as an attempt to draw French media into spreading false information. Meduza’s sources say the idea came from the Social Design Agency; Russian authorities insist the transcript is genuine. Single source (the Le Monde article could not be opened); no official attribution.",
+    "actor": "Le Monde (as reported by Meduza)",
+    "actorRole": "Newspaper",
+    "sourceName": "Meduza",
+    "url": "https://meduza.io/news/2026/12/05/zhurnalistku-le-figaro-pytalis-obmanom-privlech-k-rasprostraneniyu-feykovoy-stenogrammy-razgovora-liderov-frantsii-i-velikobritanii",
+    "fr": {
+     "type": "Opération d’information : tentative de diffuser la fausse « transcription » Macron–Burnham via un faux journaliste sur Signal",
+     "summary": "Meduza (5 déc., citant Le Monde) rapporte qu’un journaliste du Figaro a reçu sur Signal un message d’une personne usurpant le nom d’un vrai journaliste du Monde, affirmant que les autorités françaises cachaient une « fuite » et avaient orchestré une campagne pour dire la transcription fausse ; Le Monde y voit une tentative d’entraîner les médias français à relayer de fausses informations. Les sources de Meduza disent que l’idée vient de la Social Design Agency ; les autorités russes maintiennent que la transcription est authentique. Source unique (l’article du Monde n’a pu être ouvert) ; aucune attribution officielle.",
+     "actorRole": "Quotidien"
+    }
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "generatedAt": "2026-12-04T06:30:00Z",
   "synthesis": "",
