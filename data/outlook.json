@@ -1,5 +1,337 @@
 [
  {
+  "weekStart": "2026-12-05",
+  "weekEnd": "2026-12-11",
+  "updatedAt": "2026-12-07T06:27:36Z",
+  "horizon": "to the end of January 2027",
+  "intro": "Monday edition. Four questions for the coming weeks, based on recent published analysis; likelihoods are our own and are stated in plain terms.",
+  "review": "Last week’s three questions all remain open. Ceasefire: no date has been set for talks, Moscow questioned European participation on 4 Dec and struck UKR again on 4–5 Dec, consistent with our ‘unlikely’. EU funding: no compromise emerged before the 17–18 Dec summit. Hybrid pressure: four Il-20 interceptions off POL in six days and an arson case attributed to Russian services transferred to POL fit our ‘likely’.",
+  "cohesion": {
+   "dimensions": [
+    {
+     "key": "transatlantic",
+     "name": "Transatlantic bond",
+     "status": "amber",
+     "trend": "flat",
+     "text": "About 60 Patriot interceptors for UKR were still awaiting Pentagon sign-off on 3–4 Dec, while NATO said nothing was blocked; Rubio backed POL’s interception proposal on 2 Dec, but the US did not sign one version of the 4 Dec European statement.",
+     "sources": [
+      {
+       "name": "Euromaidan Press, 4 Dec",
+       "url": "https://euromaidanpress.com/2026/12/04/ukraine-still-lacks-the-pentagons-approval-for-missiles-against-russian-ballistic-strikes-while-nato-insists-nothing-is-blocked"
+      },
+      {
+       "name": "Defence24, 2 Dec",
+       "url": "https://defence24.com/geopolitics/poland-will-shoot-down-russian-threats-over-ukraine-the-us-has-given-the-green-light"
+      },
+      {
+       "name": "ISW, 5 Dec",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026"
+      }
+     ],
+     "fr": {
+      "name": "Lien transatlantique",
+      "text": "Une soixantaine d’intercepteurs Patriot destinés à l’UKR attendaient toujours l’aval du Pentagone les 3 et 4 déc., l’OTAN affirmant que rien n’était bloqué ; M. Rubio a soutenu le 2 déc. la proposition polonaise d’interception, mais les États-Unis n’ont pas signé une version de la déclaration européenne du 4 déc."
+     }
+    },
+    {
+     "key": "eu",
+     "name": "European unity on Ukraine",
+     "status": "amber",
+     "trend": "flat",
+     "text": "24 member states back the €45 billion instrument for 2027 proposed on 18 Nov; the leaders of SVK and CZE restated their refusal after the 26–27 Nov summit, HUN seeks control over use of funds, and the decision rests with the 17–18 Dec European Council.",
+     "sources": [
+      {
+       "name": "Kyiv Independent, 27 Nov",
+       "url": "https://kyivindependent.com/why-bulgaria-czechia-hungary-and-slovakia-are-complicating-the-latest-eu-push-for-a-ukraine-loan/"
+      },
+      {
+       "name": "Council doc. 16075/26, 18 Nov",
+       "url": "https://data.consilium.europa.eu/doc/document/ST-16075-2026-INIT/en/pdf"
+      }
+     ],
+     "fr": {
+      "name": "Unité européenne sur l’Ukraine",
+      "text": "24 États membres soutiennent l’instrument de 45 Md€ pour 2027 proposé le 18 nov. ; les dirigeants de la SVK et de la CZE ont réaffirmé leur refus après le sommet des 26 et 27 nov., la HUN veut décider de l’usage des fonds, et la décision revient au Conseil européen des 17 et 18 déc."
+     }
+    },
+    {
+     "key": "east",
+     "name": "Eastern flank solidarity",
+     "status": "amber",
+     "trend": "down",
+     "text": "At the 2 Dec NATO foreign ministers’ meeting allies did not reach consensus on POL’s proposal to intercept Russian missiles over UKR, with GER among those citing escalation concerns; EST closed its road crossings with RUS on 30 Nov–1 Dec while LVA kept its open.",
+     "sources": [
+      {
+       "name": "Atlantic Council, 4 Dec",
+       "url": "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/"
+      },
+      {
+       "name": "Defence24, 6 Dec",
+       "url": "https://defence24.pl/polityka-obronna/londyn-przyznaje-polsce-racje-rosyjskie-rakiety-do-zestrzelenia-nad-ukraina"
+      },
+      {
+       "name": "OSW, 2 Dec",
+       "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-02/estonia-closes-its-road-border-crossings-russia"
+      }
+     ],
+     "fr": {
+      "name": "Solidarité sur le flanc Est",
+      "text": "Lors de la réunion des ministres des Affaires étrangères de l’OTAN du 2 déc., les Alliés ne sont pas parvenus à un consensus sur la proposition polonaise d’intercepter des missiles russes au-dessus de l’UKR, la GER figurant parmi ceux qui invoquent un risque d’escalade ; l’EST a fermé ses points de passage routiers avec la RUS les 30 nov.–1er déc., la LVA maintenant les siens ouverts."
+     }
+    },
+    {
+     "key": "effort",
+     "name": "Defence effort",
+     "status": "green",
+     "trend": "flat",
+     "text": "The Bundestag passed the 2027 budget on 27 Nov with €139.4 billion for defence, rising to €183.7 billion in 2030, and Italian officials said on 25 Nov that ITA met its 2.8% of GDP pledge for 2026, including 2.1% for core defence.",
+     "sources": [
+      {
+       "name": "The Defense Post, 28 Nov",
+       "url": "https://thedefensepost.com/2026/11/28/germany-budget-defense-spending/"
+      },
+      {
+       "name": "Defense News, 25 Nov",
+       "url": "https://www.defensenews.com/global/europe/2026/11/25/buried-in-italys-budget-officials-see-rome-meeting-nato-spending-target/"
+      }
+     ],
+     "fr": {
+      "name": "Effort de défense",
+      "text": "Le Bundestag a adopté le 27 nov. le budget 2027 avec 139,4 Md€ pour la défense, portés à 183,7 Md€ en 2030, et des responsables italiens ont indiqué le 25 nov. que l’ITA avait tenu en 2026 son engagement de 2,8 % du PIB, dont 2,1 % pour la défense au sens strict."
+     }
+    }
+   ]
+  },
+  "questions": [
+   {
+    "q": "Will a ceasefire in Ukraine take effect by the end of January 2027?",
+    "likelihood": "unlikely",
+    "analysts": [
+     {
+      "who": "ISW / Critical Threats",
+      "text": "assesses that the Kremlin is exploiting the absence of a US signature on one version of the 4 Dec European statement to try to split the European and US negotiating teams.",
+      "source": {
+       "name": "ISW, 5 Dec",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026"
+      }
+     },
+     {
+      "who": "Carnegie Europe (Kadri Liik)",
+      "text": "judges that Moscow’s maximalist demands put a deal out of reach, that Russia may keep fighting in the hope of a better position by spring 2027, and that before diplomacy",
+      "quote": "cannons will keep doing the talking",
+      "source": {
+       "name": "Carnegie Europe, 19 Nov",
+       "url": "https://carnegieendowment.org/europe/strategic-europe/2026/11/how-realistic-is-peace-in-ukraine"
+      }
+     },
+     {
+      "who": "FIIA (Sinikukka Saari)",
+      "text": "argues that Moscow seeks to tie a Ukraine settlement to a wider renegotiation of Europe’s security order and uses the prospect of a broad deal to divide the West, while Washington",
+      "quote": "cannot negotiate on Europe’s behalf",
+      "source": {
+       "name": "FIIA Comment, 24 Nov",
+       "url": "https://fiia.fi/en/publication/europe-under-pressure-from-russia-and-the-us"
+      }
+     }
+    ],
+    "divergence": "The E5, EU, NATO and UKR said on 4 Dec they were ready for envoy-level talks and asked Moscow to set a date; Kremlin spokesman Peskov said the same day that European participation was questionable, and Politico reports Europeans themselves differ on whether NATO–Russia talks should wait for a ceasefire (as reported by h.ua, 7 Dec).",
+    "indicators": [
+     "a date and venue for the next round of talks including Russia",
+     "a Russian position on European participation",
+     "agreement on a joint US–European negotiating position",
+     "a pause in Russian strikes on the energy grid"
+    ],
+    "judgement": "A general ceasefire by the end of January remains unlikely: no date has been set for talks, Moscow is questioning European participation, and Russia carried out another large combined strike on 4–5 Dec. A joint US–European position would strengthen the negotiating track but would not bind Russia; partial steps such as a prisoner exchange are more plausible. A Russian agreement to a dated round of talks on a ceasefire framework would change this view.",
+    "fr": {
+     "q": "Un cessez-le-feu entrera-t-il en vigueur en Ukraine d’ici fin janvier 2027 ?",
+     "analysts": [
+      {
+       "text": "estime que le Kremlin exploite l’absence de signature américaine sur une version de la déclaration européenne du 4 déc. pour tenter de diviser les équipes de négociation européenne et américaine.",
+       "quote": null
+      },
+      {
+       "text": "juge que les exigences maximalistes de Moscou rendent un accord hors de portée, que la Russie pourrait continuer à se battre dans l’espoir d’une meilleure position au printemps 2027 et qu’avant la diplomatie,",
+       "quote": "les canons continueront de parler (traduit de l’anglais)"
+      },
+      {
+       "text": "soutient que Moscou cherche à lier un règlement en Ukraine à une renégociation plus large de l’ordre de sécurité européen et se sert de la perspective d’un grand accord pour diviser l’Occident, alors que Washington",
+       "quote": "ne peut pas négocier au nom de l’Europe (traduit de l’anglais)"
+      }
+     ],
+     "divergence": "Les E5, l’UE, l’OTAN et l’UKR se sont dits prêts le 4 déc. à des pourparlers au niveau des émissaires et ont demandé à Moscou de fixer une date ; le porte-parole du Kremlin Peskov a jugé le même jour la participation européenne discutable, et Politico rapporte que les Européens divergent eux-mêmes sur la question de savoir si des pourparlers OTAN–Russie doivent attendre un cessez-le-feu (selon h.ua, 7 déc.).",
+     "indicators": [
+      "une date et un lieu pour la prochaine série de pourparlers incluant la Russie",
+      "une position russe sur la participation européenne",
+      "un accord sur une position de négociation commune États-Unis–Europe",
+      "une pause des frappes russes sur le réseau électrique"
+     ],
+     "judgement": "Un cessez-le-feu général d’ici fin janvier reste peu probable : aucune date de pourparlers n’est fixée, Moscou conteste la participation européenne et la Russie a mené une nouvelle frappe combinée massive dans la nuit du 4 au 5 déc. Une position commune américano-européenne renforcerait la voie de la négociation sans engager la Russie ; des mesures partielles comme un échange de prisonniers sont plus plausibles. Un accord russe sur une série de pourparlers datée portant sur un cadre de cessez-le-feu modifierait cette appréciation."
+    }
+   },
+   {
+    "q": "Will the European Council agree the €45 billion instrument for Ukraine’s 2027 needs at its 17–18 December meeting?",
+    "likelihood": "likely",
+    "analysts": [
+     {
+      "who": "Kiel Institute (Trebesch et al.)",
+      "text": "warns that the decision alone will not close the gap:",
+      "quote": "Even with a new EU loan, Ukraine risks a major funding gap in 2027.",
+      "source": {
+       "name": "Kiel Policy Brief 222, Nov 2026",
+       "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/928db486-4c92-4737-8e25-6ef6a02e82a8-KPB_222.pdf"
+      }
+     },
+     {
+      "who": "Kiel Institute",
+      "text": "adds that the EU has become Ukraine’s last major lender, that no other donor can make up for EU shortfalls, and that payment delays are likely to persist or worsen.",
+      "source": {
+       "name": "Kiel Policy Brief 222, Nov 2026",
+       "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/928db486-4c92-4737-8e25-6ef6a02e82a8-KPB_222.pdf"
+      }
+     }
+    ],
+    "divergence": "Chancellor Merz wants all member states to share the cost and has threatened to hold up the 2028–2034 budget; PM Babiš called this “completely absurd”, PM Fico called the civilian-only option a trick, and PM Magyar wants each state to decide how its money is used (as reported by Kyiv Independent, 27 Nov).",
+    "indicators": [
+     "a new exemption formula for SVK, HUN and CZE, as for the €90 billion loan in December 2025",
+     "BGR’s participation limited to the non-military component",
+     "linkage to the 2028–2034 budget negotiation",
+     "the first disbursement date in 2027"
+    ],
+    "judgement": "With 24 member states in favour and last year’s precedent of an opt-out for the same three states, an agreement in some form on 17–18 Dec remains more likely than not; no public compromise text had emerged by 7 Dec. The linkage to the 2028–2034 budget raises the risk of a slide past the summit, and even a deal leaves part of the €70 billion 2027 gap the Commission identified uncovered. A refusal by the holdouts to accept any exemption formula would lower this to even.",
+    "fr": {
+     "q": "Le Conseil européen des 17 et 18 décembre adoptera-t-il l’instrument de 45 Md€ pour les besoins ukrainiens de 2027 ?",
+     "analysts": [
+      {
+       "text": "avertit que la décision ne suffira pas à combler le déficit :",
+       "quote": "Même avec un nouveau prêt de l’UE, l’Ukraine risque un important déficit de financement en 2027 (traduit de l’anglais)."
+      },
+      {
+       "text": "ajoute que l’UE est devenue le dernier grand prêteur de l’Ukraine, qu’aucun autre donateur ne peut compenser ses manques et que les retards de paiement devraient persister, voire s’aggraver.",
+       "quote": null
+      }
+     ],
+     "divergence": "Le chancelier Merz veut que tous les États membres partagent le coût et a menacé de bloquer le budget 2028-2034 ; le Premier ministre Babiš a jugé cela « complètement absurde », le Premier ministre Fico a qualifié l’option purement civile de manœuvre, et le Premier ministre Magyar veut que chaque État décide de l’usage de sa contribution (selon Kyiv Independent, 27 nov.).",
+     "indicators": [
+      "une nouvelle formule d’exemption pour la SVK, la HUN et la CZE, comme pour le prêt de 90 Md€ de décembre 2025",
+      "la participation de la BGR limitée au volet non militaire",
+      "le lien avec la négociation du budget 2028-2034",
+      "la date du premier décaissement en 2027"
+     ],
+     "judgement": "Avec 24 États membres favorables et le précédent de l’an dernier, où les trois mêmes États avaient obtenu une exemption, un accord sous une forme ou une autre les 17 et 18 déc. reste plus probable qu’improbable ; aucun texte de compromis public n’était apparu au 7 déc. Le lien avec le budget 2028-2034 accroît le risque d’un report au-delà du sommet, et même un accord laisserait non couverte une partie du déficit de 70 Md€ pour 2027 identifié par la Commission. Un refus des États réticents d’accepter toute formule d’exemption ramènerait cette appréciation à « incertain »."
+    }
+   },
+   {
+    "q": "Will Russian hybrid pressure on European NATO states increase over the winter?",
+    "likelihood": "likely",
+    "analysts": [
+     {
+      "who": "IISS",
+      "text": "finds that Russia systematically exploits weaknesses in European infrastructure, recruits proxies online, and faces",
+      "quote": "a lack of coordination, credible deterrence and effective punitive measures",
+      "source": {
+       "name": "IISS report, via Militär Aktuell",
+       "url": "https://militaeraktuell.at/en/iiss-report-russia-wages-sabotage-war-against-europe/"
+      }
+     },
+     {
+      "who": "ICDS (Henrik Praks)",
+      "text": "judges that Estonia’s border closure will not by itself much reduce sabotage risk, since Russian services increasingly recruit people already inside Schengen, and that its purpose is to raise the Kremlin’s costs; he calls for coordinated EU sanctions.",
+      "source": {
+       "name": "ICDS, 1 Dec",
+       "url": "https://icds.ee/en/closing-estonias-border-with-russia-a-response-to-escalating-russian-hostile-activities/"
+      }
+     },
+     {
+      "who": "Atlantic Council (Torrey Taussig)",
+      "text": "argues that warnings alone are unlikely to deter Moscow and that",
+      "quote": "Without tougher action, the attacks will continue to escalate.",
+      "source": {
+       "name": "Atlantic Council, 4 Dec",
+       "url": "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/"
+      }
+     }
+    ],
+    "divergence": "Front-line responses still differ: EST closed its road crossings with RUS for six months from 30 Nov–1 Dec, while LVA kept its crossings open with tighter controls and LTU plans no change (OSW, 2 Dec; LSM, 2 Dec).",
+    "indicators": [
+     "official attributions or arrests in POL, the Baltic states, GER and the UK",
+     "drone incursions, reconnaissance flights and GPS interference around the Baltic",
+     "incidents against firms supplying UKR",
+     "a coordinated European response (sanctions on sabotage networks, Schengen access rules)"
+    ],
+    "judgement": "A sustained or higher level of incidents remains likely: POL intercepted a Russian Il-20 over the Baltic four times in six days (1–6 Dec), and POL police say the two suspects handed over by GER on 3 Dec for the Starlink station arson acted on Russian services’ orders. Deniable actions remain more likely than overt escalation against a NATO state. A clear drop in attributed incidents through January would change this view.",
+    "fr": {
+     "q": "La pression hybride russe sur les États européens de l’OTAN s’accentuera-t-elle cet hiver ?",
+     "analysts": [
+      {
+       "text": "constate que la Russie exploite systématiquement les faiblesses des infrastructures européennes, recrute des intermédiaires en ligne et se heurte à",
+       "quote": "un manque de coordination, de dissuasion crédible et de mesures punitives efficaces (traduit de l’anglais)"
+      },
+      {
+       "text": "estime que la fermeture de la frontière estonienne ne réduira pas beaucoup à elle seule le risque de sabotage, les services russes recrutant de plus en plus des personnes déjà présentes dans l’espace Schengen, et qu’elle vise à alourdir le coût pour le Kremlin ; il appelle à des sanctions coordonnées de l’UE.",
+       "quote": null
+      },
+      {
+       "text": "soutient que de simples avertissements ont peu de chances de dissuader Moscou et que",
+       "quote": "sans action plus ferme, les attaques continueront de s’intensifier (traduit de l’anglais)."
+      }
+     ],
+     "divergence": "Les réponses des pays de première ligne divergent toujours : l’EST a fermé pour six mois ses points de passage routiers avec la RUS à partir des 30 nov.–1er déc., tandis que la LVA a maintenu les siens ouverts avec des contrôles renforcés et que la LTU n’envisage aucun changement (OSW, 2 déc. ; LSM, 2 déc.).",
+     "indicators": [
+      "attributions officielles ou arrestations en POL, dans les États baltes, en GER et au Royaume-Uni",
+      "incursions de drones, vols de reconnaissance et brouillage GPS autour de la Baltique",
+      "incidents visant des entreprises fournissant l’UKR",
+      "une réponse européenne coordonnée (sanctions contre les réseaux de sabotage, règles d’accès à l’espace Schengen)"
+     ],
+     "judgement": "Un niveau d’incidents soutenu ou plus élevé reste probable : la POL a intercepté un Il-20 russe au-dessus de la Baltique quatre fois en six jours (1er–6 déc.), et la police polonaise affirme que les deux suspects remis par la GER le 3 déc. pour l’incendie de la station Starlink agissaient sur ordre des services russes. Des actions niables restent plus probables qu’une escalade ouverte contre un État de l’OTAN. Une nette baisse des incidents attribués d’ici fin janvier modifierait cette appréciation."
+    }
+   },
+   {
+    "q": "Will NATO allies agree a common position allowing Russian missiles to be intercepted over Ukraine before the end of January 2027?",
+    "likelihood": "unlikely",
+    "analysts": [
+     {
+      "who": "Atlantic Council (Torrey Taussig)",
+      "text": "notes that POL’s proposal failed to reach consensus at the NATO foreign ministers’ meeting because several European allies, including GER, raised escalation concerns, and argues NATO should back national and coalition measures without waiting for consensus.",
+      "source": {
+       "name": "Atlantic Council, 4 Dec",
+       "url": "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/"
+      }
+     }
+    ],
+    "divergence": "Secretary of State Rubio said on 2 Dec that a country under attack may defend itself, subject to coordination with UKR; UK Defence Secretary Streeting did not rule out UK support and French Foreign Minister Barrot backed careful examination, while SecGen Rutte said there was no consensus (Defence24, 2 and 6 Dec). Kremlin spokesman Peskov called it a confrontational step (TASS, 3 Dec).",
+    "indicators": [
+     "a NATO or North Atlantic Council decision on the proposal",
+     "a POL–UKR coordination arrangement or a coalition of willing states acting outside NATO",
+     "POL’s eastern-border no-fly zone regulation, expected late December or early January",
+     "further Russian missiles or drones entering allied airspace"
+    ],
+    "judgement": "An alliance-wide position within two months is unlikely: consensus is required and GER and others have voiced escalation concerns, as NATO already rejected a similar Polish proposal in 2024. A national or small-coalition arrangement with UKR, or POL’s planned eastern-border no-fly zone, is more plausible than a NATO decision. A new incident causing casualties on allied territory could shift positions quickly.",
+    "fr": {
+     "q": "Les Alliés de l’OTAN s’accorderont-ils, d’ici fin janvier 2027, sur une position commune permettant d’intercepter des missiles russes au-dessus de l’Ukraine ?",
+     "analysts": [
+      {
+       "text": "relève que la proposition polonaise n’a pas obtenu de consensus à la réunion des ministres des Affaires étrangères de l’OTAN, plusieurs Alliés européens, dont la GER, ayant fait part de craintes d’escalade, et plaide pour que l’OTAN soutienne des mesures nationales ou de coalition sans attendre le consensus.",
+       "quote": null
+      }
+     ],
+     "divergence": "Le secrétaire d’État Rubio a dit le 2 déc. qu’un pays attaqué peut se défendre, sous réserve d’une coordination avec l’UKR ; le ministre britannique de la Défense Streeting n’a pas exclu un soutien du Royaume-Uni et le ministre français des Affaires étrangères Barrot a appuyé un examen attentif, tandis que le secrétaire général Rutte a constaté l’absence de consensus (Defence24, 2 et 6 déc.). Le porte-parole du Kremlin Peskov a parlé d’une mesure conflictuelle (TASS, 3 déc.).",
+     "indicators": [
+      "une décision de l’OTAN ou du Conseil de l’Atlantique Nord sur la proposition",
+      "un dispositif de coordination POL–UKR ou une coalition d’États volontaires agissant hors OTAN",
+      "le règlement polonais sur une zone d’exclusion aérienne à la frontière orientale, attendu fin décembre ou début janvier",
+      "de nouveaux missiles ou drones russes pénétrant l’espace aérien allié"
+     ],
+     "judgement": "Une position de l’ensemble de l’Alliance d’ici deux mois est peu probable : le consensus est requis et la GER, entre autres, a exprimé des craintes d’escalade, l’OTAN ayant déjà rejeté une proposition polonaise similaire en 2024. Un arrangement national ou de petite coalition avec l’UKR, ou la zone d’exclusion aérienne prévue par la POL à sa frontière orientale, est plus plausible qu’une décision de l’OTAN. Un nouvel incident faisant des victimes sur le territoire allié pourrait faire évoluer rapidement les positions."
+    }
+   }
+  ],
+  "fr": {
+   "horizon": "jusqu’à fin janvier 2027",
+   "intro": "Édition du lundi. Quatre questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples.",
+   "review": "Les trois questions de la semaine dernière restent ouvertes. Cessez-le-feu : aucune date de pourparlers n’est fixée, Moscou a contesté le 4 déc. la participation européenne et a de nouveau frappé l’UKR dans la nuit du 4 au 5 déc., ce qui confirme notre « peu probable ». Financement de l’UE : aucun compromis n’est apparu avant le sommet des 17 et 18 déc. Pression hybride : quatre interceptions d’Il-20 au large de la POL en six jours et une affaire d’incendie liée aux services russes transférée à la POL confortent notre « probable »."
+  }
+ },
+ {
   "weekStart": "2026-11-28",
   "weekEnd": "2026-12-04",
   "updatedAt": "2026-12-04T06:32:54Z",
