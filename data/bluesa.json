@@ -3,7 +3,7 @@
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
   "status": "draft",
-  "updatedAt": "2026-12-07T07:05:00Z",
+  "updatedAt": "2026-12-08T05:40:00Z",
   "sections": [
    {
     "title": "",
@@ -11,6 +11,31 @@
      "title": ""
     },
     "paragraphs": [
+     {
+      "date": "2026-12-07",
+      "text": "At the International Crimea Platform in London on 7 Dec, UK PM Burnham said the UK does not recognise Russia’s seizure of Crimea and will provide “a significant new package of storm shadow missiles” to UKR, alongside an “enduring commitment to 3 billion pounds a year in military support”. Euronews and the Kyiv Independent report that deliveries start in January 2027; no number of missiles has been given. Zelensky, in London, thanked Burnham for the package and said GBR “must play a very important role in the negotiation process”.",
+      "fr": {
+       "text": "À la Plateforme internationale pour la Crimée à Londres le 7 déc., le Premier ministre britannique Burnham a dit que le Royaume-Uni ne reconnaît pas la saisie de la Crimée par la Russie et fournira à l’UKR « un nouveau lot important de missiles Storm Shadow », en plus d’un « engagement durable de 3 milliards de livres par an » d’aide militaire. Euronews et le Kyiv Independent rapportent que les livraisons commenceraient en janvier 2027 ; aucun nombre de missiles n’a été donné. M. Zelensky, à Londres, a remercié M. Burnham pour ce lot et dit que la GBR « doit jouer un rôle très important dans le processus de négociation »."
+      },
+      "sources": [
+       {
+        "name": "GOV.UK, PM speech 7 Dec",
+        "url": "https://www.gov.uk/government/speeches/pm-speech-at-the-international-crimea-platform-7-december-2026"
+       },
+       {
+        "name": "Official website of the President of Ukraine, 7 Dec",
+        "url": "https://www.president.gov.ua/en/news/velika-britaniya-nadaye-ukrayini-novij-paket-raket-storm-sha-107693"
+       },
+       {
+        "name": "Euronews, 7 Dec",
+        "url": "https://www.euronews.com/2026/12/07/uk-to-provide-ukraine-with-significant-new-package-of-storm-shadow-missiles"
+       },
+       {
+        "name": "Kyiv Independent, 7 Dec",
+        "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
+       }
+      ]
+     },
      {
       "date": "2026-12-05",
       "text": "RUS carried out a large combined missile and drone strike on UKR overnight on 4–5 Dec, which ISW reports at 123 drones and 25 Kh-101 cruise missiles plus an unspecified number of ballistic missiles, aimed at energy and civilian infrastructure. ISW’s figures come from its own daily assessment and were not checked against a UKR official readout.",
@@ -96,6 +121,23 @@
      "title": "Négociations sur la guerre RUS-UKR"
     },
     "paragraphs": [
+     {
+      "date": "2026-12-07",
+      "text": "Kremlin spokesman Peskov said on 7 Dec that “we haven’t officially agreed to anything before the New Year”, i.e. no new round of trilateral talks (RUS, UKR, USA) is agreed this year, while adding it would not be right to say the process “has stalled” (TASS; no Kremlin page found). This follows the 4 Dec European call for envoy-level talks, to which Moscow has so far answered by questioning European participation.",
+      "fr": {
+       "text": "Le porte-parole du Kremlin Peskov a dit le 7 déc. que « nous n’avons officiellement rien convenu avant le Nouvel An », c’est-à-dire qu’aucun nouveau cycle de pourparlers trilatéraux (RUS, UKR, USA) n’est convenu cette année, tout en ajoutant qu’il ne serait pas juste de dire que le processus « s’est enlisé » (TASS ; aucune page du Kremlin trouvée). Cela fait suite à l’appel européen du 4 déc. à des pourparlers au niveau des émissaires, auquel Moscou a jusqu’ici répondu en mettant en doute la participation des Européens."
+      },
+      "sources": [
+       {
+        "name": "TASS, 7 Dec (English)",
+        "url": "https://tass.com/politics/2230707"
+       },
+       {
+        "name": "TASS, 7 Dec (Russian)",
+        "url": "https://tass.ru/politika/28391397"
+       }
+      ]
+     },
      {
       "date": "2026-12-05",
       "text": "After the 4 Dec video consultation, the EU, the E5 (FRA, GER, ITA, POL, GBR), NATO and UKR said they are “fully aligned and fully prepared for peace talks with Russia” and asked Moscow to agree on a date; US envoys Witkoff and Kushner and Gen. Grynkewich took part. No date or place has been set for the next round (Kyiv Independent). TASS reports that the German government replaced a first version listing the US as a signatory with one that omits it, blaming a press-office error; ISW assesses that the Kremlin is exploiting this to drive a wedge between the European and US teams. Kushner said on X that the teams are working intensively on a joint position.",
