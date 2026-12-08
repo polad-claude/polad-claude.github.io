@@ -1,5 +1,164 @@
 [
  {
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:40:00Z",
+  "synthesis": "London used the 7 Dec International Crimea Platform to announce a new Storm Shadow package for Ukraine, with deliveries reported to start in January; the Kremlin says no further trilateral round has been agreed before the New Year.",
+  "note": "Four items: the UK, Ukraine, Russia and one ISW publication. Nothing qualifying was found in the 24-hour window for the other main entities, NATO, the EU institutions, China, parliaments or the other states; opposition coverage was incomplete, and the State Department, Kremlin and Russian foreign ministry pages could not be read.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. No new incident retained; the Il-20 interception of 6 Dec was already reported and no other lead could be confirmed by an official or reliable source.",
+  "fr": {
+   "synthesis": "Londres a profité de la Plateforme internationale pour la Crimée du 7 déc. pour annoncer un nouveau lot de missiles Storm Shadow pour l’Ukraine, dont les livraisons commenceraient en janvier ; le Kremlin affirme qu’aucun nouveau cycle trilatéral n’est convenu avant le Nouvel An.",
+   "note": "Quatre éléments : le Royaume-Uni, l’Ukraine, la Russie et une publication de l’ISW. Rien de qualifiant n’a été trouvé dans la fenêtre de 24 heures pour les autres entités principales, l’OTAN, les institutions de l’UE, la Chine, les parlements ou les autres États ; la couverture de l’opposition est incomplète, et les pages du Département d’État, du Kremlin et du ministère russe des Affaires étrangères n’ont pu être lues.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Aucun nouvel incident retenu ; l’interception de l’Il-20 du 6 déc. a déjà été rapportée et aucune autre piste n’a pu être confirmée par une source officielle ou fiable."
+  },
+  "items": [
+   {
+    "entity": "UNITED KINGDOM",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Andy Burnham",
+    "role": "Prime Minister of the United Kingdom",
+    "topic": "At the International Crimea Platform in London: new package of Storm Shadow missiles for Ukraine; UK does not recognise the seizure of Crimea",
+    "date": "2026-12-07",
+    "quotes": [
+     {
+      "text": "The United Kingdom does not recognise Russia’s illegal seizure of Crimea.",
+      "label": "speech, gov.uk (7 Dec)",
+      "paraphrase": false
+     },
+     {
+      "text": "We will provide a significant new package of storm shadow missiles to Ukraine",
+      "label": "speech, gov.uk (7 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The speech also cites an “enduring commitment to 3 billion pounds a year in military support” and says the UK will work through the Coalition of the Willing to make sure strong European solidarity is “right behind” (the page does not say behind what). The speech gives no number of missiles; Euronews and the Kyiv Independent (both 7 Dec) report that deliveries start next month (January 2027).",
+    "sourceName": "GOV.UK (Prime Minister’s Office)",
+    "url": "https://www.gov.uk/government/speeches/pm-speech-at-the-international-crimea-platform-7-december-2026",
+    "fr": {
+     "role": "Premier ministre du Royaume-Uni",
+     "topic": "À la Plateforme internationale pour la Crimée à Londres : nouveau lot de missiles Storm Shadow pour l’Ukraine ; le Royaume-Uni ne reconnaît pas l’annexion de la Crimée",
+     "context": "Le discours cite aussi un « engagement durable de 3 milliards de livres par an » d’aide militaire et dit que le Royaume-Uni œuvrera au sein de la Coalition des volontaires pour que la solidarité européenne soit « juste derrière » (la page ne précise pas derrière quoi). Le discours ne donne pas de nombre de missiles ; Euronews et le Kyiv Independent (7 déc.) rapportent que les livraisons commenceraient le mois prochain (janvier 2027).",
+     "quotes": [
+      {
+       "text": "Le Royaume-Uni ne reconnaît pas la saisie illégale de la Crimée par la Russie.",
+       "label": "discours, gov.uk (7 déc.), traduit de l’anglais"
+      },
+      {
+       "text": "Nous fournirons à l’Ukraine un nouveau lot important de missiles Storm Shadow",
+       "label": "discours, gov.uk (7 déc.), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "In London with Prime Minister Burnham: thanks for the Storm Shadow package, says the UK must play an important role in negotiations",
+    "date": "2026-12-07",
+    "quotes": [
+     {
+      "text": "a strong package of Storm Shadow missiles",
+      "label": "remarks to Burnham, president.gov.ua (7 Dec, 19:53)",
+      "paraphrase": false
+     },
+     {
+      "text": "must play a very important role in the negotiation process",
+      "label": "remarks on the UK, president.gov.ua (7 Dec, 19:53)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page also reports that Burnham said the UK continues to work with partners on Ukraine’s air defence, and that Zelensky stressed air defence is key to the negotiation process. The Kyiv Independent (7 Dec) reports that Zelensky arrived in the UK unannounced on 6 Dec.",
+    "sourceName": "Official website of the President of Ukraine",
+    "url": "https://www.president.gov.ua/en/news/velika-britaniya-nadaye-ukrayini-novij-paket-raket-storm-sha-107693",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "À Londres avec le Premier ministre Burnham : remercie pour le lot de Storm Shadow, dit que le Royaume-Uni doit jouer un rôle important dans les négociations",
+     "context": "La page rapporte aussi que M. Burnham a dit que le Royaume-Uni continue de travailler avec ses partenaires sur la défense aérienne de l’Ukraine, et que M. Zelensky a souligné que la défense aérienne est essentielle au processus de négociation. Le Kyiv Independent (7 déc.) rapporte que M. Zelensky est arrivé au Royaume-Uni de manière inopinée le 6 déc.",
+     "quotes": [
+      {
+       "text": "un lot important de missiles Storm Shadow",
+       "label": "propos à M. Burnham, president.gov.ua (7 déc., 19 h 53), traduit de l’anglais"
+      },
+      {
+       "text": "doit jouer un rôle très important dans le processus de négociation",
+       "label": "propos sur le Royaume-Uni, president.gov.ua (7 déc., 19 h 53), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Dmitry Peskov",
+    "role": "Press Secretary of the President of Russia",
+    "topic": "No agreement yet on a new round of trilateral talks on Ukraine before the New Year; too early to say the process has stalled",
+    "date": "2026-12-07",
+    "quotes": [
+     {
+      "text": "We haven't officially agreed to anything before the New Year",
+      "label": "press briefing, as reported by TASS (7 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Reported by TASS in English (dateline Moscow, 7 Dec) and in Russian (7 Dec, 10:36); no official Kremlin page was found. Peskov added that it would not be right to say the negotiating process “has stalled”. This follows the 4 Dec European call for envoy-level talks.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2230707",
+    "fr": {
+     "role": "Porte-parole du président de la Russie",
+     "topic": "Aucun accord à ce stade sur un nouveau cycle de pourparlers trilatéraux sur l’Ukraine avant le Nouvel An ; trop tôt pour dire que le processus est enlisé",
+     "context": "Rapporté par TASS en anglais (dépêche de Moscou, 7 déc.) et en russe (7 déc., 10 h 36) ; aucune page officielle du Kremlin n’a été trouvée. M. Peskov a ajouté qu’il ne serait pas juste de dire que le processus de négociation « s’est enlisé ». Cela fait suite à l’appel européen du 4 déc. à des pourparlers au niveau des émissaires.",
+     "quotes": [
+      {
+       "text": "Nous n’avons officiellement rien convenu avant le Nouvel An",
+       "label": "point de presse, rapporté par TASS (7 déc.), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "INSTITUTE FOR THE STUDY OF WAR (ISW)",
+    "tier": 1,
+    "category": "thinktank",
+    "sourceType": "publication",
+    "actor": "Institute for the Study of War / Critical Threats (Grace Mappes, Christina Harward, George Barros)",
+    "role": "Daily assessment, 7 December 2026",
+    "docType": "Daily assessment",
+    "topic": "Assesses that Ukraine’s access to Starshield remains critical to its intermediate-range strike campaign and that its forces have reduced casualties",
+    "date": "2026-12-07",
+    "quotes": [
+     {
+      "text": "Ukraine's access to Starshield remains critical for its intermediate-range strike campaign.",
+      "label": "ISW assessment, 7 Dec (assessment time 7:00 PM ET)",
+      "paraphrase": false
+     }
+    ],
+    "context": "ISW’s own assessment, not an official statement. The same edition says Ukrainian forces under Commander-in-Chief Drapatyi have significantly reduced their casualties, and that Peskov rejected the CIA director’s 5 Dec comment that Putin receives “rosier assessments” of the war. It contains no assessment of negotiations, NATO or Europe. The page was read twice.",
+    "sourceName": "Institute for the Study of War / Critical Threats",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-7-2026",
+    "fr": {
+     "role": "Évaluation quotidienne, 7 décembre 2026",
+     "docType": "Évaluation quotidienne",
+     "topic": "Estime que l’accès de l’Ukraine à Starshield reste essentiel à sa campagne de frappes à portée intermédiaire et que ses forces ont réduit leurs pertes",
+     "context": "Évaluation propre à l’ISW, pas une déclaration officielle. La même édition indique que les forces ukrainiennes sous le commandant en chef Drapatyi ont nettement réduit leurs pertes, et que M. Peskov a rejeté le commentaire du 5 déc. du directeur de la CIA selon lequel M. Poutine reçoit des « évaluations plus roses » de la guerre. Elle ne contient aucune évaluation sur les négociations, l’OTAN ou l’Europe. La page a été lue deux fois.",
+     "quotes": [
+      {
+       "text": "L’accès de l’Ukraine à Starshield reste essentiel à sa campagne de frappes à portée intermédiaire.",
+       "label": "évaluation de l’ISW, 7 déc. (arrêtée à 19 h, heure de l’Est), traduit de l’anglais"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-12-07",
   "generatedAt": "2026-12-07T06:50:00Z",
   "synthesis": "Moscow’s answer to the 4 Dec European call for envoy-level talks has been to question European participation (Peskov, 4 Dec) rather than to name a date; ISW assesses it is trying to split the European and US negotiating teams.",
