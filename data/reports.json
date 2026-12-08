@@ -3,11 +3,11 @@
   "date": "2026-12-08",
   "generatedAt": "2026-12-08T05:40:00Z",
   "synthesis": "London used the 7 Dec International Crimea Platform to announce a new Storm Shadow package for Ukraine, with deliveries reported to start in January; the Kremlin says no further trilateral round has been agreed before the New Year.",
-  "note": "Four items: the UK, Ukraine, Russia and one ISW publication. Nothing qualifying was found in the 24-hour window for the other main entities, NATO, the EU institutions, China, parliaments or the other states; opposition coverage was incomplete, and the State Department, Kremlin and Russian foreign ministry pages could not be read.",
+  "note": "Six items: the UK, Ukraine (two), NATO (Rutte), Russia and one ISW publication. Nothing qualifying was found in the 24-hour window for the other main entities, the EU institutions, China, parliaments or the other states; opposition coverage was incomplete, and the State Department, Kremlin and Russian foreign ministry pages could not be read.",
   "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center. No new incident retained; the Il-20 interception of 6 Dec was already reported and no other lead could be confirmed by an official or reliable source.",
   "fr": {
    "synthesis": "Londres a profité de la Plateforme internationale pour la Crimée du 7 déc. pour annoncer un nouveau lot de missiles Storm Shadow pour l’Ukraine, dont les livraisons commenceraient en janvier ; le Kremlin affirme qu’aucun nouveau cycle trilatéral n’est convenu avant le Nouvel An.",
-   "note": "Quatre éléments : le Royaume-Uni, l’Ukraine, la Russie et une publication de l’ISW. Rien de qualifiant n’a été trouvé dans la fenêtre de 24 heures pour les autres entités principales, l’OTAN, les institutions de l’UE, la Chine, les parlements ou les autres États ; la couverture de l’opposition est incomplète, et les pages du Département d’État, du Kremlin et du ministère russe des Affaires étrangères n’ont pu être lues.",
+   "note": "Six éléments : le Royaume-Uni, l’Ukraine (deux), l’OTAN (Rutte), la Russie et une publication de l’ISW. Rien de qualifiant n’a été trouvé dans la fenêtre de 24 heures pour les autres entités principales, les institutions de l’UE, la Chine, les parlements ou les autres États ; la couverture de l’opposition est incomplète, et les pages du Département d’État, du Kremlin et du ministère russe des Affaires étrangères n’ont pu être lues.",
    "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center. Aucun nouvel incident retenu ; l’interception de l’Il-20 du 6 déc. a déjà été rapportée et aucune autre piste n’a pu être confirmée par une source officielle ou fiable."
   },
   "items": [
@@ -87,6 +87,77 @@
       {
        "text": "doit jouer un rôle très important dans le processus de négociation",
        "label": "propos sur le Royaume-Uni, president.gov.ua (7 déc., 19 h 53), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "At the International Crimea Platform parliamentary summit in London: Russia at its weakest on the battlefield in many years; ballistic missiles remain a major problem",
+    "date": "2026-12-07",
+    "quotes": [
+     {
+      "text": "Russia is now at its weakest on the battlefield in many years.",
+      "label": "as reported by Interfax-Ukraine (7 Dec)",
+      "paraphrase": false
+     },
+     {
+      "text": "it is precisely this military strength that gives weight to our diplomacy",
+      "label": "as reported by Interfax-Ukraine (7 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Interfax-Ukraine (7 Dec, 13:20) reports the remarks at the Fifth Parliamentary Summit of the International Crimea Platform in London, and says Zelensky called Russian ballistic missiles a major problem for Ukraine. The same page reports a call to keep sanctions and increase economic pressure on Russia (oil tankers, banks, data centres). A claim that the United States could end the war by pressuring Russia was not found on this page: to be determined.",
+    "sourceName": "Interfax-Ukraine",
+    "url": "https://en.interfax.com.ua/news/general/1248257.html",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Au sommet parlementaire de la Plateforme internationale pour la Crimée à Londres : la Russie est dans sa position la plus faible sur le champ de bataille depuis de nombreuses années ; les missiles balistiques restent un problème majeur",
+     "context": "Interfax-Ukraine (7 déc., 13 h 20) rapporte ces propos au 5e sommet parlementaire de la Plateforme internationale pour la Crimée à Londres, et indique que M. Zelensky a qualifié les missiles balistiques russes de problème majeur pour l’Ukraine. La même page rapporte un appel à maintenir les sanctions et à accroître la pression économique sur la Russie (pétroliers, banques, centres de données). Une affirmation selon laquelle les États-Unis pourraient mettre fin à la guerre en faisant pression sur la Russie n’a pas été trouvée sur cette page : à déterminer.",
+     "quotes": [
+      {
+       "text": "La Russie est aujourd’hui à son plus faible sur le champ de bataille depuis de nombreuses années.",
+       "label": "rapporté par Interfax-Ukraine (7 déc.), traduit de l’anglais"
+      },
+      {
+       "text": "c’est précisément cette force militaire qui donne du poids à notre diplomatie",
+       "label": "rapporté par Interfax-Ukraine (7 déc.), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "NATO",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Mark Rutte",
+    "role": "Secretary General of NATO",
+    "topic": "AI could threaten NATO’s encryption sooner than expected; NATO takes the threat extremely seriously",
+    "date": "2026-12-07",
+    "quotes": [
+     {
+      "text": "Even before this announcement, we took it extremely seriously. But this, of course, is an extra impetus",
+      "label": "remarks to reporters, as reported by Insider Paper (7 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Insider Paper (7 Dec) says Rutte spoke to reporters, without naming a venue, and paraphrases him as saying AI could threaten the Alliance’s encryption sooner than expected and that NATO must keep humans in control of AI. The page does not say which announcement he refers to, and no nato.int page was found: venue and exact wording to be determined. A quote “stay one step ahead” was not found.",
+    "sourceName": "Insider Paper",
+    "url": "https://insiderpaper.com/nato-chief-warns-ai-could-break-alliances-encryption-sooner-than-feared/",
+    "fr": {
+     "role": "Secrétaire général de l’OTAN",
+     "topic": "L’IA pourrait menacer le chiffrement de l’OTAN plus tôt que prévu ; l’OTAN prend la menace extrêmement au sérieux",
+     "context": "Insider Paper (7 déc.) indique que M. Rutte s’est exprimé devant la presse, sans nommer de lieu, et le paraphrase : l’IA pourrait menacer le chiffrement de l’Alliance plus tôt que prévu et l’OTAN doit garder l’humain aux commandes de l’IA. La page ne dit pas à quelle annonce il fait référence et aucune page nato.int n’a été trouvée : lieu et formulation exacte à déterminer. Une citation « rester un pas devant » n’a pas été trouvée.",
+     "quotes": [
+      {
+       "text": "Même avant cette annonce, nous le prenions extrêmement au sérieux. Mais cela constitue bien sûr une impulsion supplémentaire",
+       "label": "propos à la presse, rapportés par Insider Paper (7 déc.), traduit de l’anglais"
       }
      ]
     }
