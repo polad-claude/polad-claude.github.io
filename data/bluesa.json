@@ -3,7 +3,7 @@
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
   "status": "draft",
-  "updatedAt": "2026-12-08T06:41:00Z",
+  "updatedAt": "2026-12-08T08:03:00Z",
   "sections": [
    {
     "title": "",
@@ -46,6 +46,27 @@
        {
         "name": "ISW / Critical Threats, 5 Dec",
         "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-05",
+      "text": "KALININGRAD: on 3 Dec the Russian MoD said it is monitoring the Baltic and would act “decisively and adequately” over reports that European leaders are discussing a blockade and possible annexation of Kaliningrad (TASS). The same day Lithuanian Defence Minister Kaunas said the extra troop deployment on the border was suspended, expecting nothing new from Russia; the Kyiv Independent says the Russian accusations rest on fabricated material. US NATO ambassador Whitaker said on 5 Dec that NATO has no interest in anything offensive towards Russia (TASS, citing LRT).",
+      "fr": {
+       "text": "KALININGRAD : le 3 déc., le ministère russe de la Défense a dit surveiller la Baltique et agir « de façon résolue et adéquate » face à des informations selon lesquelles des dirigeants européens discuteraient d’un blocus et d’une possible annexion de Kaliningrad (TASS). Le même jour, le ministre lituanien de la Défense Kaunas a annoncé la suspension du déploiement de troupes supplémentaires à la frontière, n’attendant rien de nouveau de la Russie ; le Kyiv Independent juge les accusations russes fondées sur des documents fabriqués. L’ambassadeur américain auprès de l’OTAN Whitaker a dit le 5 déc. que l’OTAN n’a aucun intérêt à faire quoi que ce soit d’offensif envers la Russie (TASS, citant LRT)."
+      },
+      "sources": [
+       {
+        "name": "Kyiv Independent, 4 Dec",
+        "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/"
+       },
+       {
+        "name": "TASS, Russian MoD, 3 Dec",
+        "url": "https://tass.ru/armiya-i-opk/28380503"
+       },
+       {
+        "name": "TASS, Whitaker, 5 Dec",
+        "url": "https://tass.ru/mezhdunarodnaya-panorama/28387149"
        }
       ]
      },
