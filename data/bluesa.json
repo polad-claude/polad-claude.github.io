@@ -3,7 +3,7 @@
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
   "status": "draft",
-  "updatedAt": "2026-12-08T05:40:00Z",
+  "updatedAt": "2026-12-08T06:41:00Z",
   "sections": [
    {
     "title": "",
@@ -13,9 +13,9 @@
     "paragraphs": [
      {
       "date": "2026-12-07",
-      "text": "At the International Crimea Platform in London on 7 Dec, UK PM Burnham said the UK does not recognise Russia’s seizure of Crimea and will provide “a significant new package of storm shadow missiles” to UKR, alongside an “enduring commitment to 3 billion pounds a year in military support”. Euronews and the Kyiv Independent report that deliveries start in January 2027; no number of missiles has been given. Zelensky, in London, thanked Burnham for the package and said GBR “must play a very important role in the negotiation process”.",
+      "text": "UK PM Burnham announced on 7 Dec “a significant new package of storm shadow missiles” for UKR, alongside 3 billion pounds a year in military support; press reports say deliveries start in January and no number has been given. Zelensky, in London, thanked him and said GBR “must play a very important role in the negotiation process”.",
       "fr": {
-       "text": "À la Plateforme internationale pour la Crimée à Londres le 7 déc., le Premier ministre britannique Burnham a dit que le Royaume-Uni ne reconnaît pas la saisie de la Crimée par la Russie et fournira à l’UKR « un nouveau lot important de missiles Storm Shadow », en plus d’un « engagement durable de 3 milliards de livres par an » d’aide militaire. Euronews et le Kyiv Independent rapportent que les livraisons commenceraient en janvier 2027 ; aucun nombre de missiles n’a été donné. M. Zelensky, à Londres, a remercié M. Burnham pour ce lot et dit que la GBR « doit jouer un rôle très important dans le processus de négociation »."
+       "text": "Le Premier ministre britannique Burnham a annoncé le 7 déc. « un nouveau lot important de missiles Storm Shadow » pour l’UKR, en plus de 3 milliards de livres par an d’aide militaire ; la presse indique des livraisons dès janvier, sans nombre précisé. M. Zelensky, à Londres, l’a remercié et a dit que la GBR « doit jouer un rôle très important dans le processus de négociation »."
       },
       "sources": [
        {
@@ -38,9 +38,9 @@
      },
      {
       "date": "2026-12-05",
-      "text": "RUS carried out a large combined missile and drone strike on UKR overnight on 4–5 Dec, which ISW reports at 123 drones and 25 Kh-101 cruise missiles plus an unspecified number of ballistic missiles, aimed at energy and civilian infrastructure. ISW’s figures come from its own daily assessment and were not checked against a UKR official readout.",
+      "text": "RUS struck UKR overnight on 4–5 Dec with, per ISW, 123 drones and 25 Kh-101 cruise missiles plus ballistic missiles, aimed at energy and civilian infrastructure (ISW figures, not checked against a UKR readout).",
       "fr": {
-       "text": "La RUS a mené dans la nuit du 4 au 5 déc. une frappe combinée massive de missiles et de drones sur l’UKR, que l’ISW chiffre à 123 drones et 25 missiles de croisière Kh-101, plus un nombre non précisé de missiles balistiques, visant des infrastructures énergétiques et civiles. Les chiffres de l’ISW proviennent de sa propre évaluation quotidienne et n’ont pas été recoupés avec un compte rendu officiel ukrainien."
+       "text": "La RUS a frappé l’UKR dans la nuit du 4 au 5 déc. avec, selon l’ISW, 123 drones et 25 missiles de croisière Kh-101 plus des missiles balistiques, visant des infrastructures énergétiques et civiles (chiffres de l’ISW, non recoupés avec un compte rendu ukrainien)."
       },
       "sources": [
        {
@@ -51,26 +51,9 @@
      },
      {
       "date": "2026-12-06",
-      "text": "On Armed Forces Day (6 Dec) Zelensky said UKR is “defending itself and a free Europe”, that “we will bring the first Gripens” to join the defence of the skies, and that 29 Russian aircraft were destroyed this year; the address did not mention peace talks. On 4 Dec he had announced a minimum take-home pay of 40,000 hryvnia for all components of the defence forces from 1 Jan, a cost of more than 100 billion hryvnia that still needs a budget and parliamentary decision.",
+      "text": "Polish fighters intercepted a Russian Il-20 over the Baltic again on 6 Dec, the fourth time in six days; it did not enter Polish airspace. Defence Minister Kosiniak-Kamysz said Russia is “once again testing Poland’s and NATO’s air defence systems”.",
       "fr": {
-       "text": "Pour la Journée des forces armées (6 déc.), M. Zelensky a dit que l’UKR « se défend et défend une Europe libre », que « nous apporterons les premiers Gripen » pour participer à la défense du ciel, et que 29 aéronefs russes ont été détruits cette année ; l’allocution ne mentionne pas les pourparlers de paix. Le 4 déc., il avait annoncé une solde nette minimale de 40 000 hryvnias pour toutes les composantes des forces de défense à partir du 1er janv., pour un coût de plus de 100 milliards de hryvnias qui nécessite encore une décision budgétaire et parlementaire."
-      },
-      "sources": [
-       {
-        "name": "Official website of the President of Ukraine (address, 6 Dec)",
-        "url": "https://www.president.gov.ua/en/news/zvernennya-prezidenta-ukrayini-z-nagodi-dnya-zbrojnih-sil-uk-107661"
-       },
-       {
-        "name": "Official website of the President of Ukraine (pay decision, 4 Dec)",
-        "url": "https://www.president.gov.ua/en/news/virishili-sho-z-1-sichnya-nastupnogo-roku-v-usih-skladovih-s-107653"
-       }
-      ]
-     },
-     {
-      "date": "2026-12-06",
-      "text": "Polish fighters from Malbork intercepted a Russian Il-20 reconnaissance aircraft over the Baltic again on 6 Dec, about 20 km north-west of Ustka: the fourth such interception in six days, after 1, 2 and 4 Dec. Defence Minister Kosiniak-Kamysz said on X on 4 Dec that “Russia is once again testing Poland’s and NATO’s air defence systems”; the aircraft flew without transponder or flight plan and did not enter Polish airspace.",
-      "fr": {
-       "text": "Des chasseurs polonais de Malbork ont de nouveau intercepté le 6 déc. un avion de reconnaissance russe Il-20 au-dessus de la Baltique, à environ 20 km au nord-ouest d’Ustka : quatrième interception en six jours, après celles des 1er, 2 et 4 déc. Le ministre de la Défense Kosiniak-Kamysz a écrit sur X le 4 déc. que « la Russie teste une fois de plus les systèmes de défense aérienne de la Pologne et de l’OTAN » ; l’appareil volait sans transpondeur ni plan de vol et n’est pas entré dans l’espace aérien polonais."
+       "text": "Des chasseurs polonais ont de nouveau intercepté un Il-20 russe au-dessus de la Baltique le 6 déc., pour la quatrième fois en six jours ; il n’est pas entré dans l’espace aérien polonais. Le ministre de la Défense Kosiniak-Kamysz dit que la Russie « teste une fois de plus les systèmes de défense aérienne de la Pologne et de l’OTAN »."
       },
       "sources": [
        {
@@ -84,32 +67,19 @@
       ]
      },
      {
-      "date": "2026-12-05",
-      "text": "GER Foreign Minister Wadephul travels to Pakistan and China on 5–7 Dec and says he will urge Beijing to use its influence on Moscow: “Whoever has influence on Russia’s president must also use it.” The Chinese foreign ministry said on 4 Dec that he visits China on 7 Dec for the ninth China–Germany strategic dialogue on diplomacy and security, and that Polish PM Tusk visits on 7–9 Dec; asked whether Ukraine would come up in Tusk’s talks, its spokesperson did not address it.",
+      "date": "2026-12-06",
+      "text": "On 6 Dec Zelensky said the first Gripens will join UKR’s air defence in the new year; on 4 Dec he announced a 40,000-hryvnia minimum take-home pay for the defence forces from 1 Jan, which still needs a budget and parliamentary decision.",
       "fr": {
-       "text": "Le ministre allemand des Affaires étrangères Wadephul se rend au Pakistan et en Chine du 5 au 7 déc. et dit qu’il demandera à Pékin d’user de son influence sur Moscou : « Quiconque a de l’influence sur le président russe doit aussi l’utiliser. » Le ministère chinois des Affaires étrangères a indiqué le 4 déc. qu’il se rend en Chine le 7 déc. pour le 9e dialogue stratégique sino-allemand sur la diplomatie et la sécurité, et que le Premier ministre polonais Tusk s’y rend du 7 au 9 déc. ; interrogé sur l’éventualité que l’Ukraine soit abordée lors des entretiens de M. Tusk, son porte-parole n’a pas abordé la question."
+       "text": "Le 6 déc., M. Zelensky a dit que les premiers Gripen rejoindront la défense aérienne de l’UKR dans la nouvelle année ; le 4 déc., il a annoncé une solde nette minimale de 40 000 hryvnias pour les forces de défense dès le 1er janv., qui nécessite encore une décision budgétaire et parlementaire."
       },
       "sources": [
        {
-        "name": "Auswärtiges Amt, 5 Dec",
-        "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/asien/2814258-2814258"
+        "name": "Official website of the President of Ukraine (address, 6 Dec)",
+        "url": "https://www.president.gov.ua/en/news/zvernennya-prezidenta-ukrayini-z-nagodi-dnya-zbrojnih-sil-uk-107661"
        },
        {
-        "name": "Chinese Ministry of Foreign Affairs, press conference 4 Dec",
-        "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261204_12073630.html"
-       }
-      ]
-     },
-     {
-      "date": "2026-12-05",
-      "text": "FRA: Meduza, citing Le Monde, reports that a Le Figaro journalist received a Signal message from someone using the name of a real Le Monde journalist, claiming French authorities were hiding a “leak” and had orchestrated a campaign to call the alleged Macron–Burnham transcript fake. Le Monde saw it as an attempt to draw French media into spreading false information. Single source: the Le Monde article could not be opened; no official attribution has been published.",
-      "fr": {
-       "text": "FRA : Meduza, citant Le Monde, rapporte qu’un journaliste du Figaro a reçu sur Signal un message d’une personne usurpant le nom d’un vrai journaliste du Monde, affirmant que les autorités françaises cachaient une « fuite » et avaient orchestré une campagne pour dire fausse la prétendue transcription Macron–Burnham. Le Monde y voit une tentative d’entraîner les médias français à relayer de fausses informations. Source unique : l’article du Monde n’a pu être ouvert ; aucune attribution officielle n’a été publiée."
-      },
-      "sources": [
-       {
-        "name": "Meduza, 5 Dec",
-        "url": "https://meduza.io/news/2026/12/05/zhurnalistku-le-figaro-pytalis-obmanom-privlech-k-rasprostraneniyu-feykovoy-stenogrammy-razgovora-liderov-frantsii-i-velikobritanii"
+        "name": "Official website of the President of Ukraine (pay decision, 4 Dec)",
+        "url": "https://www.president.gov.ua/en/news/virishili-sho-z-1-sichnya-nastupnogo-roku-v-usih-skladovih-s-107653"
        }
       ]
      }
@@ -123,9 +93,9 @@
     "paragraphs": [
      {
       "date": "2026-12-07",
-      "text": "Kremlin spokesman Peskov said on 7 Dec that “we haven’t officially agreed to anything before the New Year”, i.e. no new round of trilateral talks (RUS, UKR, USA) is agreed this year, while adding it would not be right to say the process “has stalled” (TASS; no Kremlin page found). This follows the 4 Dec European call for envoy-level talks, to which Moscow has so far answered by questioning European participation.",
+      "text": "Kremlin spokesman Peskov said on 7 Dec that “we haven’t officially agreed to anything before the New Year”: no new trilateral round (RUS, UKR, USA) is agreed this year, though it would not be right to say the process “has stalled” (TASS).",
       "fr": {
-       "text": "Le porte-parole du Kremlin Peskov a dit le 7 déc. que « nous n’avons officiellement rien convenu avant le Nouvel An », c’est-à-dire qu’aucun nouveau cycle de pourparlers trilatéraux (RUS, UKR, USA) n’est convenu cette année, tout en ajoutant qu’il ne serait pas juste de dire que le processus « s’est enlisé » (TASS ; aucune page du Kremlin trouvée). Cela fait suite à l’appel européen du 4 déc. à des pourparlers au niveau des émissaires, auquel Moscou a jusqu’ici répondu en mettant en doute la participation des Européens."
+       "text": "Le porte-parole du Kremlin Peskov a dit le 7 déc. que « nous n’avons officiellement rien convenu avant le Nouvel An » : aucun nouveau cycle trilatéral (RUS, UKR, USA) n’est convenu cette année, mais il ne serait pas juste de dire que le processus « s’est enlisé » (TASS)."
       },
       "sources": [
        {
@@ -140,9 +110,9 @@
      },
      {
       "date": "2026-12-05",
-      "text": "After the 4 Dec video consultation, the EU, the E5 (FRA, GER, ITA, POL, GBR), NATO and UKR said they are “fully aligned and fully prepared for peace talks with Russia” and asked Moscow to agree on a date; US envoys Witkoff and Kushner and Gen. Grynkewich took part. No date or place has been set for the next round (Kyiv Independent). TASS reports that the German government replaced a first version listing the US as a signatory with one that omits it, blaming a press-office error; ISW assesses that the Kremlin is exploiting this to drive a wedge between the European and US teams. Kushner said on X that the teams are working intensively on a joint position.",
+      "text": "After the 4 Dec consultation, the EU, the E5 (FRA, GER, ITA, POL, GBR), NATO and UKR said they are “fully aligned and fully prepared for peace talks with Russia” and asked Moscow for a date; no date or place has been set (Kyiv Independent).",
       "fr": {
-       "text": "Après la consultation par visioconférence du 4 déc., l’UE, le E5 (FRA, ALL, ITA, POL, GBR), l’OTAN et l’UKR se sont dits « pleinement alignés et pleinement prêts à des pourparlers de paix avec la Russie » et ont demandé à Moscou de convenir d’une date ; les émissaires américains Witkoff et Kushner et le général Grynkewich y ont participé. Aucune date ni aucun lieu n’est fixé pour le prochain cycle (Kyiv Independent). TASS rapporte que le gouvernement allemand a remplacé une première version qui citait les États-Unis comme signataire par une version qui les omet, en invoquant une erreur du service de presse ; l’ISW estime que le Kremlin l’exploite pour creuser un fossé entre les équipes européenne et américaine. M. Kushner a écrit sur X que les équipes travaillent intensivement à une position commune."
+       "text": "Après la consultation du 4 déc., l’UE, le E5 (FRA, ALL, ITA, POL, GBR), l’OTAN et l’UKR se sont dits « pleinement alignés et pleinement prêts à des pourparlers de paix avec la Russie » et ont demandé une date à Moscou ; aucune date ni aucun lieu n’est fixé (Kyiv Independent)."
       },
       "sources": [
        {
@@ -152,39 +122,6 @@
        {
         "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
-       },
-       {
-        "name": "TASS, 5 Dec",
-        "url": "https://tass.com/world/2230037"
-       },
-       {
-        "name": "ISW / Critical Threats, 5 Dec",
-        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026"
-       }
-      ]
-     },
-     {
-      "date": "2026-12-05",
-      "text": "FRA and GBR said in a joint statement on 4 Dec that the alleged Macron–Burnham call did not take place, calling the accusations disinformation and “a new low for the Kremlin”, and asked Russia to commit to the next round of talks. Kremlin spokesman Peskov said on 4 Dec that “clarification is needed as to what the Europeans’ true intentions actually are” and that the call makes European participation questionable (TASS). At the Doha Forum on 5 Dec, FM Lavrov said UKR will never join NATO (“Never, under no circumstances”) and criticised FRA and GBR plans for “stabilization forces” (TASS; the ministry’s transcript could not be opened).",
-      "fr": {
-       "text": "La FRA et la GBR ont indiqué dans une déclaration conjointe le 4 déc. que l’appel Macron–Burnham allégué n’a pas eu lieu, qualifiant les accusations de désinformation et de « nouveau plus bas pour le Kremlin », et ont demandé à la Russie de s’engager dans le prochain cycle de pourparlers. Le porte-parole du Kremlin Peskov a dit le 4 déc. qu’« il faut clarifier quelles sont réellement les intentions des Européens » et que l’appel rend leur participation discutable (TASS). Au Forum de Doha le 5 déc., le ministre Lavrov a dit que l’UKR n’adhérera jamais à l’OTAN (« Jamais, en aucun cas ») et critiqué les projets français et britanniques de « forces de stabilisation » (TASS ; la transcription du ministère n’a pu être ouverte)."
-      },
-      "sources": [
-       {
-        "name": "Élysée, joint statement 4 Dec",
-        "url": "https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee"
-       },
-       {
-        "name": "GOV.UK, joint statement 4 Dec",
-        "url": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026"
-       },
-       {
-        "name": "TASS, Peskov 4 Dec",
-        "url": "https://tass.com/politics/2229571"
-       },
-       {
-        "name": "TASS, Lavrov 5 Dec",
-        "url": "https://tass.com/politics/2230099"
        }
       ]
      }
