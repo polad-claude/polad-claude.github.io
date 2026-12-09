@@ -3,7 +3,7 @@
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
   "status": "draft",
-  "updatedAt": "2026-12-08T08:03:00Z",
+  "updatedAt": "2026-12-09T06:50:00Z",
   "sections": [
    {
     "title": "",
@@ -11,6 +11,27 @@
      "title": ""
     },
     "paragraphs": [
+     {
+      "date": "2026-12-08",
+      "text": "NUCLEAR: after meeting Xi in Beijing on 8 Dec, Polish PM Tusk said China would “very systematically” oppose any Russian use of nuclear weapons (Defence24, translated; TVP World reports the same). This is Tusk’s account: the Chinese readout of the Xi meeting does not mention Ukraine, Russia or nuclear weapons.",
+      "fr": {
+       "text": "NUCLÉAIRE : après sa rencontre avec M. Xi à Pékin le 8 déc., le Premier ministre polonais Tusk a dit que la Chine s’opposerait « très systématiquement » à tout emploi russe de l’arme nucléaire (Defence24, traduit ; TVP World rapporte la même chose). C’est le récit de M. Tusk : le compte rendu chinois de l’entretien avec M. Xi ne mentionne ni l’Ukraine, ni la Russie, ni l’arme nucléaire."
+      },
+      "sources": [
+       {
+        "name": "Defence24, 8 Dec",
+        "url": "https://defence24.pl/geopolityka/tusk-rozmawial-z-xi-jinpingiem-w-tle-wojna-na-ukrainie-i-bron-jadrowa"
+       },
+       {
+        "name": "TVP World, 8 Dec",
+        "url": "https://tvpworld.com/96936786/tusk-china-has-stabilizing-effect-on-russian-nuclear-threat"
+       },
+       {
+        "name": "Chinese Ministry of Foreign Affairs, readout 8 Dec",
+        "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261208_12075395.html"
+       }
+      ]
+     },
      {
       "date": "2026-12-07",
       "text": "UK PM Burnham announced on 7 Dec “a significant new package of storm shadow missiles” for UKR, alongside 3 billion pounds a year in military support; press reports say deliveries start in January and no number has been given. Zelensky, in London, thanked him and said GBR “must play a very important role in the negotiation process”.",
@@ -38,19 +59,6 @@
      },
      {
       "date": "2026-12-05",
-      "text": "RUS struck UKR overnight on 4–5 Dec with, per ISW, 123 drones and 25 Kh-101 cruise missiles plus ballistic missiles, aimed at energy and civilian infrastructure (ISW figures, not checked against a UKR readout).",
-      "fr": {
-       "text": "La RUS a frappé l’UKR dans la nuit du 4 au 5 déc. avec, selon l’ISW, 123 drones et 25 missiles de croisière Kh-101 plus des missiles balistiques, visant des infrastructures énergétiques et civiles (chiffres de l’ISW, non recoupés avec un compte rendu ukrainien)."
-      },
-      "sources": [
-       {
-        "name": "ISW / Critical Threats, 5 Dec",
-        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026"
-       }
-      ]
-     },
-     {
-      "date": "2026-12-05",
       "text": "KALININGRAD: on 3 Dec the Russian MoD said it is monitoring the Baltic and would act “decisively and adequately” over reports that European leaders are discussing a blockade and possible annexation of Kaliningrad (TASS). The same day Lithuanian Defence Minister Kaunas said the extra troop deployment on the border was suspended, expecting nothing new from Russia; the Kyiv Independent says the Russian accusations rest on fabricated material. US NATO ambassador Whitaker said on 5 Dec that NATO has no interest in anything offensive towards Russia (TASS, citing LRT).",
       "fr": {
        "text": "KALININGRAD : le 3 déc., le ministère russe de la Défense a dit surveiller la Baltique et agir « de façon résolue et adéquate » face à des informations selon lesquelles des dirigeants européens discuteraient d’un blocus et d’une possible annexion de Kaliningrad (TASS). Le même jour, le ministre lituanien de la Défense Kaunas a annoncé la suspension du déploiement de troupes supplémentaires à la frontière, n’attendant rien de nouveau de la Russie ; le Kyiv Independent juge les accusations russes fondées sur des documents fabriqués. L’ambassadeur américain auprès de l’OTAN Whitaker a dit le 5 déc. que l’OTAN n’a aucun intérêt à faire quoi que ce soit d’offensif envers la Russie (TASS, citant LRT)."
@@ -71,36 +79,40 @@
       ]
      },
      {
-      "date": "2026-12-06",
-      "text": "Polish fighters intercepted a Russian Il-20 over the Baltic again on 6 Dec, the fourth time in six days; it did not enter Polish airspace. Defence Minister Kosiniak-Kamysz said Russia is “once again testing Poland’s and NATO’s air defence systems”.",
+      "date": "2026-12-08",
+      "text": "In Helsinki on 8 Dec Zelensky announced a new Finnish support package of more than 340 million euros including air defence (contents undisclosed), and 115 million euros raised for shelters. He asked the Finnish Parliament to keep supplying air defence and energy equipment. On 6 Dec he had said the first Gripens will join UKR’s air defence in the new year.",
       "fr": {
-       "text": "Des chasseurs polonais ont de nouveau intercepté un Il-20 russe au-dessus de la Baltique le 6 déc., pour la quatrième fois en six jours ; il n’est pas entré dans l’espace aérien polonais. Le ministre de la Défense Kosiniak-Kamysz dit que la Russie « teste une fois de plus les systèmes de défense aérienne de la Pologne et de l’OTAN »."
+       "text": "À Helsinki le 8 déc., M. Zelensky a annoncé un nouveau paquet d’aide finlandais de plus de 340 millions d’euros incluant la défense aérienne (contenu non divulgué) et 115 millions d’euros réunis pour des abris. Il a demandé au Parlement finlandais de continuer à fournir défense aérienne et équipements énergétiques. Le 6 déc., il avait dit que les premiers Gripen rejoindront la défense aérienne de l’UKR dans la nouvelle année."
       },
       "sources": [
        {
-        "name": "Defence24, 6 Dec",
-        "url": "https://defence24.pl/polityka-obronna/rosyjski-il-20-coraz-blizej-polskiego-wybrzeza-kolejne-przechwycenie-nad-baltykiem"
+        "name": "Official website of the President of Ukraine, press conference 8 Dec",
+        "url": "https://www.president.gov.ua/en/news/zayava-prezidenta-ukrayini-pid-chas-spilnogo-z-premyer-minis-107721"
        },
        {
-        "name": "Polskie Radio, 4 Dec",
-        "url": "https://www.polskieradio.pl/395/7784/Artykul/3760297,polish-fighter-jets-intercept-russian%C2%A0spy-plane-over-baltic-sea-defence-minister"
+        "name": "Official website of the President of Ukraine, shelter summit 8 Dec",
+        "url": "https://www.president.gov.ua/en/news/za-rezultatami-samitu-koaliciyi-ukrittiv-vdalosya-zaluchiti-107725"
+       },
+       {
+        "name": "Official website of the President of Ukraine, address to Parliament 8 Dec",
+        "url": "https://www.president.gov.ua/en/news/v-ukrayini-kozhna-dodatkova-sistema-ppo-perehoplyuvach-i-odi-107737"
+       },
+       {
+        "name": "Official website of the President of Ukraine, Armed Forces Day address 6 Dec",
+        "url": "https://www.president.gov.ua/en/news/zvernennya-prezidenta-ukrayini-z-nagodi-dnya-zbrojnih-sil-uk-107661"
        }
       ]
      },
      {
-      "date": "2026-12-06",
-      "text": "On 6 Dec Zelensky said the first Gripens will join UKR’s air defence in the new year; on 4 Dec he announced a 40,000-hryvnia minimum take-home pay for the defence forces from 1 Jan, which still needs a budget and parliamentary decision.",
+      "date": "2026-12-05",
+      "text": "RUS struck UKR overnight on 4–5 Dec with, per ISW, 123 drones and 25 Kh-101 cruise missiles plus ballistic missiles, aimed at energy and civilian infrastructure (ISW figures, not checked against a UKR readout).",
       "fr": {
-       "text": "Le 6 déc., M. Zelensky a dit que les premiers Gripen rejoindront la défense aérienne de l’UKR dans la nouvelle année ; le 4 déc., il a annoncé une solde nette minimale de 40 000 hryvnias pour les forces de défense dès le 1er janv., qui nécessite encore une décision budgétaire et parlementaire."
+       "text": "La RUS a frappé l’UKR dans la nuit du 4 au 5 déc. avec, selon l’ISW, 123 drones et 25 missiles de croisière Kh-101 plus des missiles balistiques, visant des infrastructures énergétiques et civiles (chiffres de l’ISW, non recoupés avec un compte rendu ukrainien)."
       },
       "sources": [
        {
-        "name": "Official website of the President of Ukraine (address, 6 Dec)",
-        "url": "https://www.president.gov.ua/en/news/zvernennya-prezidenta-ukrayini-z-nagodi-dnya-zbrojnih-sil-uk-107661"
-       },
-       {
-        "name": "Official website of the President of Ukraine (pay decision, 4 Dec)",
-        "url": "https://www.president.gov.ua/en/news/virishili-sho-z-1-sichnya-nastupnogo-roku-v-usih-skladovih-s-107653"
+        "name": "ISW / Critical Threats, 5 Dec",
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026"
        }
       ]
      }
