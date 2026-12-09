@@ -164,13 +164,29 @@ body.tab-bluesa .legend,body.tab-bluesa .seg,body.tab-outlook .legend,body.tab-o
 .chr h3{font:600 14.5px var(--f-body);margin:0 0 2px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .chr h3 span{font:500 12px var(--f-mono);color:var(--muted)}
 .chr .nt{font-size:13px;color:var(--muted);margin:0 0 6px}
-.chr ol{list-style:none;margin:0;padding:0 0 8px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,260px);gap:8px;overflow-x:auto;scroll-snap-type:x proximity}
-.chr li{scroll-snap-align:start;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;line-height:1.4}
-.chr li.k-article4{border-top-color:var(--official)}
-.chr li.k-incident{border-top-color:var(--media)}
-.chr li.k-response{border-top-color:var(--analysis)}
-.chr .d{font:600 12.5px var(--f-mono);color:var(--navy)}
-.chr li a{font-size:12.5px;color:var(--muted)}
+.chr .tlw{overflow-x:auto;padding:4px 0 10px}
+.chr .trk{position:relative;display:flex;min-width:max-content;height:420px;padding:0 20px 0 10px}
+.chr .trk::before{content:"";position:absolute;left:0;right:6px;top:210px;height:3px;background:var(--navy);margin-top:-1px}
+.chr .trk::after{content:"";position:absolute;right:0;top:210px;margin-top:-5px;border:solid transparent;border-width:6px 0 6px 10px;border-left-color:var(--navy)}
+.chr .ev{position:relative;width:160px;flex:none;height:100%}
+.chr .ev .dot{position:absolute;left:50%;top:210px;width:14px;height:14px;margin:-6px 0 0 -7px;border-radius:50%;background:var(--navy);z-index:2}
+.chr .ev.k-article4 .dot{background:var(--official);width:18px;height:18px;margin:-8px 0 0 -9px}
+.chr .ev.k-incident .dot{background:var(--media)}
+.chr .ev.k-response .dot{background:var(--paper);border:3px solid var(--analysis);box-sizing:border-box}
+.chr .ev.last .dot{box-shadow:0 0 0 4px color-mix(in srgb,var(--official) 30%,transparent)}
+.chr .ev .ln{position:absolute;left:50%;border-left:1px dashed var(--muted);width:0}
+.chr .ev.up .ln{top:0;bottom:210px}
+.chr .ev.dn .ln{top:210px;bottom:0}
+.chr .ev .cd{position:absolute;left:50%;width:290px;margin-left:-145px;text-align:center;font-size:12.5px;line-height:1.4;display:flex;flex-direction:column;gap:2px;background:var(--bg);padding:2px 0;z-index:1}
+.chr .ev.up .cd{top:0}
+.chr .ev.dn .cd{bottom:0}
+.chr .ev .d{font:700 12.5px var(--f-mono);color:var(--navy)}
+.chr .ev.k-article4 .d{color:var(--official)}
+.chr .ev a{font-size:11.5px;color:var(--muted)}
+.chr .yrs{display:flex;min-width:max-content;padding:0 20px 0 10px}
+.chr .yrs div{flex:none;text-align:center;font:400 14px var(--f-body);letter-spacing:.08em;color:var(--muted);border-top:1px solid var(--line);padding-top:6px}
+.chr .lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:2px 0 0}
+.chr .lg i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--navy);margin-right:5px;vertical-align:baseline}
 body.tab-bluesa .tl,body.tab-outlook .tl{display:none}
 footer p{margin:0}
 .ico{display:inline-flex;gap:3px;align-items:center;margin-right:6px;vertical-align:-2px}
@@ -417,8 +433,9 @@ function renderChr(){
   el.innerHTML=`<h2>${esc(fr&&S.chr.fr&&S.chr.fr.heading||S.chr.heading||"Timelines")}</h2>`+S.chr.topics.map(tp=>{
     const ti=fr&&tp.fr&&tp.fr.title?tp.fr.title:tp.title,nt=fr&&tp.fr&&tp.fr.note?tp.fr.note:tp.note;
     const evs=(tp.events||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
-    return `<div class="fr5"><h3>${esc(ti)} <span>${evs.length}</span></h3>${nt?`<p class="nt">${esc(nt)}</p>`:""}<ol>${evs.map(e=>`<li class="k-${esc(e.kind||"")}"><span class="d">${esc(fd(e.date,e.endDate))}</span><span>${esc(fr&&e.fr&&e.fr.text?e.fr.text:e.text)}</span><a href="${safe(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.sourceName||t("tlSrc"))}</a></li>`).join("")}</ol></div>`}).join("");
-  el.querySelectorAll("ol").forEach(o=>{o.scrollLeft=o.scrollWidth});
+    const yr=[];evs.forEach(e=>{const y=e.date.slice(0,4);if(yr.length&&yr[yr.length-1][0]===y)yr[yr.length-1][1]++;else yr.push([y,1])});
+    return `<div class="fr5"><h3>${esc(ti)} <span>${evs.length}</span></h3>${nt?`<p class="nt">${esc(nt)}</p>`:""}<div class="tlw"><div class="trk">${evs.map((e,i)=>`<div class="ev ${i%2?"dn":"up"} k-${esc(e.kind||"")}${i===evs.length-1?" last":""}"><span class="dot"></span><span class="ln"></span><div class="cd"><span class="d">${esc(fd(e.date,e.endDate))}</span><span>${esc(fr&&e.fr&&e.fr.text?e.fr.text:e.text)}</span><a href="${safe(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.sourceName||t("tlSrc"))}</a></div></div>`).join("")}</div><div class="yrs">${yr.map(y=>`<div style="width:${y[1]*160}px">${esc(y[0])}</div>`).join("")}</div></div></div>`}).join("");
+  el.querySelectorAll(".tlw").forEach(o=>{o.scrollLeft=o.scrollWidth});
 }
 function renderTl(){
   const el=document.getElementById("tl");
