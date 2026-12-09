@@ -2,9 +2,9 @@
  {
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
-  "updatedAt": "2026-12-07T06:27:36Z",
+  "updatedAt": "2026-12-09T07:30:00Z",
   "horizon": "to the end of January 2027",
-  "intro": "Monday edition. Four questions for the coming weeks, based on recent published analysis; likelihoods are our own and are stated in plain terms.",
+  "intro": "Monday edition. Five questions for the coming weeks, based on recent published analysis; likelihoods are our own and are stated in plain terms.",
   "review": "Last week’s three questions all remain open. Ceasefire: no date has been set for talks, Moscow questioned European participation on 4 Dec and struck UKR again on 4–5 Dec, consistent with our ‘unlikely’. EU funding: no compromise emerged before the 17–18 Dec summit. Hybrid pressure: four Il-20 interceptions off POL in six days and an arson case attributed to Russian services transferred to POL fit our ‘likely’.",
   "cohesion": {
    "dimensions": [
@@ -323,11 +323,78 @@
      ],
      "judgement": "Une position de l’ensemble de l’Alliance d’ici deux mois est peu probable : le consensus est requis et la GER, entre autres, a exprimé des craintes d’escalade, l’OTAN ayant déjà rejeté une proposition polonaise similaire en 2024. Un arrangement national ou de petite coalition avec l’UKR, ou la zone d’exclusion aérienne prévue par la POL à sa frontière orientale, est plus plausible qu’une décision de l’OTAN. Un nouvel incident faisant des victimes sur le territoire allié pourrait faire évoluer rapidement les positions."
     }
+   },
+   {
+    "q": "Seen from Moscow: will Russia soften its core demands on NATO and Ukraine before the end of January 2027?",
+    "likelihood": "unlikely",
+    "analysts": [
+     {
+      "who": "Carnegie Europe (Kadri Liik)",
+      "text": "argues that since Washington’s change of course Moscow has sought to keep the US engaged, keep Europe out and keep Ukraine weakened while pursuing its war aims, and suggests it may be betting on a better position by spring 2027, after a hard Ukrainian winter and a possible change of president in France; she warns this could be a miscalculation.",
+      "source": {
+       "name": "Carnegie Europe, 19 Nov",
+       "url": "https://carnegieendowment.org/europe/strategic-europe/2026/11/how-realistic-is-peace-in-ukraine"
+      }
+     },
+     {
+      "who": "ISW / Critical Threats",
+      "text": "assesses that the Kremlin is trying to drive a wedge between the European and US negotiating teams, that Russia’s main effort remains the capture of Ukraine’s Fortress Belt and of Donetsk Oblast, and that several offensive axes made no advance in the 4–5 Dec reporting.",
+      "source": {
+       "name": "ISW, 5 Dec",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026"
+      }
+     },
+     {
+      "who": "ISW / Critical Threats",
+      "text": "assesses on 8 Dec that the Kremlin is doubling down on demanding NATO’s dismantling, including a rollback to pre-1997 positions, as a condition for talks, while launching 129 drones, 76 of them jet-powered, overnight on 7–8 Dec.",
+      "source": {
+       "name": "ISW, 8 Dec",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-8-2026"
+      }
+     }
+    ],
+    "divergence": "Western analysts differ on how long Moscow can wait: Carnegie’s reading is that Russia may be missing the best moment to end the war, while ISW stresses stalled offensives but a continued strike campaign and unchanged aims. No Russian source is quoted here; the Russian view below is our own inference from observable behaviour.",
+    "indicators": [
+     "a date and venue for the next round of talks, and whether European delegates are allowed in the room",
+     "any change in how Moscow describes its conditions on NATO’s posture and on Donetsk Oblast",
+     "the nightly scale of Russian strikes on the energy grid through January",
+     "signs of preparation for a spring offensive, or of further stalling on the ground",
+     "French and other European political calendars that Moscow may be counting on",
+     "any new US pressure on Kyiv or Moscow that changes the cost–benefit balance"
+    ],
+    "judgement": "OUR READING OF MOSCOW’S CALCULATION (our own inference, no Russian source quoted). (1) Time is believed to favour Moscow: winter strikes on energy, Western divisions (EU funding, delayed Patriot approvals, no NATO consensus on interception) and European elections in 2027. (2) Costs are rising but tolerable to the leadership: stalled advances on several axes, heavy reliance on drones, Ukrainian progress on interception, and European rearmament. (3) Preferred course: keep Washington engaged, keep Europeans out of the room, link any Ukraine deal to Europe’s security order, and press Europe through deniable hybrid action rather than open confrontation. Our probabilities to 31 January 2027 (judgemental ranges, not a model): Moscow publicly softens its NATO-rollback or Donetsk demands: 5–10%. A general ceasefire in effect: 5–10%. Agreement to a dated new round of talks: 30–40%. Formal acceptance of European delegates at the table: 15–20%. Continued nightly strikes of 100+ drones on several occasions: about 90%. More Russian missiles or drones entering allied airspace: about 85%. An increase in deniable hybrid incidents: about 70%. Continued nuclear signalling in rhetoric: about 70%. A deliberate overt attack on NATO territory: below 3%. Use of a nuclear weapon: below 1%. These figures would move up on a US–Russia deal that excludes Europe and down on a visible Russian battlefield setback or sharper US pressure on Moscow.",
+    "fr": {
+     "q": "Vu de Moscou : la Russie assouplira-t-elle ses exigences de fond sur l’OTAN et l’Ukraine avant fin janvier 2027 ?",
+     "analysts": [
+      {
+       "text": "soutient que depuis le changement de cap de Washington, Moscou cherche à maintenir les États-Unis engagés, à tenir l’Europe à l’écart et à garder l’Ukraine affaiblie tout en poursuivant ses buts de guerre, et suggère qu’elle parie peut-être sur une meilleure position au printemps 2027, après un hiver ukrainien difficile et un possible changement de président en France ; elle avertit que ce pourrait être une erreur de calcul.",
+       "quote": null
+      },
+      {
+       "text": "estime que le Kremlin cherche à enfoncer un coin entre les équipes de négociation européenne et américaine, que l’effort principal russe reste la prise de la « ceinture de forteresses » ukrainienne et de l’oblast de Donetsk, et que plusieurs axes offensifs n’ont enregistré aucune avancée lors des 4–5 déc.",
+       "quote": null
+      },
+      {
+       "text": "estime le 8 déc. que le Kremlin persiste à exiger le démantèlement de l’OTAN, y compris un retour aux positions d’avant 1997, comme condition aux pourparlers, tout en lançant 129 drones, dont 76 à réaction, dans la nuit du 7 au 8 déc.",
+       "quote": null
+      }
+     ],
+     "divergence": "Les analystes occidentaux divergent sur le temps dont dispose Moscou : pour Carnegie, la Russie risque de manquer le meilleur moment pour mettre fin à la guerre, tandis que l’ISW souligne des offensives enlisées mais une campagne de frappes continue et des buts inchangés. Aucune source russe n’est citée ici ; la lecture russe ci-dessous est notre propre inférence à partir de comportements observables.",
+     "indicators": [
+      "une date et un lieu pour la prochaine série de pourparlers, et la présence ou non de délégués européens dans la salle",
+      "tout changement dans la façon dont Moscou décrit ses conditions sur la posture de l’OTAN et sur l’oblast de Donetsk",
+      "l’ampleur nocturne des frappes russes sur le réseau énergétique en janvier",
+      "des signes de préparation d’une offensive de printemps, ou d’un nouvel enlisement sur le terrain",
+      "les calendriers politiques européens, en particulier français, sur lesquels Moscou pourrait compter",
+      "toute nouvelle pression américaine sur Kiev ou Moscou qui modifierait le rapport coûts-bénéfices"
+     ],
+     "judgement": "NOTRE LECTURE DU CALCUL DE MOSCOU (inférence qui nous est propre, aucune source russe citée). (1) Le temps est jugé favorable à Moscou : frappes hivernales sur l’énergie, divisions occidentales (financement de l’UE, accords Patriot retardés, pas de consensus de l’OTAN sur l’interception) et échéances électorales européennes de 2027. (2) Les coûts augmentent mais restent supportables pour la direction : avancées enlisées sur plusieurs axes, forte dépendance aux drones, progrès ukrainiens en interception et réarmement européen. (3) Ligne privilégiée : garder Washington engagé, tenir les Européens hors de la salle, lier tout accord sur l’Ukraine à l’ordre de sécurité européen et faire pression sur l’Europe par des actions hybrides niables plutôt que par une confrontation ouverte. Nos probabilités au 31 janvier 2027 (fourchettes d’appréciation, pas un modèle) : Moscou assouplit publiquement son exigence de repli de l’OTAN ou sa revendication sur Donetsk : 5–10 %. Un cessez-le-feu général en vigueur : 5–10 %. Accord sur une nouvelle série de pourparlers datée : 30–40 %. Acceptation formelle de délégués européens à la table : 15–20 %. Poursuite des frappes nocturnes de plus de 100 drones à plusieurs reprises : environ 90 %. Nouvelles entrées de missiles ou drones russes dans l’espace aérien allié : environ 85 %. Hausse des incidents hybrides niables : environ 70 %. Poursuite des signaux nucléaires dans le discours : environ 70 %. Attaque ouverte et délibérée contre le territoire de l’OTAN : moins de 3 %. Emploi d’une arme nucléaire : moins de 1 %. Ces chiffres monteraient en cas d’accord américano-russe excluant l’Europe, et baisseraient en cas de revers militaire russe visible ou de pression américaine plus ferme sur Moscou."
+    }
    }
   ],
   "fr": {
    "horizon": "jusqu’à fin janvier 2027",
-   "intro": "Édition du lundi. Quatre questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples.",
+   "intro": "Édition du lundi. Cinq questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples.",
    "review": "Les trois questions de la semaine dernière restent ouvertes. Cessez-le-feu : aucune date de pourparlers n’est fixée, Moscou a contesté le 4 déc. la participation européenne et a de nouveau frappé l’UKR dans la nuit du 4 au 5 déc., ce qui confirme notre « peu probable ». Financement de l’UE : aucun compromis n’est apparu avant le sommet des 17 et 18 déc. Pression hybride : quatre interceptions d’Il-20 au large de la POL en six jours et une affaire d’incendie liée aux services russes transférée à la POL confortent notre « probable »."
   }
  },
