@@ -1,5 +1,257 @@
 [
  {
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:46:00Z",
+  "synthesis": "In Helsinki on 8 Dec Zelensky obtained a Finnish package of more than 340 million euros including air defence, while Tusk, after meeting Xi in Beijing, said China would oppose any Russian nuclear use; the Chinese readout does not mention it.",
+  "note": "Seven items: Ukraine (two), Poland, China, Russia, one ISW publication and Lithuania. No qualifying item was identified in the window for the United States, France, Germany, the United Kingdom, the EU institutions, parliaments or opposition; no newer Rutte transcript than 2 Dec was found. The State Department, Kremlin and Russian foreign ministry pages could not be read, and opposition coverage was incomplete.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center, plus official sweeps. No new incident retained: the leads were already reported, older than the window, or could not be confirmed by an official or reliable source.",
+  "fr": {
+   "synthesis": "À Helsinki le 8 déc., M. Zelensky a obtenu un paquet finlandais de plus de 340 millions d’euros incluant la défense aérienne, tandis que M. Tusk, après sa rencontre avec M. Xi à Pékin, a dit que la Chine s’opposerait à tout emploi nucléaire russe ; le compte rendu chinois n’en fait pas mention.",
+   "note": "Sept éléments : Ukraine (deux), Pologne, Chine, Russie, une publication de l’ISW et Lituanie. Aucun élément qualifiant n’a été identifié dans la fenêtre pour les États-Unis, la France, l’Allemagne, le Royaume-Uni, les institutions de l’UE, les parlements ou l’opposition ; aucune transcription de M. Rutte plus récente que celle du 2 déc. n’a été trouvée. Les pages du Département d’État, du Kremlin et du ministère russe des Affaires étrangères n’ont pu être lues, et la couverture de l’opposition est incomplète.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center, plus balayages de sources officielles. Aucun nouvel incident retenu : les pistes étaient déjà rapportées, antérieures à la fenêtre ou impossibles à confirmer par une source officielle ou fiable."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Address to the Finnish Parliament in Helsinki: Putin cannot achieve his ambitions in Ukraine or in other parts of Europe; asks Finland to keep helping with air defence and energy equipment",
+    "date": "2026-12-08",
+    "quotes": [
+     {
+      "text": "Putin cannot achieve his ambitions – neither in Ukraine nor in your part of Europe.",
+      "label": "address to the Finnish Parliament, president.gov.ua (8 Dec)",
+      "paraphrase": false
+     },
+     {
+      "text": "Calls Russia’s demand that NATO roll back to 1997 an attempt to limit other nations’ sovereignty, and asks Finland to keep supplying air-defence systems, interceptors and energy equipment.",
+      "label": "paraphrase of the address (8 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Two pages of the presidential website carry the address (18:45 and 19:33, 8 Dec). They also say Finland has provided 5 billion euros in support to Ukraine, and that Zelensky thanked the Finnish Parliament for ratifying the agreements on a Special Tribunal and an International Claims Commission. The pages do not say what Finland will deliver next; the package announced the same day is in the next item.",
+    "sourceName": "Official website of the President of Ukraine",
+    "url": "https://www.president.gov.ua/en/news/poki-trimayetsya-nash-front-i-stoyit-nasha-derzhava-putin-ne-107729",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Allocution devant le Parlement finlandais à Helsinki : M. Poutine ne peut atteindre ses ambitions ni en Ukraine ni dans d’autres parties de l’Europe ; demande à la Finlande de continuer à aider en défense aérienne et en équipements énergétiques",
+     "context": "Deux pages du site de la présidence reprennent l’allocution (18 h 45 et 19 h 33, 8 déc.). Elles indiquent aussi que la Finlande a apporté 5 milliards d’euros d’aide à l’Ukraine et que M. Zelensky a remercié le Parlement finlandais d’avoir ratifié les accords sur un Tribunal spécial et une Commission internationale des réclamations. Les pages ne disent pas ce que la Finlande livrera ensuite ; le paquet annoncé le même jour figure dans l’élément suivant.",
+     "quotes": [
+      {
+       "text": "M. Poutine ne peut atteindre ses ambitions – ni en Ukraine ni dans votre partie de l’Europe.",
+       "label": "allocution devant le Parlement finlandais, president.gov.ua (8 déc.), traduit de l’anglais"
+      },
+      {
+       "text": "Qualifie d’atteinte à la souveraineté d’autres nations l’exigence russe d’un repli de l’OTAN à ses positions de 1997, et demande à la Finlande de continuer à fournir systèmes de défense aérienne, intercepteurs et équipements énergétiques.",
+       "label": "paraphrase de l’allocution (8 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Joint press conference in Finland: new Finnish support package of more than 340 million euros including air defence; 115 million euros secured for shelters",
+    "date": "2026-12-08",
+    "quotes": [
+     {
+      "text": "Our security is definitely shared, and our efforts definitely strengthen it.",
+      "label": "press conference with the Finnish Prime Minister, president.gov.ua (8 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page says the package is “More than €340 million”, includes air defence, and that Ukraine will not disclose its specific contents. A second presidential page (16:41) says 115 million euros was secured for shelter construction at the Civil Protection Shelter Coalition summit in Helsinki, with Estonia, France, Croatia, Norway, Denmark and the Nordic Green Bank joining, bringing the coalition to 25 members; the Finnish government’s own page title speaks of “over EUR 100 million”. Zelensky also said Ukraine should open “the remaining two clusters” of EU accession this year. The Finnish government page on the package could not be read.",
+    "sourceName": "Official website of the President of Ukraine",
+    "url": "https://www.president.gov.ua/en/news/zayava-prezidenta-ukrayini-pid-chas-spilnogo-z-premyer-minis-107721",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Conférence de presse conjointe en Finlande : nouveau paquet d’aide finlandais de plus de 340 millions d’euros incluant la défense aérienne ; 115 millions d’euros réunis pour des abris",
+     "context": "La page indique que le paquet dépasse « 340 millions d’euros », comprend de la défense aérienne et que l’Ukraine n’en divulguera pas le contenu précis. Une seconde page de la présidence (16 h 41) indique que 115 millions d’euros ont été réunis pour la construction d’abris lors du sommet de la Coalition pour les abris de protection civile à Helsinki, l’Estonie, la France, la Croatie, la Norvège, le Danemark et la Nordic Green Bank rejoignant la coalition, qui compte désormais 25 membres ; le titre de la page du gouvernement finlandais parle de « plus de 100 millions d’euros ». M. Zelensky a aussi dit que l’Ukraine devrait ouvrir « les deux derniers groupes » de négociation d’adhésion à l’UE cette année. La page du gouvernement finlandais sur le paquet n’a pu être lue.",
+     "quotes": [
+      {
+       "text": "Notre sécurité est assurément partagée, et nos efforts la renforcent assurément.",
+       "label": "conférence de presse avec le Premier ministre finlandais, president.gov.ua (8 déc.), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "POLAND",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Donald Tusk",
+    "role": "Prime Minister of Poland",
+    "topic": "After meeting Xi Jinping in Beijing: says China will oppose any Russian use of nuclear weapons and that Poland should take part in all talks on Ukraine’s future",
+    "date": "2026-12-08",
+    "quotes": [
+     {
+      "text": "China will be very systematically opposed to the possibility that Russia uses nuclear weapons",
+      "label": "press remarks in Beijing, as reported by Defence24 (8 Dec), translated from Polish",
+      "paraphrase": false
+     },
+     {
+      "text": "Says the situation on the Polish-Belarusian border should be more stable after the talks.",
+      "label": "paraphrase, Defence24 (8 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "This is Tusk’s account of what the Chinese side told him; the Chinese readout of the Xi meeting (next item) does not mention Ukraine, Russia or nuclear weapons. Defence24 also reports him as saying China obviously wants Poland in all talks on Ukraine’s future and will keep a “stabilizing” policy; TVP World and the Ukrainian outlet Glavnoe report the same nuclear point (Glavnoe adds that Zelensky asked Tusk to convey a message to Xi on nuclear security). Defence24 notes that China’s foreign minister received Sergei Shoigu the same day. The Polish government page announced the visit (7–9 Dec) but carried no statement when read.",
+    "sourceName": "Defence24 (with TVP World, Glavnoe)",
+    "url": "https://defence24.pl/geopolityka/tusk-rozmawial-z-xi-jinpingiem-w-tle-wojna-na-ukrainie-i-bron-jadrowa",
+    "fr": {
+     "role": "Premier ministre de la Pologne",
+     "topic": "Après sa rencontre avec Xi Jinping à Pékin : affirme que la Chine s’opposera à tout emploi russe de l’arme nucléaire et que la Pologne doit participer à toutes les discussions sur l’avenir de l’Ukraine",
+     "context": "Il s’agit du récit de M. Tusk sur ce que lui a dit la partie chinoise ; le compte rendu chinois de l’entretien avec M. Xi (élément suivant) ne mentionne ni l’Ukraine, ni la Russie, ni l’arme nucléaire. Defence24 le cite aussi disant qu’il est évident pour la Chine que la Pologne doit être présente dans toutes les discussions sur l’avenir de l’Ukraine et que Pékin poursuivra une politique « stabilisatrice » ; TVP World et le média ukrainien Glavnoe rapportent le même point nucléaire (Glavnoe ajoute que M. Zelensky a demandé à M. Tusk de transmettre un message à M. Xi sur la sécurité nucléaire). Defence24 note que le ministre chinois des Affaires étrangères a reçu Sergueï Choïgou le même jour. La page du gouvernement polonais annonçait la visite (7–9 déc.) mais ne contenait aucune déclaration lors de sa lecture.",
+     "quotes": [
+      {
+       "text": "La Chine s’opposera très systématiquement à la possibilité que la Russie recoure à l’arme nucléaire",
+       "label": "propos à la presse à Pékin, rapportés par Defence24 (8 déc.), traduit du polonais"
+      },
+      {
+       "text": "Dit que la situation à la frontière polono-bélarusse devrait être plus stable après les entretiens.",
+       "label": "paraphrase, Defence24 (8 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "CHINA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Xi Jinping",
+    "role": "President of China",
+    "topic": "Meets Polish Prime Minister Tusk in Beijing: calls China and the EU comprehensive strategic partners; readout does not mention Ukraine",
+    "date": "2026-12-08",
+    "quotes": [
+     {
+      "text": "Calls China and the EU comprehensive strategic partners, says many differences can be addressed through development, and urges Poland and China to advocate a multipolar world.",
+      "label": "paraphrase of the Chinese foreign ministry readout (8 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Meeting at the Great Hall of the People, with Wang Yi present, on the first day of Tusk’s official visit. The readout says Poland was among the first countries to recognise the PRC and that this is the 10th anniversary of the China-Poland comprehensive strategic partnership; it mentions neither Ukraine nor security beyond general references to peace and stability. Reuters (via Yahoo) likewise says the official summary did not directly mention Russia or the war.",
+    "sourceName": "Ministry of Foreign Affairs of the People’s Republic of China",
+    "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261208_12075395.html",
+    "fr": {
+     "role": "Président de la Chine",
+     "topic": "Reçoit le Premier ministre polonais Tusk à Pékin : qualifie la Chine et l’UE de partenaires stratégiques globaux ; le compte rendu ne mentionne pas l’Ukraine",
+     "context": "Entretien au Palais de l’Assemblée du peuple, en présence de Wang Yi, le premier jour de la visite officielle de M. Tusk. Le compte rendu indique que la Pologne a été l’un des premiers pays à reconnaître la RPC et que l’on célèbre le 10e anniversaire du partenariat stratégique global sino-polonais ; il ne mentionne ni l’Ukraine ni la sécurité au-delà de références générales à la paix et à la stabilité. Reuters (via Yahoo) indique de même que le résumé officiel ne mentionnait pas directement la Russie ni la guerre.",
+     "quotes": [
+      {
+       "text": "Qualifie la Chine et l’UE de partenaires stratégiques globaux, dit que de nombreuses divergences peuvent être traitées par le développement, et invite la Pologne et la Chine à promouvoir un monde multipolaire.",
+       "label": "paraphrase du compte rendu du ministère chinois des Affaires étrangères (8 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Dmitry Peskov",
+    "role": "Press Secretary of the President of Russia",
+    "topic": "Says Europe is on a course of militarisation and that an EU acting as a military and political bloc would “take NATO’s place”, which concerns Moscow",
+    "date": "2026-12-09",
+    "quotes": [
+     {
+      "text": "The overall policy is to militarize Europe.",
+      "label": "interview with Izvestia, as reported by TASS (dateline 9 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Single source (TASS, English); no official Kremlin page was found and the page gives no year, but it sits in the sequence of TASS items of 8–9 Dec 2026. Per TASS, Peskov said this raises new issues for any future settlement negotiations on Ukraine. It follows the Kremlin’s statements of 7 Dec that no new trilateral round is agreed before the New Year.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2231579",
+    "fr": {
+     "role": "Porte-parole du président de la Russie",
+     "topic": "Affirme que l’Europe est engagée dans la militarisation et qu’une UE devenue bloc militaire et politique « prendrait la place de l’OTAN », ce qui préoccupe Moscou",
+     "context": "Source unique (TASS, en anglais) ; aucune page officielle du Kremlin n’a été trouvée et la page n’indique pas l’année, mais elle s’inscrit dans la série des dépêches TASS des 8–9 déc. 2026. Selon TASS, M. Peskov a dit que cela soulève de nouvelles questions pour toute future négociation de règlement sur l’Ukraine. Cela fait suite aux déclarations du Kremlin du 7 déc. selon lesquelles aucun nouveau cycle trilatéral n’est convenu avant le Nouvel An.",
+     "quotes": [
+      {
+       "text": "La politique d’ensemble consiste à militariser l’Europe.",
+       "label": "entretien avec Izvestia, rapporté par TASS (dépêche du 9 déc.), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "INSTITUTE FOR THE STUDY OF WAR (ISW)",
+    "tier": 1,
+    "category": "thinktank",
+    "sourceType": "publication",
+    "actor": "Institute for the Study of War / Critical Threats (Alexander Neuman, Arielle Sher, Kateryna Shymkiv, Frederick W. Kagan)",
+    "role": "Daily assessment, 8 December 2026",
+    "docType": "Daily assessment",
+    "topic": "Reports Ukraine’s first head-on interception of a Russian jet-powered drone and assesses that AI-enabled interceptors could help Ukraine regain its cost advantage",
+    "date": "2026-12-08",
+    "quotes": [
+     {
+      "text": "Reports the first head-on interception by Ukrainian forces of a Russian jet-powered drone.",
+      "label": "paraphrase of the ISW assessment, 8 Dec",
+      "paraphrase": true
+     }
+    ],
+    "context": "ISW’s own assessment, not an official statement. The same edition says Russia launched 129 drones, including 76 jet-powered ones, overnight on 7–8 Dec, and that the Kremlin continues to demand NATO’s dismantling as a condition for talks (including a rollback to pre-1997 positions). It contains nothing on Kaliningrad or nuclear issues. Included for the air-defence finding only; the other points repeat earlier items.",
+    "sourceName": "Institute for the Study of War / Critical Threats",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-8-2026",
+    "fr": {
+     "role": "Évaluation quotidienne, 8 décembre 2026",
+     "docType": "Évaluation quotidienne",
+     "topic": "Rapporte la première interception frontale par l’Ukraine d’un drone russe à réaction et estime que des intercepteurs dotés d’IA pourraient aider l’Ukraine à retrouver son avantage en coût",
+     "context": "Évaluation propre à l’ISW, pas une déclaration officielle. La même édition indique que la Russie a lancé 129 drones, dont 76 à réaction, dans la nuit du 7 au 8 déc., et que le Kremlin continue d’exiger le démantèlement de l’OTAN comme condition aux pourparlers (dont un retour aux positions d’avant 1997). Elle ne contient rien sur Kaliningrad ni sur le nucléaire. Retenue pour le seul constat sur la défense aérienne ; les autres points reprennent des éléments antérieurs.",
+     "quotes": [
+      {
+       "text": "Rapporte la première interception frontale par les forces ukrainiennes d’un drone russe à réaction.",
+       "label": "paraphrase de l’évaluation de l’ISW, 8 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "LITHUANIA",
+    "tier": 2,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Deividas Matulionis",
+    "role": "Chief adviser to the President of Lithuania on national security",
+    "topic": "Kaliningrad: says Russia’s forged transcript of a UK–France call may aim to push Europe out of the peace talks; calls the alleged blockade plan “total absurdity”",
+    "date": "2026-12-08",
+    "quotes": [
+     {
+      "text": "Says the forged transcript may aim to discredit France and the UK as negotiating partners and possibly to interfere in the upcoming French elections.",
+      "label": "paraphrase, LRT (8 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Single source (LRT, 8 Dec, 09:04 Vilnius time). Matulionis said he categorically denies that France and the UK agreed to continue the war until 2029 or to consider a Kaliningrad blockade. The forged-transcript episode was already covered on 4–5 Dec (Downing Street and Élysée denial; attempted spread via an impersonated journalist).",
+    "sourceName": "LRT",
+    "url": "https://lrt.lt/naujienos/pasaulyje/6/3138061/matulionis-klastote-apie-kaliningrada-rusija-gali-siekti-isstumti-europa-is-taikos-derybu",
+    "fr": {
+     "role": "Conseiller principal du président de la Lituanie pour la sécurité nationale",
+     "topic": "Kaliningrad : estime que la fausse transcription d’un entretien Royaume-Uni–France diffusée par la Russie peut viser à écarter l’Europe des pourparlers de paix ; qualifie le prétendu plan de blocus d’« absurdité totale »",
+     "context": "Source unique (LRT, 8 déc., 9 h 04 heure de Vilnius). M. Matulionis dit nier catégoriquement que la France et le Royaume-Uni aient convenu de poursuivre la guerre jusqu’en 2029 ou d’envisager un blocus de Kaliningrad. L’épisode de la fausse transcription a déjà été couvert les 4–5 déc. (démenti de Downing Street et de l’Élysée ; tentative de diffusion via une fausse journaliste).",
+     "quotes": [
+      {
+       "text": "Estime que la fausse transcription peut viser à discréditer la France et le Royaume-Uni comme partenaires de négociation et peut-être à s’immiscer dans les prochaines élections françaises.",
+       "label": "paraphrase, LRT (8 déc.)"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-12-08",
   "generatedAt": "2026-12-08T05:40:00Z",
   "synthesis": "London used the 7 Dec International Crimea Platform to announce a new Storm Shadow package for Ukraine, with deliveries reported to start in January; the Kremlin says no further trilateral round has been agreed before the New Year.",
