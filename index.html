@@ -158,6 +158,19 @@ body.tab-bluesa .legend,body.tab-bluesa .seg,body.tab-outlook .legend,body.tab-o
 .tlo summary .d{font:600 12.5px var(--f-mono);color:var(--navy);margin-right:6px}
 .tlo p{margin:8px 0 4px;font-size:14px;line-height:1.45}
 .tlo a{font-size:13px}
+.chr{margin:40px 0 0;border-top:1px solid var(--line);padding-top:18px}
+.chr>h2{font:600 15px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin:0 0 4px}
+.chr .fr5{margin-top:18px}
+.chr h3{font:600 14.5px var(--f-body);margin:0 0 2px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.chr h3 span{font:500 12px var(--f-mono);color:var(--muted)}
+.chr .nt{font-size:13px;color:var(--muted);margin:0 0 6px}
+.chr ol{list-style:none;margin:0;padding:0 0 8px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,260px);gap:8px;overflow-x:auto;scroll-snap-type:x proximity}
+.chr li{scroll-snap-align:start;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;line-height:1.4}
+.chr li.k-article4{border-top-color:var(--official)}
+.chr li.k-incident{border-top-color:var(--media)}
+.chr li.k-response{border-top-color:var(--analysis)}
+.chr .d{font:600 12.5px var(--f-mono);color:var(--navy)}
+.chr li a{font-size:12.5px;color:var(--muted)}
 body.tab-bluesa .tl,body.tab-outlook .tl{display:none}
 footer p{margin:0}
 .ico{display:inline-flex;gap:3px;align-items:center;margin-right:6px;vertical-align:-2px}
@@ -210,6 +223,7 @@ footer{margin:56px 0 40px;font-size:13px;color:var(--muted);border-top:1px solid
     <button type="button" role="tab" id="t-outlook" aria-selected="false" data-i="tabOtl">Outlook</button>
   </div>
   <div id="days"><p class="empty">Loading reports…</p></div>
+  <section class="chr" id="chr" hidden></section>
   <footer><p data-i="unoff" style="margin-bottom:8px"></p><p data-i="footer">Open-source digest compiled each morning around 07:00 Berlin time. Quotes are in English; translations and paraphrases are flagged. Check each item through its source link before any use. Time windows: 24 h for executive statements, 72 h for think tanks, 96 h for parliaments.</p><button type="button" class="ct" id="contact" data-i="contact">Contact</button></footer>
 </main>
 
@@ -391,6 +405,21 @@ function render(){
   document.getElementById("days").innerHTML=parts||`<p class="empty">${filtering?t("nomatch"):t("noearlier")}</p>`;
   document.getElementById("count").textContent=n+" "+t("items");
 }
+function renderChr(){
+  const el=document.getElementById("chr");
+  if(!S.chr||!S.chr.topics||!S.chr.topics.length){el.hidden=true;return}
+  const loc=t("locale"),D=d=>new Date(d+"T12:00:00Z");
+  const fd=(a,b)=>{try{const o={day:"numeric",month:"short",timeZone:"UTC"};
+    if(!b)return D(a).toLocaleDateString(loc,{...o,year:"numeric"});
+    const x=D(a),y=D(b);return (x.getUTCMonth()===y.getUTCMonth()?x.getUTCDate():x.toLocaleDateString(loc,o))+"–"+y.toLocaleDateString(loc,{...o,year:"numeric"})}catch(e){return a}};
+  const fr=S.lang==="fr";
+  el.hidden=false;
+  el.innerHTML=`<h2>${esc(fr&&S.chr.fr&&S.chr.fr.heading||S.chr.heading||"Timelines")}</h2>`+S.chr.topics.map(tp=>{
+    const ti=fr&&tp.fr&&tp.fr.title?tp.fr.title:tp.title,nt=fr&&tp.fr&&tp.fr.note?tp.fr.note:tp.note;
+    const evs=(tp.events||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
+    return `<div class="fr5"><h3>${esc(ti)} <span>${evs.length}</span></h3>${nt?`<p class="nt">${esc(nt)}</p>`:""}<ol>${evs.map(e=>`<li class="k-${esc(e.kind||"")}"><span class="d">${esc(fd(e.date,e.endDate))}</span><span>${esc(fr&&e.fr&&e.fr.text?e.fr.text:e.text)}</span><a href="${safe(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.sourceName||t("tlSrc"))}</a></li>`).join("")}</ol></div>`}).join("");
+  el.querySelectorAll("ol").forEach(o=>{o.scrollLeft=o.scrollWidth});
+}
 function renderTl(){
   const el=document.getElementById("tl");
   const today=new Date().toLocaleDateString("en-CA",{timeZone:"Europe/Berlin"});
@@ -439,7 +468,7 @@ function applyLang(){
     u=`${t("upd")} ${d.toLocaleDateString(t("locale"),{...o,day:"numeric",month:"long"})}, ${d.toLocaleTimeString(t("locale"),{...o,hour:"2-digit",minute:"2-digit"})} (${S.lang==="fr"?"heure de Berlin":"Berlin time"})`}}catch(e){}}
   document.getElementById("upd").textContent=u;
   document.getElementById("contact").setAttribute("aria-label",t("contactLbl"));document.getElementById("contact").title=t("contactLbl");
-  renderTl();
+  renderTl();renderChr();
 }
 document.getElementById("lang").addEventListener("click",()=>{
   S.lang=S.lang==="en"?"fr":"en";try{localStorage.setItem("polad-lang",S.lang)}catch(e){}
@@ -453,6 +482,7 @@ fetch("data/outlook.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   S.otl=(Array.isArray(d)?d:[]).filter(w=>w&&w.weekStart).sort((a,b)=>b.weekStart.localeCompare(a.weekStart));
   if(S.tab==="outlook")render();
 }).catch(()=>{});
+fetch("data/chronos.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{S.chr=d&&d.topics?d:null;renderChr()}).catch(()=>{});
 fetch("data/events.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   S.events=(Array.isArray(d)?d:[]).filter(e=>e&&e.date&&e.title).sort((a,b)=>a.date.localeCompare(b.date));renderTl();
 }).catch(()=>{});

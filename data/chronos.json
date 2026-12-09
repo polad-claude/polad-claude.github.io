@@ -1,0 +1,580 @@
+{
+ "updatedAt": "2026-12-09T09:00:00Z",
+ "heading": "Chronologies",
+ "fr": {
+  "heading": "Chronologies"
+ },
+ "topics": [
+  {
+   "id": "cotw",
+   "title": "Coalition of the Willing (CoW)",
+   "fr": {
+    "title": "Coalition des volontaires (CoW)"
+   },
+   "events": [
+    {
+     "date": "2026-01-06",
+     "text": "Paris Declaration on robust security guarantees: European-led reassurance elements after a credible cessation of hostilities, a proposed US-led ceasefire-monitoring mechanism, and a US/Ukraine/Coalition cell at the Coalition Operational Headquarters in Paris.",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/01/06/robust-security-guarantees-for-a-solid-and-lasting-peace-in-ukraine",
+     "sourceName": "Élysée",
+     "fr": {
+      "text": "Déclaration de Paris sur des garanties de sécurité robustes : éléments de réassurance sous direction européenne après une cessation crédible des hostilités, mécanisme de suivi du cessez-le-feu proposé sous direction américaine et cellule États-Unis/Ukraine/Coalition au quartier général opérationnel de la Coalition à Paris."
+     }
+    },
+    {
+     "date": "2026-01-06",
+     "text": "The UK, France and Ukraine sign a Declaration of Intent on deploying forces to Ukraine in the event of a peace deal; Starmer says the UK and France would set up “military hubs” across Ukraine after a ceasefire.",
+     "url": "https://www.gov.uk/government/speeches/pm-remarks-after-coalition-of-the-willing-meeting-6-january-2026",
+     "sourceName": "GOV.UK",
+     "fr": {
+      "text": "Le Royaume-Uni, la France et l’Ukraine signent une déclaration d’intention sur le déploiement de forces en Ukraine en cas d’accord de paix ; M. Starmer indique que le Royaume-Uni et la France établiraient des « hubs militaires » en Ukraine après un cessez-le-feu."
+     }
+    },
+    {
+     "date": "2026-02-24",
+     "text": "Mostly virtual leaders’ meeting on the fourth anniversary of the invasion, hosted by Starmer, Macron and Merz: multi-layered security guarantees reaffirmed, including a Multinational Force for Ukraine with US support.",
+     "url": "https://www.gov.uk/government/news/co-chairs-statement-coalition-of-the-willing-call-24-february-2026",
+     "sourceName": "GOV.UK",
+     "fr": {
+      "text": "Réunion des dirigeants, en grande partie virtuelle, pour le quatrième anniversaire de l’invasion, sous l’égide de MM. Starmer, Macron et Merz : garanties de sécurité à plusieurs niveaux réaffirmées, dont une Force multinationale pour l’Ukraine avec le soutien des États-Unis."
+     }
+    },
+    {
+     "date": "2026-07-13",
+     "text": "Co-chairs’ statement after a Paris leaders’ meeting: the Multinational Force for Ukraine is ready to operate once a credible cessation of hostilities is in place, at Ukraine’s request; exercises announced for the coming months.",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/07/13/determined-to-accelerate-progress-to-peace-statement-of-the-co-chairs-of-the-coalition-of-the-willing",
+     "sourceName": "Élysée",
+     "fr": {
+      "text": "Déclaration des coprésidents après une réunion des dirigeants à Paris : la Force multinationale pour l’Ukraine est prête à opérer dès qu’une cessation crédible des hostilités sera en place, à la demande de l’Ukraine ; exercices annoncés pour les mois à venir."
+     }
+    },
+    {
+     "date": "2026-07-14",
+     "text": "Poland’s Prime Minister’s office announces that the first Coalition exercises, with British and French forces, will be held in Poland in autumn 2026.",
+     "url": "https://www.gov.pl/web/primeminister/poland-to-host-the-coalition-of-the-willings-first-military-exercises",
+     "sourceName": "gov.pl (Prime Minister’s Chancellery)",
+     "fr": {
+      "text": "Les services du Premier ministre polonais annoncent que les premiers exercices de la Coalition, avec des forces britanniques et françaises, auront lieu en Pologne à l’automne 2026."
+     }
+    },
+    {
+     "date": "2026-08-24",
+     "text": "Co-chairs’ statement for the 35th anniversary of Ukraine’s independence: more military, air-defence and energy support, and preparation of the Multinational Force Ukraine to deploy once a credible cessation of hostilities is in place.",
+     "url": "https://www.gov.uk/government/news/co-chairs-statement-of-the-coalition-of-the-willing-24-august-2026",
+     "sourceName": "GOV.UK",
+     "fr": {
+      "text": "Déclaration des coprésidents pour le 35e anniversaire de l’indépendance de l’Ukraine : davantage de soutien militaire, de défense aérienne et d’aide énergétique, et préparation de la Force multinationale Ukraine à se déployer dès qu’une cessation crédible des hostilités sera en place."
+     }
+    },
+    {
+     "date": "2026-11-09",
+     "text": "First exercise of the Coalition forces (KOALICJA 26.2) in Poland: Poland’s defence ministry says 5 to 6 thousand troops from 11 countries took part; the German government page dates it 9–22 November.",
+     "url": "https://www.gov.pl/web/national-defence/The-first-exercise-of-the-coalition-of-the-willing-forces",
+     "sourceName": "gov.pl (Ministry of National Defence)",
+     "fr": {
+      "text": "Premier exercice des forces de la Coalition (KOALICJA 26.2) en Pologne : le ministère polonais de la Défense indique que 5 à 6 000 soldats de 11 pays y ont participé ; la page du gouvernement allemand le date du 9 au 22 novembre."
+     },
+     "endDate": "2026-11-22"
+    },
+    {
+     "date": "2026-11-19",
+     "text": "Berlin meeting hosted by Merz with Zelensky, Macron, UK PM Burnham, EU and NATO leaders and US envoys Witkoff and Kushner; the German page says the Multinational Force is meant to help secure peace after a ceasefire, with guarantees closely coordinated with the US.",
+     "url": "https://www.bundesregierung.de/breg-en/news/coalition-of-willing-berlin-2461990",
+     "sourceName": "Bundesregierung",
+     "fr": {
+      "text": "Réunion à Berlin accueillie par M. Merz avec MM. Zelensky et Macron, le Premier ministre britannique Burnham, des dirigeants de l’UE et de l’OTAN et les émissaires américains Witkoff et Kushner ; la page allemande indique que la Force multinationale doit aider à garantir la paix après un cessez-le-feu, les garanties étant étroitement coordonnées avec les États-Unis."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sanctions",
+   "title": "EU sanctions on Russia",
+   "fr": {
+    "title": "Sanctions européennes contre la Russie"
+   },
+   "events": [
+    {
+     "date": "2025-10-23",
+     "text": "19th package adopted: ban on Russian LNG imports from 1 January 2027 for long-term contracts, 5 more Russian banks under the transaction ban, 557 shadow-fleet vessels listed in total.",
+     "url": "https://finance.ec.europa.eu/news/eu-adopts-19th-package-sanctions-against-russia-2025-10-23_en",
+     "sourceName": "European Commission",
+     "fr": {
+      "text": "19e paquet adopté : interdiction des importations de GNL russe à partir du 1er janvier 2027 pour les contrats de long terme, 5 banques russes de plus visées par l’interdiction de transactions, 557 navires de la flotte fantôme listés au total."
+     }
+    },
+    {
+     "date": "2025-12-12",
+     "text": "Council regulation temporarily prohibiting any transfer of immobilised Central Bank of Russia assets back to Russia.",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/12/12/council-decides-to-prohibit-transfers-of-immobilised-central-bank-of-russia-assets-back-to-russia/",
+     "sourceName": "Consilium",
+     "fr": {
+      "text": "Règlement du Conseil interdisant temporairement tout transfert vers la Russie des avoirs immobilisés de la Banque centrale de Russie."
+     }
+    },
+    {
+     "date": "2025-12-18",
+     "text": "European Council: Russian assets stay immobilised until Russia ends its war and compensates Ukraine; leaders agree a EUR 90 billion loan for 2026–2027 based on EU borrowing.",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/european-council-18-december-2025-ukraine_en",
+     "sourceName": "EEAS",
+     "fr": {
+      "text": "Conseil européen : les avoirs russes restent immobilisés jusqu’à ce que la Russie mette fin à la guerre et indemnise l’Ukraine ; les dirigeants conviennent d’un prêt de 90 milliards d’euros pour 2026–2027 fondé sur l’emprunt de l’UE."
+     }
+    },
+    {
+     "date": "2026-03-14",
+     "text": "Council prolongs individual sanctions over Ukraine’s territorial integrity until 15 September 2026; about 2,600 individuals and entities remain listed.",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/03/14/russia-s-war-of-aggression-against-ukraine-eu-extends-individual-listings-over-ukraine-s-territorial-integrity-for-a-further-six-months/",
+     "sourceName": "Consilium",
+     "fr": {
+      "text": "Le Conseil prolonge jusqu’au 15 septembre 2026 les sanctions individuelles liées à l’intégrité territoriale de l’Ukraine ; environ 2 600 personnes et entités restent listées."
+     }
+    },
+    {
+     "date": "2026-03-16",
+     "text": "Four more individuals listed under the Russian destabilisation (hybrid) regime for information manipulation: 69 individuals and 17 entities in total.",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-hybrid-threats-four-individuals-added-eu-sanctions-list-information-manipulation-activities_en?s=232",
+     "sourceName": "EEAS",
+     "fr": {
+      "text": "Quatre personnes de plus inscrites au régime de sanctions contre les activités de déstabilisation (hybrides) russes pour manipulation de l’information : 69 personnes et 17 entités au total."
+     }
+    },
+    {
+     "date": "2026-04-23",
+     "text": "20th package adopted: 632 shadow-fleet vessels listed in total, 20 more Russian banks under the transaction ban, new crypto restrictions, first use of the anti-circumvention tool (against Kyrgyzstan).",
+     "url": "https://finance.ec.europa.eu/news/eu-adopts-20th-package-sanctions-against-russia-2026-04-23_en",
+     "sourceName": "European Commission",
+     "fr": {
+      "text": "20e paquet adopté : 632 navires de la flotte fantôme listés au total, 20 banques russes de plus visées par l’interdiction de transactions, nouvelles restrictions sur les crypto-actifs, première activation de l’outil anti-contournement (contre le Kirghizistan)."
+     }
+    },
+    {
+     "date": "2026-06-25",
+     "text": "Council extends the EU economic sanctions against Russia for 12 months, until 31 July 2027.",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/25/russia-s-war-of-aggression-against-ukraine-council-extends-economic-sanctions-for-another-year/",
+     "sourceName": "Consilium",
+     "fr": {
+      "text": "Le Conseil prolonge de 12 mois, jusqu’au 31 juillet 2027, les sanctions économiques de l’UE contre la Russie."
+     }
+    },
+    {
+     "date": "2026-07-23",
+     "text": "21st package adopted: oil price cap frozen until July 2027, 41 more shadow-fleet vessels, more than 100 Russian banks under transaction bans, 218 additional listings.",
+     "url": "https://finance.ec.europa.eu/news/eu-adopts-21st-package-sanctions-against-russia-2026-07-23_en",
+     "sourceName": "European Commission",
+     "fr": {
+      "text": "21e paquet adopté : plafond du prix du pétrole gelé jusqu’en juillet 2027, 41 navires de plus de la flotte fantôme, plus de 100 banques russes visées par des interdictions de transactions, 218 inscriptions supplémentaires."
+     }
+    },
+    {
+     "date": "2026-10-08",
+     "text": "Council prolongs until 9 October 2027 the sanctions on those responsible for Russia’s destabilising activities (80 individuals and 20 entities).",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/russias-hybrid-activities-council-prolongs-restrictive-measures-until-october-2027_en",
+     "sourceName": "EEAS",
+     "fr": {
+      "text": "Le Conseil prolonge jusqu’au 9 octobre 2027 les sanctions visant les responsables des activités de déstabilisation de la Russie (80 personnes et 20 entités)."
+     }
+    },
+    {
+     "date": "2026-10-12",
+     "text": "Council lists 77 individuals (travel ban) over the illegal Russian State Duma elections in the occupied territories of Ukraine.",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/12/ukraine-s-territorial-integrity-council-lists-77-individuals-over-the-illegal-russian-state-duma-elections-in-the-temporarily-occupied-territories-of-ukraine/pdf/",
+     "sourceName": "Consilium",
+     "fr": {
+      "text": "Le Conseil sanctionne 77 personnes (interdiction d’entrée) au sujet des élections illégales à la Douma d’État dans les territoires ukrainiens occupés."
+     }
+    },
+    {
+     "date": "2026-11-23",
+     "text": "PROPOSED, NOT ADOPTED: the Commission presents a 22nd package (transaction ban extended to about 60 more Russian banks, energy services ban widened, over 70 more shadow-fleet ships, visa ban for Russian ex-combatants). No adoption found as of 9 December.",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/statement_26_2563/STATEMENT_26_2563_EN.pdf",
+     "sourceName": "European Commission",
+     "fr": {
+      "text": "PROPOSÉ, NON ADOPTÉ : la Commission présente un 22e paquet (interdiction de transactions étendue à environ 60 banques russes de plus, interdiction de services énergétiques élargie, plus de 70 navires de la flotte fantôme supplémentaires, interdiction de visa pour les ex-combattants russes). Aucune adoption trouvée au 9 décembre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "talks",
+   "title": "UKR/RUS negotiation meetings",
+   "fr": {
+    "title": "Rendez-vous de négociation UKR/RUS"
+   },
+   "events": [
+    {
+     "date": "2026-01-22",
+     "text": "Putin receives US envoys Witkoff and Kushner at the Kremlin overnight; a Kremlin aide says Russia’s territorial demands must be met before a deal; no agreement reported.",
+     "url": "https://www.euronews.com/2026/01/23/ukraine-peace-deal-hinges-on-territory-kremlin-says-after-putin-meets-us-envoys-in-moscow",
+     "sourceName": "Euronews",
+     "fr": {
+      "text": "M. Poutine reçoit les émissaires américains Witkoff et Kushner au Kremlin dans la nuit ; un conseiller du Kremlin affirme que les exigences territoriales russes doivent être satisfaites avant tout accord ; aucun accord annoncé."
+     },
+     "endDate": "2026-01-23"
+    },
+    {
+     "date": "2026-01-23",
+     "text": "First US–Ukraine–Russia trilateral round in Abu Dhabi; ends without a breakthrough.",
+     "url": "https://www.newsonair.gov.in/uae-president-meets-russian-president-as-abu-dhabi-hosts-us-russia-ukraine-talks",
+     "sourceName": "News On AIR",
+     "fr": {
+      "text": "Premier cycle trilatéral États-Unis–Ukraine–Russie à Abou Dhabi ; s’achève sans percée."
+     },
+     "endDate": "2026-01-24"
+    },
+    {
+     "date": "2026-02-04",
+     "text": "Second trilateral round in Abu Dhabi: a 314-prisoner exchange is agreed, major political differences remain unresolved.",
+     "url": "https://www.newsonair.gov.in/russia-ukraine-us-conclude-second-round-of-peace-talks-in-abu-dhabi",
+     "sourceName": "News On AIR",
+     "fr": {
+      "text": "Deuxième cycle trilatéral à Abou Dhabi : un échange de 314 prisonniers est convenu, les divergences politiques majeures demeurent."
+     },
+     "endDate": "2026-02-05"
+    },
+    {
+     "date": "2026-02-17",
+     "text": "Trilateral round in Geneva: no agreement on fundamental issues; Zelensky says ceasefire-monitoring points were largely agreed, the fate of occupied territory and of the Zaporizhzhia plant unresolved.",
+     "url": "https://www.themoscowtimes.com/2026/02/18/difficult-but-businesslike-ukraine-peace-talks-in-switzerland-end-a91969",
+     "sourceName": "The Moscow Times",
+     "fr": {
+      "text": "Cycle trilatéral à Genève : pas d’accord sur les questions de fond ; M. Zelensky dit que les points relatifs au suivi d’un cessez-le-feu sont en grande partie agréés, le sort des territoires occupés et de la centrale de Zaporijjia restant non réglé."
+     },
+     "endDate": "2026-02-18"
+    },
+    {
+     "date": "2026-09-05",
+     "text": "Putin receives Witkoff and Kushner at the Kremlin for about three hours; no agreement reported.",
+     "url": "https://abcnews.com/International/witkoff-kushner-meet-putin-discuss-ukraine-war/story?id=136231643",
+     "sourceName": "ABC News",
+     "fr": {
+      "text": "M. Poutine reçoit MM. Witkoff et Kushner au Kremlin pendant environ trois heures ; aucun accord annoncé."
+     }
+    },
+    {
+     "date": "2026-09-06",
+     "text": "Witkoff and Kushner hold talks with Zelensky and Ukrainian negotiators in Kyiv, their first visit there; they urge a return to the trilateral format; no new round announced.",
+     "url": "https://www.aljazeera.com/news/2026/9/6/us-envoys-hold-substantive-talks-with-zelenskyy-in-first-visit-to-kyiv",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "MM. Witkoff et Kushner s’entretiennent à Kyiv avec M. Zelensky et les négociateurs ukrainiens, leur première visite ; ils plaident pour un retour au format trilatéral ; aucun nouveau cycle annoncé."
+     }
+    },
+    {
+     "date": "2026-11-10",
+     "text": "Trilateral talks resume in Abu Dhabi after about nine months; agreement in principle on a large prisoner exchange, no breakthrough on ceasefire or territory.",
+     "url": "https://www.euronews.com/2026/11/11/abu-dhabi-peace-talks-end-with-prisoner-exchange-agreement-as-us-envoys-prepare-to-meet-pu",
+     "sourceName": "Euronews",
+     "fr": {
+      "text": "Les pourparlers trilatéraux reprennent à Abou Dhabi après environ neuf mois ; accord de principe sur un échange massif de prisonniers, pas de percée sur le cessez-le-feu ni les territoires."
+     },
+     "endDate": "2026-11-11"
+    },
+    {
+     "date": "2026-11-12",
+     "text": "Putin meets Witkoff and Kushner in Moscow; Kushner says the talks were “very detailed and productive” and that Putin agreed to let Europe take part (his claim, as reported).",
+     "url": "https://kyivindependent.com/zelensky-meets-with-trumps-envoys-in-dublin-after-their-summit-with-putin/",
+     "sourceName": "Kyiv Independent",
+     "fr": {
+      "text": "M. Poutine rencontre MM. Witkoff et Kushner à Moscou ; M. Kushner juge les entretiens « très détaillés et productifs » et dit que M. Poutine accepte une participation de l’Europe (affirmation de M. Kushner, rapportée)."
+     }
+    },
+    {
+     "date": "2026-11-12",
+     "text": "Zelensky meets the US envoys near Dublin; the prisoner exchange is finalised and Zelensky says Europeans will have a negotiating team at the next meeting; no date given.",
+     "url": "https://www.thejournal.ie/zelenskyy-kushner-baldonnel-meeting-7224099-Nov2026/",
+     "sourceName": "TheJournal.ie",
+     "fr": {
+      "text": "M. Zelensky rencontre les émissaires américains près de Dublin ; l’échange de prisonniers est finalisé et M. Zelensky dit que les Européens auront une équipe de négociation à la prochaine réunion ; aucune date donnée."
+     }
+    },
+    {
+     "date": "2026-11-17",
+     "text": "Online talks of Zelensky, Witkoff and Kushner with France, Germany, the UK, Italy and Poland (per Zelensky); the Kremlin says Russia has not agreed to widen the talks beyond existing delegations; no date for the next round.",
+     "url": "https://www.aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "Discussions en ligne de MM. Zelensky, Witkoff et Kushner avec la France, l’Allemagne, le Royaume-Uni, l’Italie et la Pologne (selon M. Zelensky) ; le Kremlin dit que la Russie n’a pas accepté d’élargir les pourparlers au-delà des délégations existantes ; pas de date pour le prochain cycle."
+     }
+    },
+    {
+     "date": "2026-11-19",
+     "text": "Berlin: Zelensky meets Witkoff and Kushner with Merz, Macron and Burnham after the Coalition summit; Kushner claims Russia agreed to a multilateral format with Europeans (his claim only).",
+     "url": "https://www.kyivpost.com/post/90635",
+     "sourceName": "Kyiv Post",
+     "fr": {
+      "text": "Berlin : M. Zelensky rencontre MM. Witkoff et Kushner avec MM. Merz, Macron et Burnham après le sommet de la Coalition ; M. Kushner affirme que la Russie a accepté un format multilatéral avec des Européens (sa seule affirmation)."
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "text": "Virtual session of Kushner, Witkoff, Ukraine, the E5, NATO and the EU: “fully aligned”; they call on Moscow to agree a date for envoy-level multilateral talks.",
+     "url": "https://www.kyivpost.com/post/92137",
+     "sourceName": "Kyiv Post",
+     "fr": {
+      "text": "Séance virtuelle de MM. Kushner et Witkoff, de l’Ukraine, du E5, de l’OTAN et de l’UE : « pleinement alignés » ; ils appellent Moscou à fixer une date pour des pourparlers multilatéraux au niveau des émissaires."
+     }
+    },
+    {
+     "date": "2026-12-07",
+     "text": "Kremlin spokesman Peskov: no specific agreements before the New Year for a new round; too early to say the process has stalled (TASS).",
+     "url": "https://tass.com/politics/2230707",
+     "sourceName": "TASS",
+     "fr": {
+      "text": "Le porte-parole du Kremlin M. Peskov : pas d’accord précis avant le Nouvel An pour un nouveau cycle ; il est trop tôt pour parler d’enlisement (TASS)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "art4",
+   "title": "Attacks below the Article 4 threshold, and Article 4",
+   "fr": {
+    "title": "Attaques sous le seuil de l’article 4, et article 4",
+    "note": "Aucune nouvelle demande d’article 4 en 2026 n’a été trouvée dans les sources lues."
+   },
+   "note": "No new Article 4 request in 2026 was found in the sources read.",
+   "events": [
+    {
+     "date": "2025-09-10",
+     "text": "Poland requests Article 4 consultations after Russian drones enter its airspace (19 crossings per Polish authorities); allies meet at NATO HQ the same day.",
+     "url": "https://www.euronews.com/2025/09/10/poland-activates-nato-article-4-to-consult-allies-after-russian-drone-incursion",
+     "sourceName": "Euronews",
+     "fr": {
+      "text": "La Pologne demande des consultations au titre de l’article 4 après l’entrée de drones russes dans son espace aérien (19 franchissements selon les autorités polonaises) ; les alliés se réunissent le jour même au siège de l’OTAN."
+     },
+     "kind": "article4"
+    },
+    {
+     "date": "2025-09-12",
+     "text": "NATO launches Operation Eastern Sentry to bolster the eastern flank (a military response, not an Article 4 step).",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2025/09/12/nato-launches-eastern-sentry-to-bolster-posture-along-eastern-flank",
+     "sourceName": "NATO",
+     "fr": {
+      "text": "L’OTAN lance l’opération Eastern Sentry pour renforcer le flanc est (réponse militaire, pas une étape de l’article 4)."
+     },
+     "kind": "response"
+    },
+    {
+     "date": "2025-09-19",
+     "text": "Estonia announces it will request Article 4 consultations after three Russian MiG-31s entered its airspace for about 12 minutes; Russia denies a violation.",
+     "url": "https://www.aljazeera.com/amp/news/2025/9/19/estonia-says-russian-fighter-jets-entered-airspace-in-brazen-intrusion",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "L’Estonie annonce demander des consultations au titre de l’article 4 après l’entrée de trois MiG-31 russes dans son espace aérien pendant environ 12 minutes ; Moscou nie toute violation."
+     },
+     "kind": "article4"
+    },
+    {
+     "date": "2025-09-22",
+     "text": "Drone sightings halt Copenhagen airport for nearly four hours; the Danish PM calls it the most serious attack on Danish critical infrastructure and does not rule out Russia; no suspect named, Russia denies.",
+     "url": "https://www.thestar.com.my/news/world/2025/09/23/drones-that-shut-copenhagen-airport-flown-by-039capable-operator039-danish-police-say",
+     "sourceName": "Reuters via The Star",
+     "fr": {
+      "text": "Des survols de drones paralysent l’aéroport de Copenhague pendant près de quatre heures ; la Première ministre danoise parle de l’attaque la plus grave contre les infrastructures critiques danoises sans exclure la Russie ; aucun suspect désigné, Moscou dément."
+     },
+     "kind": "incident"
+    },
+    {
+     "date": "2025-09-23",
+     "text": "North Atlantic Council meets under Article 4 at Estonia’s request (second such meeting in two weeks) and says Russia bears full responsibility for the airspace violations.",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/09/23/statement-by-the-north-atlantic-council-on-recent-airspace-violations-by-russia",
+     "sourceName": "NATO",
+     "fr": {
+      "text": "Le Conseil de l’Atlantique Nord se réunit au titre de l’article 4 à la demande de l’Estonie (deuxième réunion en deux semaines) et déclare que la Russie porte l’entière responsabilité des violations d’espace aérien."
+     },
+     "kind": "article4"
+    },
+    {
+     "date": "2025-11-18",
+     "text": "After an explosion on the Warsaw–Lublin railway at the weekend, PM Tusk tells parliament it was intentional sabotage and that the perpetrators had worked with Russian services.",
+     "url": "https://www.gov.pl/web/primeminister/pm-tusk-in-parliament-russia-behind-sabotage-attacks-in-poland",
+     "sourceName": "gov.pl (Prime Minister)",
+     "fr": {
+      "text": "Après une explosion sur la ligne ferroviaire Varsovie–Lublin le week-end précédent, M. Tusk déclare au Parlement qu’il s’agissait d’un sabotage intentionnel et que les auteurs travaillaient avec les services russes."
+     },
+     "kind": "incident"
+    },
+    {
+     "date": "2026-07-30",
+     "text": "A Russian missile enters Polish airspace during a barrage on Ukraine and explodes at Tarnawa-Kolonia, no injuries; Lublin prosecutors identify a Kh-101; NATO jets scrambled. No Article 4 request found.",
+     "url": "https://aljazeera.com/news/2026/7/30/nato-jets-scramble-as-russian-missile-detonates-in-poland",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "Un missile russe entre dans l’espace aérien polonais lors d’une salve contre l’Ukraine et explose à Tarnawa-Kolonia, sans blessé ; le parquet de Lublin identifie un Kh-101 ; des avions de l’OTAN décollent. Aucune demande d’article 4 trouvée."
+     },
+     "kind": "incident"
+    },
+    {
+     "date": "2026-08-04",
+     "text": "Explosives-laden drone found near a Ukrainian cargo plane at Leipzig/Halle airport and defused; on 1 September Germany formally blames Russia, summons the Russian ambassador and closes the Bonn consulate and the Russian House in Berlin; Russia denies.",
+     "url": "https://aljazeera.com/news/2026/9/1/germany-accuses-russia-of-drone-attack-on-leipzig-airport",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "Drone chargé d’explosifs découvert près d’un avion-cargo ukrainien à l’aéroport de Leipzig/Halle et désamorcé ; le 1er septembre, l’Allemagne accuse officiellement la Russie, convoque l’ambassadeur et ferme le consulat de Bonn et la Maison russe de Berlin ; Moscou dément."
+     },
+     "kind": "incident"
+    },
+    {
+     "date": "2026-09-29",
+     "text": "Estonia’s foreign minister says the August arson at defence firm Milrem Robotics was sabotage ordered by Russian special services; the Kremlin rejects the claim.",
+     "url": "https://www.aljazeera.com/amp/news/2026/9/29/estonia-says-russia-ordered-august-arson-attack-on-defence",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "Le ministre estonien des Affaires étrangères dit que l’incendie criminel d’août chez le fabricant de défense Milrem Robotics était un sabotage ordonné par les services spéciaux russes ; le Kremlin rejette cette affirmation."
+     },
+     "kind": "incident"
+    },
+    {
+     "date": "2026-11-14",
+     "text": "Attempted arson at the Threod Systems drone maker near Tallinn; eight people from Latvia detained; Estonian authorities say Russian military intelligence (GRU) ordered it; Moscow denies.",
+     "url": "https://euronews.com/2026/11/20/estonia-to-shut-border-with-russia-over-gru-linked-sabotage-attack",
+     "sourceName": "Euronews",
+     "fr": {
+      "text": "Tentative d’incendie criminel chez le fabricant de drones Threod Systems près de Tallinn ; huit personnes venues de Lettonie interpellées ; les autorités estoniennes disent que le renseignement militaire russe (GRU) en est le commanditaire ; Moscou dément."
+     },
+     "kind": "incident"
+    },
+    {
+     "date": "2026-11-20",
+     "text": "Kh-101 missiles and a jet drone come down in south-east Poland during a large Russian attack on Ukraine, no injuries; the defence minister calls it a Russian provocation, the Lublin prosecutor later says all three missiles were Kh-101s; Rutte calls it a “grave violation”. No Article 4 request found.",
+     "url": "https://political.org/2026/11/20/warsaw-calls-russian-missile-crash-in-poland-a-likely-provocation-as-ukraine-allies-hold-drills/",
+     "sourceName": "Political.org",
+     "fr": {
+      "text": "Des missiles Kh-101 et un drone à réaction tombent dans le sud-est de la Pologne lors d’une vaste attaque russe sur l’Ukraine, sans blessé ; le ministre de la Défense parle d’une provocation russe, le parquet de Lublin conclut ensuite à trois Kh-101 ; M. Rutte parle d’une « violation grave ». Aucune demande d’article 4 trouvée."
+     },
+     "kind": "incident"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Estonia closes its road crossings with Russia for at least six months (announced on 20 November) after GRU-linked sabotage; Russia calls it an “anti-Russian stunt”.",
+     "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "L’Estonie ferme ses points de passage routiers avec la Russie pour au moins six mois (annoncé le 20 novembre) après des sabotages liés au GRU ; Moscou parle d’une « provocation anti-russe »."
+     },
+     "kind": "response"
+    }
+   ]
+  },
+  {
+   "id": "nuclear",
+   "title": "Nuclear weapons: announcements and forward deterrence",
+   "fr": {
+    "title": "Armes nucléaires : annonces et dissuasion avancée"
+   },
+   "events": [
+    {
+     "date": "2026-02-05",
+     "text": "New START expires; Trump says the US will seek a “new, improved, and modernized Treaty”.",
+     "url": "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty",
+     "sourceName": "Arms Control Association",
+     "fr": {
+      "text": "Le traité New START expire ; M. Trump dit que les États-Unis chercheront un traité « nouveau, amélioré et modernisé »."
+     }
+    },
+    {
+     "date": "2026-02-11",
+     "text": "Lavrov tells the Duma that Russia’s moratorium on the central New START limits remains in effect only while the US does not exceed them.",
+     "url": "https://www.aljazeera.com/news/2026/2/11/russia-says-it-will-stick-to-limits-of-expired-nuclear-treaty-if-us",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "M. Lavrov dit à la Douma que le moratoire russe sur les limites centrales de New START reste en vigueur tant que les États-Unis ne les dépassent pas."
+     }
+    },
+    {
+     "date": "2026-03-02",
+     "text": "At Île Longue, Macron announces “forward deterrence”: he orders an increase in the number of warheads, says strategic air forces could be deployed to allies, and names eight countries that join (Germany and the UK cited; Poland, the Netherlands, Belgium, Greece, Sweden and Denmark “will join”). The decision stays with the French president alone.",
+     "url": "https://www.elysee.fr/emmanuel-macron/2026/03/02/deplacement-sur-la-base-operationnelle-de-lile-longue",
+     "sourceName": "Élysée",
+     "fr": {
+      "text": "À l’Île Longue, M. Macron annonce la « dissuasion avancée » : il ordonne d’augmenter le nombre de têtes nucléaires, indique que des éléments des forces aériennes stratégiques pourraient être déployés chez des alliés et cite huit pays associés (Allemagne et Royaume-Uni cités ; Pologne, Pays-Bas, Belgique, Grèce, Suède et Danemark « s’y joindront »). La décision reste au seul président français."
+     }
+    },
+    {
+     "date": "2026-04-20",
+     "text": "In Gdansk, Macron says “There may be deployments” to Poland of French warplanes carrying nuclear warheads and promises concrete progress in the coming months (signalling, not a decision).",
+     "url": "https://www.euronews.com/2026/04/20/france-and-poland-discuss-boosted-defence-ties-as-us-commitment-to-europe-wavers",
+     "sourceName": "Euronews",
+     "fr": {
+      "text": "À Gdansk, M. Macron dit qu’« il pourrait y avoir des déploiements » en Pologne d’avions français porteurs d’armes nucléaires et promet des progrès concrets dans les prochains mois (signal, pas une décision)."
+     }
+    },
+    {
+     "date": "2026-05-19",
+     "text": "Russia and Belarus hold joint nuclear drills (to 21 May); Putin says nuclear use remains “an extreme and exceptional measure”; the Russian defence ministry says it launched Yars, Sineva, Zircon, Kinzhal and Iskander-M missiles (Russian claims).",
+     "url": "https://aljazeera.com/news/2026/5/21/putin-and-lukashenko-monitor-joint-russia-belarus-nuclear-exercises",
+     "sourceName": "Al Jazeera",
+     "fr": {
+      "text": "La Russie et la Biélorussie mènent des exercices nucléaires conjoints (jusqu’au 21 mai) ; M. Poutine dit que l’emploi du nucléaire reste « une mesure extrême et exceptionnelle » ; le ministère russe de la Défense dit avoir tiré des missiles Yars, Sineva, Zircon, Kinzhal et Iskander-M (affirmations russes)."
+     },
+     "endDate": "2026-05-21"
+    },
+    {
+     "date": "2026-05-22",
+     "text": "The 11th NPT Review Conference ends without a consensus outcome document.",
+     "url": "https://press.un.org/en/2026/dc3912.doc.htm",
+     "sourceName": "UN Meetings Coverage",
+     "fr": {
+      "text": "La 11e conférence d’examen du TNP s’achève sans document final consensuel."
+     }
+    },
+    {
+     "date": "2026-06-18",
+     "text": "NATO Nuclear Planning Group meets in ministerial session: ministers agree to keep improving the nuclear deterrence mission through modernisation and nuclear planning.",
+     "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/06/18/2026-nuclear-planning-group-statement",
+     "sourceName": "NATO",
+     "fr": {
+      "text": "Le Groupe des plans nucléaires de l’OTAN se réunit au niveau ministériel : les ministres conviennent de continuer à améliorer la mission de dissuasion nucléaire par la modernisation et la planification nucléaire."
+     }
+    },
+    {
+     "date": "2026-07-17",
+     "text": "Franco-German Defence and Security Council: a Nuclear Steering Group chaired by the French President and the German Chancellor; Rafale aircraft of the French Strategic Air Forces to deploy to the German 31 Tactical Air Wing as “the first operational step”; stated to add to, not substitute for, NATO’s nuclear deterrence.",
+     "url": "https://www.elysee.fr/emmanuel-macron/2026/07/17/conclusion-of-the-franco-german-defence-and-security-council-1",
+     "sourceName": "Élysée",
+     "fr": {
+      "text": "Conseil franco-allemand de défense et de sécurité : un Nuclear Steering Group coprésidé par le président français et le chancelier allemand ; déploiement de Rafale des Forces aériennes stratégiques françaises au sein de la 31e escadre de chasse tactique allemande comme « première étape opérationnelle » ; présenté comme un complément, non un substitut, à la dissuasion nucléaire de l’OTAN."
+     }
+    },
+    {
+     "date": "2026-10-13",
+     "text": "NATO’s annual nuclear exercise Steadfast Noon begins, with 17 nations; NATO states no live weapons are used.",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2026/10/08/nato-holds-annual-nuclear-exercise-steadfast-noon",
+     "sourceName": "NATO",
+     "fr": {
+      "text": "L’exercice nucléaire annuel de l’OTAN Steadfast Noon débute, avec 17 nations ; l’OTAN précise qu’aucune arme réelle n’est utilisée."
+     }
+    },
+    {
+     "date": "2026-10-20",
+     "text": "RAF Typhoons take part for the first time in a French nuclear air exercise (“Rummy”, 20–21 October); no nuclear weapons involved (UK government announcement of 23 October).",
+     "url": "https://www.gov.uk/government/news/uk-france-deepen-nuclear-defence-ties-in-first-joint-exercise",
+     "sourceName": "GOV.UK",
+     "fr": {
+      "text": "Des Typhoon de la RAF participent pour la première fois à un exercice aérien nucléaire français (« Rummy », 20–21 octobre) ; aucune arme nucléaire n’est utilisée (annonce du gouvernement britannique du 23 octobre)."
+     },
+     "endDate": "2026-10-21"
+    },
+    {
+     "date": "2026-11-10",
+     "text": "UK–France Nuclear Steering Group (Northwood Declaration) meets in London: welcomes UK participation in Operation Rummy, highlights France’s forward deterrence, agrees to expand technical cooperation.",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/10/uk-france-nuclear-steering-group-advances-progress-under-northwood-declaration",
+     "sourceName": "Élysée",
+     "fr": {
+      "text": "Le groupe de pilotage nucléaire franco-britannique (déclaration de Northwood) se réunit à Londres : salue la participation britannique à l’opération Rummy, met en avant la dissuasion avancée française et décide d’élargir la coopération technique."
+     }
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Macron and Danish PM Frederiksen agree a cooperation framework on nuclear deterrence under forward deterrence and set up a Nuclear Steering Group, which held its first meeting in Paris; the framework respects the independence of France’s deterrent.",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/03/joint-statement-on-strengthening-franco-danish-cooperation-on-forward-deterrence",
+     "sourceName": "Élysée",
+     "fr": {
+      "text": "M. Macron et la Première ministre danoise Mme Frederiksen conviennent d’un cadre de coopération sur la dissuasion nucléaire dans le cadre de la dissuasion avancée et créent un Nuclear Steering Group, dont la première réunion s’est tenue à Paris ; le cadre respecte l’indépendance de la dissuasion française."
+     }
+    }
+   ]
+  }
+ ]
+}
