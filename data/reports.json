@@ -1,5 +1,224 @@
 [
  {
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T07:20:00Z",
+  "synthesis": "At its 9 Dec briefing the Russian foreign ministry restated a right to a nuclear response “in the extreme circumstance of repelling aggression” and rejected a “NATO lake” Baltic; Beijing, asked about Tusk’s account of its stance on nuclear use, only pointed to its own readout.",
+  "note": "Six items: Russia (four), China and Ukraine. No qualifying item was identified in the window for the United States, France, Germany, the United Kingdom, NATO, the EU institutions, parliaments, opposition or think tanks, and no new Rutte statement was found. The State Department and Russian foreign ministry pages could not be read; the German defence ministry press conference of 9 Dec was announced but no readout was found.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center, plus official sweeps. No incident retained: the leads were outside the NATO and EU scope (a drone crash in Moldova), already reported, or could not be confirmed by an official or reliable source.",
+  "fr": {
+   "synthesis": "Lors de son briefing du 9 déc., le ministère russe des Affaires étrangères a réaffirmé un droit à une riposte nucléaire « dans la circonstance extrême de repousser une agression » et rejeté une Baltique « lac de l’OTAN » ; Pékin, interrogé sur le récit de M. Tusk quant à sa position sur l’emploi nucléaire, s’est borné à renvoyer à son propre compte rendu.",
+   "note": "Six éléments : Russie (quatre), Chine et Ukraine. Aucun élément qualifiant n’a été identifié dans la fenêtre pour les États-Unis, la France, l’Allemagne, le Royaume-Uni, l’OTAN, les institutions de l’UE, les parlements, l’opposition ou les think tanks, et aucune nouvelle déclaration de M. Rutte n’a été trouvée. Les pages du Département d’État et du ministère russe des Affaires étrangères n’ont pu être lues ; la conférence de presse du ministère allemand de la Défense du 9 déc. était annoncée mais aucun compte rendu n’a été trouvé.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center, plus balayages de sources officielles. Aucun incident retenu : les pistes étaient hors du périmètre OTAN et UE (une chute de drone en Moldavie), déjà rapportées ou impossibles à confirmer par une source officielle ou fiable."
+  },
+  "items": [
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Maria Zakharova",
+    "role": "Spokeswoman of the Russian Ministry of Foreign Affairs",
+    "topic": "Nuclear deterrence: Russia says its policy is “purely defensive” and that it “reserve[s] the right to a nuclear response in the extreme circumstance of repelling aggression”",
+    "date": "2026-12-09",
+    "quotes": [
+     {
+      "text": "we reserve the right to a nuclear response",
+      "label": "MFA briefing of 9 Dec, as reported by TASS (translated from Russian)",
+      "paraphrase": false
+     },
+     {
+      "text": "Describes Russian nuclear deterrence as “purely defensive” and “extremely responsible”, based on the principle that a nuclear war must never be fought.",
+      "label": "paraphrase of the TASS report (9 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Single source for the content (TASS, two paragraphs, dateline 9 Dec, no year shown). The MFA page of the 9 Dec briefing appeared in search results but could not be opened. The TASS text names no trigger for the remarks and does not say what would count as aggression. Statement of position, not a decision.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2232073",
+    "fr": {
+     "role": "Porte-parole du ministère russe des Affaires étrangères",
+     "topic": "Dissuasion nucléaire : la Russie dit que sa politique est « purement défensive » et qu’elle « se réserve le droit à une riposte nucléaire dans la circonstance extrême de repousser une agression »",
+     "context": "Source unique pour le contenu (TASS, deux paragraphes, dépêche du 9 déc., année non indiquée). La page du ministère pour le briefing du 9 déc. est apparue dans les résultats de recherche mais n’a pas pu être ouverte. Le texte de TASS ne nomme aucun déclencheur et ne précise pas ce qui constituerait une agression. Déclaration de position, pas une décision.",
+     "quotes": [
+      {
+       "text": "nous nous réservons le droit à une riposte nucléaire",
+       "label": "briefing du ministère du 9 déc., rapporté par TASS, traduit du russe"
+      },
+      {
+       "text": "Décrit la dissuasion nucléaire russe comme « purement défensive » et « extrêmement responsable », fondée sur le principe qu’une guerre nucléaire ne doit jamais être menée.",
+       "label": "paraphrase du compte rendu de TASS (9 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Maria Zakharova",
+    "role": "Spokeswoman of the Russian Ministry of Foreign Affairs",
+    "topic": "Baltic Sea: Russia “will not allow it to become someone’s internal waters”, answering remarks by Polish PM Tusk",
+    "date": "2026-12-09",
+    "quotes": [
+     {
+      "text": "This is not a NATO lake.",
+      "label": "MFA briefing of 9 Dec, as reported by TASS (translated from Russian)",
+      "paraphrase": false
+     },
+     {
+      "text": "Cites the 1982 UN Convention on the Law of the Sea: coastal-state sovereignty extends only to territorial waters up to 12 nautical miles.",
+      "label": "paraphrase of the TASS report (9 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Single source (TASS; the MFA briefing page could not be opened). TASS says she was responding to Tusk’s call to build on what he described as the “Polonization of the Baltic Sea”; the page does not date Tusk’s remarks. Per TASS her remarks do not mention Kaliningrad.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2232059",
+    "fr": {
+     "role": "Porte-parole du ministère russe des Affaires étrangères",
+     "topic": "Mer Baltique : la Russie « ne permettra pas qu’elle devienne des eaux intérieures de quelqu’un », en réponse à des propos du Premier ministre polonais Tusk",
+     "context": "Source unique (TASS ; la page du briefing du ministère n’a pas pu être ouverte). Selon TASS, elle répondait à l’appel de M. Tusk à prolonger ce qu’il a décrit comme la « polonisation de la mer Baltique » ; la page ne date pas les propos de M. Tusk. Selon TASS, ses remarques ne mentionnent pas Kaliningrad.",
+     "quotes": [
+      {
+       "text": "Ce n’est pas un lac de l’OTAN.",
+       "label": "briefing du ministère du 9 déc., rapporté par TASS, traduit du russe"
+      },
+      {
+       "text": "Invoque la Convention des Nations unies de 1982 sur le droit de la mer : la souveraineté de l’État côtier ne s’étend qu’aux eaux territoriales jusqu’à 12 milles marins.",
+       "label": "paraphrase du compte rendu de TASS (9 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Maria Zakharova",
+    "role": "Spokeswoman of the Russian Ministry of Foreign Affairs",
+    "topic": "Europe’s “escalatory actions” cannot be seen as preparations for peace talks; says Berlin has chosen escalation",
+    "date": "2026-12-09",
+    "quotes": [
+     {
+      "text": "Says Europe’s escalatory actions cannot be interpreted as preparations for peace talks, and that Berlin has chosen a course of escalation and growing involvement in the armed confrontation.",
+      "label": "paraphrase of two TASS reports of the MFA briefing (9 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Two TASS pages (same outlet, dateline 9 Dec). Per TASS she was responding to media reports that German authorities had drafted a plan to fund Ukraine without interruption, with extra billions beyond the 100 billion euros in the EU’s draft budget; she also argued this conflicts with Berlin’s wish for a seat at the table on Ukraine. The MFA briefing page could not be opened.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2232037",
+    "fr": {
+     "role": "Porte-parole du ministère russe des Affaires étrangères",
+     "topic": "Les « actions d’escalade » de l’Europe ne peuvent être vues comme une préparation à des pourparlers de paix ; Berlin aurait choisi l’escalade",
+     "context": "Deux dépêches TASS (même média, datées du 9 déc.). Selon TASS, elle répondait à des informations de presse selon lesquelles les autorités allemandes auraient préparé un plan pour financer l’Ukraine sans interruption, avec des milliards supplémentaires au-delà des 100 milliards d’euros du projet de budget de l’UE ; elle juge cela contradictoire avec le souhait de Berlin d’avoir une place à la table sur l’Ukraine. La page du briefing du ministère n’a pas pu être ouverte.",
+     "quotes": [
+      {
+       "text": "Dit que les actions d’escalade de l’Europe ne peuvent être interprétées comme une préparation à des pourparlers de paix, et que Berlin a choisi la voie de l’escalade et d’une implication croissante dans la confrontation armée.",
+       "label": "paraphrase de deux comptes rendus de TASS du briefing du ministère (9 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Dmitry Peskov",
+    "role": "Press Secretary of the President of Russia",
+    "topic": "Confirms a phone call on 8 Dec between Ushakov and Kushner about a possible European role in the talks",
+    "date": "2026-12-09",
+    "quotes": [
+     {
+      "text": "they talked about their possible participation in the talks",
+      "label": "Peskov on the Europeans, as reported by TASS (9 Dec)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Two TASS pages (same outlet; no official Kremlin page found). Peskov said the call took place “yesterday”, declined to add to what Kushner had said, and said on contacts with Europeans “We have nothing to add at this point”. Kushner’s own statement was not read. Not a confirmation that Europeans will take part.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/politics/2231961",
+    "fr": {
+     "role": "Porte-parole du président de la Russie",
+     "topic": "Confirme un entretien téléphonique le 8 déc. entre MM. Ouchakov et Kushner sur une éventuelle participation européenne aux pourparlers",
+     "context": "Deux dépêches TASS (même média ; aucune page officielle du Kremlin trouvée). M. Peskov a dit que l’entretien avait eu lieu « hier », a refusé d’ajouter à ce qu’avait dit M. Kushner, et, sur les contacts avec les Européens, « nous n’avons rien à ajouter pour l’instant ». La déclaration de M. Kushner lui-même n’a pas été lue. Ce n’est pas une confirmation que les Européens participeront.",
+     "quotes": [
+      {
+       "text": "ils ont parlé des Européens, de leur participation possible aux pourparlers",
+       "label": "M. Peskov sur les Européens, rapporté par TASS (9 déc.), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "CHINA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Mao Ning",
+    "role": "Spokesperson of the Chinese Ministry of Foreign Affairs",
+    "topic": "Asked about Tusk’s account that China opposes any use of nuclear weapons: points to China’s readout, “no information to add”",
+    "date": "2026-12-09",
+    "quotes": [
+     {
+      "text": "I have no information to add.",
+      "label": "regular press conference, 9 Dec (official transcript)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Official transcript read twice. The question came from Ukrinform and referred to Tusk’s message from Zelensky on China’s role against nuclear threats and to his statement that China reaffirmed its opposition to anyone using nuclear weapons. She answered that China had released the readout of Tusk’s visit. She neither confirmed nor denied Tusk’s account; the 8 Dec Chinese readout, as read in the previous run, does not mention nuclear weapons.",
+    "sourceName": "Ministry of Foreign Affairs of the PRC",
+    "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261209_12076058.html",
+    "fr": {
+     "role": "Porte-parole du ministère chinois des Affaires étrangères",
+     "topic": "Interrogée sur le récit de M. Tusk selon lequel la Chine s’oppose à tout emploi de l’arme nucléaire : renvoie au compte rendu chinois, « rien à ajouter »",
+     "context": "Transcription officielle lue deux fois. La question émanait d’Ukrinform et visait le message de M. Zelensky à Pékin sur le rôle de la Chine face aux menaces nucléaires et l’affirmation de M. Tusk selon laquelle la Chine a réaffirmé son opposition à tout emploi de l’arme nucléaire. Elle a répondu que la Chine avait publié le compte rendu de la visite de M. Tusk. Elle n’a ni confirmé ni démenti le récit de M. Tusk ; le compte rendu chinois du 8 déc., tel que lu lors de l’exécution précédente, ne mentionne pas l’arme nucléaire.",
+     "quotes": [
+      {
+       "text": "Je n’ai pas d’information à ajouter.",
+       "label": "conférence de presse régulière du 9 déc. (transcription officielle), traduit de l’anglais"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Meeting with local authorities: up to 5.5 billion hryvnias in partner support available for mobile shelters",
+    "date": "2026-12-09",
+    "quotes": [
+     {
+      "text": "Says up to 5.5 billion hryvnias in partner support is available for equipping communities with mobile shelters.",
+      "label": "paraphrase of the presidential news list (9 Dec, 20:40)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Based on the news list of the presidential website only; the detail page could not be located through search and was not read. The same list shows, for 9 Dec, state honours for local-government representatives and a video address about “an upcoming technological boost for Ukraine” (no content read). It follows the 8 Dec Shelter Coalition summit in Helsinki (115 million euros raised, per the list).",
+    "sourceName": "Official website of the President of Ukraine (news list, 9 Dec)",
+    "url": "https://www.president.gov.ua/en/news/last",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Réunion avec des représentants locaux : jusqu’à 5,5 milliards de hryvnias d’aide des partenaires disponibles pour des abris mobiles",
+     "context": "D’après la seule liste d’actualités du site de la présidence ; la page détaillée n’a pas pu être trouvée par la recherche et n’a pas été lue. La même liste mentionne, pour le 9 déc., des distinctions d’État pour des représentants des collectivités locales et une allocution vidéo sur « un prochain essor technologique de l’Ukraine » (contenu non lu). Cela fait suite au sommet de la Coalition des abris à Helsinki le 8 déc. (115 millions d’euros réunis, selon la liste).",
+     "quotes": [
+      {
+       "text": "Dit que jusqu’à 5,5 milliards de hryvnias d’aide des partenaires sont disponibles pour équiper les communautés en abris mobiles.",
+       "label": "paraphrase de la liste d’actualités de la présidence (9 déc., 20 h 40)"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-12-09",
   "generatedAt": "2026-12-09T05:46:00Z",
   "synthesis": "In Helsinki on 8 Dec Zelensky obtained a Finnish package of more than 340 million euros including air defence, while Tusk, after meeting Xi in Beijing, said China would oppose any Russian nuclear use; the Chinese readout does not mention it.",
