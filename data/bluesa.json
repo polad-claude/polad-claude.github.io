@@ -3,7 +3,7 @@
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
   "status": "draft",
-  "updatedAt": "2026-12-09T06:50:00Z",
+  "updatedAt": "2026-12-10T07:30:00Z",
   "sections": [
    {
     "title": "",
@@ -12,10 +12,10 @@
     },
     "paragraphs": [
      {
-      "date": "2026-12-08",
-      "text": "NUCLEAR: after meeting Xi in Beijing on 8 Dec, Polish PM Tusk said China would “very systematically” oppose any Russian use of nuclear weapons (Defence24, translated; TVP World reports the same). This is Tusk’s account: the Chinese readout of the Xi meeting does not mention Ukraine, Russia or nuclear weapons.",
+      "date": "2026-12-09",
+      "text": "NUCLEAR: after meeting Xi in Beijing on 8 Dec, Polish PM Tusk said China would “very systematically” oppose any Russian nuclear use (Defence24, translated). Asked about this on 9 Dec, Chinese MFA spokesperson Mao Ning said China had published its readout and she had “no information to add”; that readout does not mention nuclear weapons. Also on 9 Dec, Russian MFA spokeswoman Zakharova said Russia keeps the right to a nuclear response “in the extreme circumstance of repelling aggression” (TASS).",
       "fr": {
-       "text": "NUCLÉAIRE : après sa rencontre avec M. Xi à Pékin le 8 déc., le Premier ministre polonais Tusk a dit que la Chine s’opposerait « très systématiquement » à tout emploi russe de l’arme nucléaire (Defence24, traduit ; TVP World rapporte la même chose). C’est le récit de M. Tusk : le compte rendu chinois de l’entretien avec M. Xi ne mentionne ni l’Ukraine, ni la Russie, ni l’arme nucléaire."
+       "text": "NUCLÉAIRE : après sa rencontre avec M. Xi à Pékin le 8 déc., le Premier ministre polonais Tusk a dit que la Chine s’opposerait « très systématiquement » à tout emploi nucléaire russe (Defence24, traduit). Interrogée à ce sujet le 9 déc., la porte-parole du ministère chinois des Affaires étrangères Mao Ning a dit que la Chine avait publié son compte rendu et qu’elle n’avait « pas d’information à ajouter » ; ce compte rendu ne mentionne pas l’arme nucléaire. Le 9 déc. également, la porte-parole du ministère russe des Affaires étrangères Zakharova a dit que la Russie conserve le droit à une riposte nucléaire « dans la circonstance extrême de repousser une agression » (TASS)."
       },
       "sources": [
        {
@@ -29,6 +29,35 @@
        {
         "name": "Chinese Ministry of Foreign Affairs, readout 8 Dec",
         "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261208_12075395.html"
+       },
+       {
+        "name": "Chinese MFA, press conference 9 Dec",
+        "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261209_12076058.html"
+       },
+       {
+        "name": "TASS, Zakharova 9 Dec",
+        "url": "https://tass.com/politics/2232073"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-07",
+      "text": "USA: on 7 Dec Trump wrote on Truth Social that if Democrats force a shutdown “we will be forced to move our Troops from Asia, Europe” (including UKR and NATO) and could give no further foreign aid, “including to Ukraine”. Funding must pass by 11 Dec. Kyiv Independent notes it is unclear whether any withdrawal or aid change is planned, and that Pentagon contingency guidance generally keeps overseas operations running in a funding lapse.",
+      "fr": {
+       "text": "USA : le 7 déc., M. Trump a écrit sur Truth Social que si les démocrates provoquent un « shutdown », « nous serons contraints de déplacer nos troupes d’Asie, d’Europe » (y compris UKR et OTAN) et ne pourrions plus fournir d’aide étrangère, « y compris à l’Ukraine ». Le financement doit être voté avant le 11 déc. Le Kyiv Independent note qu’on ignore si un retrait ou un changement d’aide est prévu, et que les consignes de continuité du Pentagone maintiennent en général les opérations à l’étranger lors d’une interruption de financement."
+      },
+      "sources": [
+       {
+        "name": "Euronews, 7 Dec",
+        "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+       },
+       {
+        "name": "Kyiv Independent, 7 Dec",
+        "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/"
+       },
+       {
+        "name": "Defence24, 7 Dec",
+        "url": "https://defence24.pl/geopolityka/trump-grozi-wycofaniem-wojsk-z-europy-przez-shutdown"
        }
       ]
      },
@@ -58,10 +87,10 @@
       ]
      },
      {
-      "date": "2026-12-05",
-      "text": "KALININGRAD: on 3 Dec the Russian MoD said it is monitoring the Baltic and would act “decisively and adequately” over reports that European leaders are discussing a blockade and possible annexation of Kaliningrad (TASS). The same day Lithuanian Defence Minister Kaunas said the extra troop deployment on the border was suspended, expecting nothing new from Russia; the Kyiv Independent says the Russian accusations rest on fabricated material. US NATO ambassador Whitaker said on 5 Dec that NATO has no interest in anything offensive towards Russia (TASS, citing LRT).",
+      "date": "2026-12-09",
+      "text": "KALININGRAD: Lithuania’s Interior Minister Katelynas has drafted an unsigned order (reported 7 Dec) confining Russian transit to fixed checkpoints and routes (24-hour limit kept; fines and expulsion for deviations). On 9 Dec Russian MFA spokeswoman Zakharova said Russia will not let the Baltic become anyone’s “internal waters”; per TASS she did not mention Kaliningrad. Earlier, Russian MoD claims of a blockade plan were met by a Lithuanian pause of extra border troops; Kyiv Independent says the claims rest on fabricated material.",
       "fr": {
-       "text": "KALININGRAD : le 3 déc., le ministère russe de la Défense a dit surveiller la Baltique et agir « de façon résolue et adéquate » face à des informations selon lesquelles des dirigeants européens discuteraient d’un blocus et d’une possible annexion de Kaliningrad (TASS). Le même jour, le ministre lituanien de la Défense Kaunas a annoncé la suspension du déploiement de troupes supplémentaires à la frontière, n’attendant rien de nouveau de la Russie ; le Kyiv Independent juge les accusations russes fondées sur des documents fabriqués. L’ambassadeur américain auprès de l’OTAN Whitaker a dit le 5 déc. que l’OTAN n’a aucun intérêt à faire quoi que ce soit d’offensif envers la Russie (TASS, citant LRT)."
+       "text": "KALININGRAD : le ministre lituanien de l’Intérieur Katelynas a rédigé un arrêté non signé (rapporté le 7 déc.) qui limiterait le transit russe à des postes et itinéraires fixes (limite de 24 h maintenue ; amende et expulsion en cas d’écart). Le 9 déc., la porte-parole du ministère russe des Affaires étrangères Zakharova a dit que la Russie ne laissera pas la Baltique devenir « les eaux intérieures » de quiconque ; selon TASS, elle n’a pas mentionné Kaliningrad. Auparavant, les accusations du ministère russe de la Défense sur un plan de blocus ont été suivies d’une pause lituanienne du renfort de troupes à la frontière ; le Kyiv Independent juge ces accusations fondées sur des documents fabriqués."
       },
       "sources": [
        {
@@ -69,12 +98,16 @@
         "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/"
        },
        {
-        "name": "TASS, Russian MoD, 3 Dec",
-        "url": "https://tass.ru/armiya-i-opk/28380503"
+        "name": "Meduza, 7 Dec",
+        "url": "https://meduza.io/en/news/2026/12/07/lithuania-plans-to-restrict-routes-for-russians-transiting-to-kaliningrad-region"
        },
        {
-        "name": "TASS, Whitaker, 5 Dec",
-        "url": "https://tass.ru/mezhdunarodnaya-panorama/28387149"
+        "name": "Brussels Signal, 7 Dec",
+        "url": "https://brusselssignal.eu/2026/12/lithuania-moves-to-confine-russian-transit-to-kaliningrad-to-fixed-routes/"
+       },
+       {
+        "name": "TASS, Zakharova 9 Dec",
+        "url": "https://tass.com/politics/2232059"
        }
       ]
      },
@@ -102,19 +135,6 @@
         "url": "https://www.president.gov.ua/en/news/zvernennya-prezidenta-ukrayini-z-nagodi-dnya-zbrojnih-sil-uk-107661"
        }
       ]
-     },
-     {
-      "date": "2026-12-05",
-      "text": "RUS struck UKR overnight on 4–5 Dec with, per ISW, 123 drones and 25 Kh-101 cruise missiles plus ballistic missiles, aimed at energy and civilian infrastructure (ISW figures, not checked against a UKR readout).",
-      "fr": {
-       "text": "La RUS a frappé l’UKR dans la nuit du 4 au 5 déc. avec, selon l’ISW, 123 drones et 25 missiles de croisière Kh-101 plus des missiles balistiques, visant des infrastructures énergétiques et civiles (chiffres de l’ISW, non recoupés avec un compte rendu ukrainien)."
-      },
-      "sources": [
-       {
-        "name": "ISW / Critical Threats, 5 Dec",
-        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-5-2026"
-       }
-      ]
      }
     ]
    },
@@ -125,19 +145,23 @@
     },
     "paragraphs": [
      {
-      "date": "2026-12-07",
-      "text": "Kremlin spokesman Peskov said on 7 Dec that “we haven’t officially agreed to anything before the New Year”: no new trilateral round (RUS, UKR, USA) is agreed this year, though it would not be right to say the process “has stalled” (TASS).",
+      "date": "2026-12-09",
+      "text": "Kremlin spokesman Peskov said on 9 Dec that Presidential aide Ushakov and US envoy Kushner spoke by phone the day before and “talked about the Europeans, … their possible participation in the talks”; he added “we have nothing to add” on contacts with Europeans (TASS). On 7 Dec he had said nothing is officially agreed before the New Year, so no new trilateral round (RUS, UKR, USA) is set.",
       "fr": {
-       "text": "Le porte-parole du Kremlin Peskov a dit le 7 déc. que « nous n’avons officiellement rien convenu avant le Nouvel An » : aucun nouveau cycle trilatéral (RUS, UKR, USA) n’est convenu cette année, mais il ne serait pas juste de dire que le processus « s’est enlisé » (TASS)."
+       "text": "Le porte-parole du Kremlin Peskov a dit le 9 déc. que le conseiller présidentiel Ouchakov et l’émissaire américain Kushner s’étaient parlé au téléphone la veille et avaient « parlé des Européens, … de leur participation possible aux pourparlers » ; il a ajouté « nous n’avons rien à ajouter » sur les contacts avec les Européens (TASS). Le 7 déc., il avait dit que rien n’est officiellement convenu avant le Nouvel An : aucun nouveau cycle trilatéral (RUS, UKR, USA) n’est donc fixé."
       },
       "sources": [
        {
-        "name": "TASS, 7 Dec (English)",
-        "url": "https://tass.com/politics/2230707"
+        "name": "TASS, 9 Dec (call)",
+        "url": "https://tass.com/politics/2231961"
        },
        {
-        "name": "TASS, 7 Dec (Russian)",
-        "url": "https://tass.ru/politika/28391397"
+        "name": "TASS, 9 Dec (contacts)",
+        "url": "https://tass.com/politics/2231933"
+       },
+       {
+        "name": "TASS, 7 Dec (English)",
+        "url": "https://tass.com/politics/2230707"
        }
       ]
      },
