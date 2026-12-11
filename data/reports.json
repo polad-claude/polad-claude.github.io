@@ -1,5 +1,229 @@
 [
  {
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:20:00Z",
+  "synthesis": "NATO Secretary General Rutte and the 32 Permanent Representatives visited France’s Île Longue strategic submarine base on 10 Dec, a first for a Secretary General, as France extends its deterrent to partners; in Washington, Rubio said on 9 Dec the US should assume there is no imminent end to the Ukraine war.",
+  "note": "Five items: NATO, Ukraine, France, the United States (media-reported) and the Bundestag. No qualifying item was identified in the window for the United Kingdom, Poland, the EU institutions, Russia, China, opposition or think tanks. The State Department, Russian foreign ministry and French defence ministry pages could not be read.",
+  "hybridNote": "Trackers screened: Hybrid Warfare Tracker and Sahaidachnyi Security Center, plus official sweeps. One incident retained (Romania); other leads rested on X posts only, fell outside the window or the NATO and EU scope, or could not be confirmed.",
+  "fr": {
+   "synthesis": "Le secrétaire général de l’OTAN, M. Rutte, et les 32 représentants permanents ont visité le 10 déc. la base de sous-marins stratégiques de l’Île Longue, une première pour un secrétaire général, alors que la France étend sa dissuasion à ses partenaires ; à Washington, M. Rubio a dit le 9 déc. qu’il fallait partir du principe qu’aucune fin de la guerre en Ukraine n’est imminente.",
+   "note": "Cinq éléments : OTAN, Ukraine, France, États-Unis (rapporté par la presse) et Bundestag. Aucun élément qualifiant n’a été identifié dans la fenêtre pour le Royaume-Uni, la Pologne, les institutions de l’UE, la Russie, la Chine, l’opposition ou les think tanks. Les pages du Département d’État, du ministère russe des Affaires étrangères et du ministère français des Armées n’ont pu être lues.",
+   "hybridNote": "Trackers examinés : Hybrid Warfare Tracker et Sahaidachnyi Security Center, plus balayages de sources officielles. Un incident retenu (Roumanie) ; les autres pistes reposaient sur de simples messages sur X, sortaient de la fenêtre ou du périmètre OTAN et UE, ou n’ont pu être confirmées."
+  },
+  "items": [
+   {
+    "entity": "NATO",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Mark Rutte",
+    "role": "NATO Secretary General",
+    "topic": "Visit to France’s Île Longue strategic submarine base with the 32 NATO Permanent Representatives, the first by a NATO Secretary General",
+    "date": "2026-12-10",
+    "quotes": [
+     {
+      "text": "A strong France makes Europe stronger. And that makes NATO stronger.",
+      "label": "NATO page, 10 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "Underlined France’s conventional and nuclear capabilities and met submarine force officers.",
+      "label": "paraphrase of the NATO page (10 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "NATO lists the French Chief of Defence General Fabien Mandon and Defence Minister Catherine Vautrin among those he met. Euronews (AFP) reports the visit was meant to showcase the sea-based part of the French deterrent, which France has been extending to partners under its “forward deterrence” framework; the NATO page does not mention forward deterrence. A visit and a statement of support, not a decision.",
+    "sourceName": "NATO",
+    "url": "https://nato.int/en/news-and-events/articles/news/2026/12/10/nato-secretary-general-visits-french-submarine-base-at-ile-longue",
+    "fr": {
+     "role": "Secrétaire général de l’OTAN",
+     "topic": "Visite de la base de sous-marins stratégiques de l’Île Longue (France) avec les 32 représentants permanents de l’OTAN, la première d’un secrétaire général de l’OTAN",
+     "context": "L’OTAN cite le chef d’état-major des armées, le général Fabien Mandon, et la ministre des Armées, Mme Catherine Vautrin, parmi ses interlocuteurs. Euronews (AFP) indique que la visite visait à mettre en avant la composante océanique de la dissuasion française, que la France étend à des partenaires dans le cadre de la « dissuasion avancée » ; la page de l’OTAN ne mentionne pas la dissuasion avancée. Une visite et une marque de soutien, pas une décision.",
+     "quotes": [
+      {
+       "text": "Une France forte rend l’Europe plus forte. Et cela rend l’OTAN plus forte.",
+       "label": "page de l’OTAN, 10 déc., traduit de l’anglais"
+      },
+      {
+       "text": "A souligné les capacités conventionnelles et nucléaires de la France et rencontré des officiers de la force sous-marine.",
+       "label": "paraphrase de la page de l’OTAN (10 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Evening address of 10 Dec: air-defence needs, Russian plans in Europe and troop deployments in Kaliningrad reported by Ukrainian intelligence",
+    "date": "2026-12-10",
+    "quotes": [
+     {
+      "text": "Says the front brings Russia no real results, but that Russia still feels strong in ballistic missiles and other “weapons of terror”.",
+      "label": "paraphrase of the address (10 Dec)",
+      "paraphrase": true
+     },
+     {
+      "text": "Says Ukraine asked partners for a “winter package” of air-defence interceptors in quantities they actually hold in stock, and cites Patriot deliveries.",
+      "label": "paraphrase of the address (10 Dec)",
+      "paraphrase": true
+     },
+     {
+      "text": "Says the Defence Intelligence chief reported Russia’s plans to expand operations in Europe and troop deployments in Kaliningrad, and that Ukraine will share this with partners.",
+      "label": "paraphrase of the address (10 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "The address follows reports by the Commander-in-Chief and the Defence Intelligence chief. Zelensky also says he spoke with Macron about air defence and diplomatic efforts ahead of the G20 summit, with joint steps agreed but details not public. The page gives no figures or documents for the Kaliningrad claim; a post by Zelensky on X (seen in a search result snippet) says Russia is preparing further destabilizing operations in Europe. A Ukrainian claim, not independently confirmed here.",
+    "sourceName": "President of Ukraine (official site)",
+    "url": "https://www.president.gov.ua/en/news/front-ne-daye-rosiyi-realnih-rezultativ-ale-na-zhal-u-balist-107769",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Adresse du soir du 10 déc. : besoins en défense aérienne, plans russes en Europe et déploiements de troupes à Kaliningrad signalés par le renseignement ukrainien",
+     "context": "L’adresse fait suite aux rapports du commandant en chef et du chef du renseignement de la défense. M. Zelensky dit aussi s’être entretenu avec M. Macron de la défense aérienne et des efforts diplomatiques avant le sommet du G20 ; des mesures communes ont été convenues, sans détails publics. La page ne donne ni chiffres ni documents pour l’affirmation sur Kaliningrad ; un message de M. Zelensky sur X (vu dans un extrait de résultat de recherche) dit que la Russie prépare de nouvelles opérations de déstabilisation en Europe. Affirmation ukrainienne, non confirmée de manière indépendante ici.",
+     "quotes": [
+      {
+       "text": "Dit que le front n’apporte aucun résultat réel à la Russie, mais qu’elle se sent encore forte en missiles balistiques et autres « armes de terreur ».",
+       "label": "paraphrase de l’adresse (10 déc.)"
+      },
+      {
+       "text": "Dit avoir demandé aux partenaires un « paquet hiver » d’intercepteurs de défense aérienne dans les quantités dont ils disposent réellement, et cite les livraisons de Patriot.",
+       "label": "paraphrase de l’adresse (10 déc.)"
+      },
+      {
+       "text": "Dit que le chef du renseignement de la défense a rendu compte des plans russes d’extension des opérations en Europe et de déploiements de troupes à Kaliningrad, et que l’Ukraine les partagera avec ses partenaires.",
+       "label": "paraphrase de l’adresse (10 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "FRANCE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Emmanuel Macron",
+    "role": "President of the French Republic",
+    "topic": "Speech at the École militaire for the 150th anniversary of the École de guerre: transformation of the armed forces",
+    "date": "2026-12-10",
+    "quotes": [
+     {
+      "text": "Summary on the Élysée page: a “deep transformation of our armed forces”, with the defence budget doubled in nearly ten years.",
+      "label": "paraphrase of the Élysée page summary (10 Dec; translated from French)",
+      "paraphrase": true
+     }
+    ],
+    "context": "The Élysée page carries only a summary, not the full text, and the summary does not mention nuclear deterrence, Europe or Ukraine. The defence ministry published an article titled “Emmanuel Macron calls for accelerating the transformation of the armed forces” (title seen in search results; page not read as it needs JavaScript). Full speech not read.",
+    "sourceName": "Élysée",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+    "fr": {
+     "role": "Président de la République française",
+     "topic": "Discours à l’École militaire pour les 150 ans de l’École de guerre : transformation des armées",
+     "context": "La page de l’Élysée ne contient qu’un résumé, pas le texte intégral, et ce résumé ne mentionne ni la dissuasion nucléaire, ni l’Europe, ni l’Ukraine. Le ministère des Armées a publié un article intitulé « Emmanuel Macron appelle à accélérer la transformation des armées » (titre vu dans les résultats de recherche ; page non lue car elle exige JavaScript). Discours intégral non lu.",
+     "quotes": [
+      {
+       "text": "Résumé de la page de l’Élysée : une « transformation profonde de nos armées », avec un budget de la défense doublé en près de dix ans.",
+       "label": "paraphrase du résumé de la page de l’Élysée (10 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED STATES",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Marco Rubio",
+    "role": "US Secretary of State",
+    "topic": "Year-end press conference: the US should assume no quick end to the Ukraine war and prepare for the worst case",
+    "date": "2026-12-09",
+    "firstReported": "2026-12-10",
+    "quotes": [
+     {
+      "text": "We should operate under the assumption that there is not a quick and imminent end to this war.",
+      "label": "State Department press conference of 9 Dec, as reported by Mezha (citing RFE/RL)",
+      "paraphrase": false
+     },
+     {
+      "text": "Says ending the war requires either unconditional surrender or a negotiated settlement with concessions from both sides.",
+      "label": "paraphrase of Mezha and Business Standard reports (9–10 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Business Standard reports the remarks were made in the State Department briefing room and that Rubio called Zelensky “ungrateful” for suggesting the administration does not want Ukraine to win; it describes his view as gloomier than that of envoys Kushner and Witkoff, who cited progress. The State Department page of the press conference could not be read; the statement was not in the previous report.",
+    "sourceName": "Mezha / Business Standard",
+    "url": "https://mezha.net/eng/news/mezha-846ba8e548fe1786816fc7e5_rubio_says_ukraine",
+    "fr": {
+     "role": "Secrétaire d’État américain",
+     "topic": "Conférence de presse de fin d’année : les États-Unis doivent partir du principe qu’il n’y aura pas de fin rapide de la guerre en Ukraine et se préparer au pire",
+     "context": "Business Standard indique que ces propos ont été tenus dans la salle de presse du Département d’État et que M. Rubio a qualifié M. Zelensky d’« ingrat » pour avoir suggéré que l’administration ne veut pas que l’Ukraine gagne ; le média décrit une vision plus sombre que celle des émissaires Kushner et Witkoff, qui ont fait état de progrès. La page du Département d’État n’a pas pu être lue ; la déclaration ne figurait pas dans le rapport précédent.",
+     "quotes": [
+      {
+       "text": "Nous devons partir du principe qu’il n’y a pas de fin rapide et imminente de cette guerre.",
+       "label": "conférence de presse du Département d’État du 9 déc., rapportée par Mezha (citant RFE/RL), traduit de l’anglais"
+      },
+      {
+       "text": "Dit que mettre fin à la guerre exige soit une reddition sans condition, soit un règlement négocié avec des concessions des deux côtés.",
+       "label": "paraphrase des comptes rendus de Mezha et de Business Standard (9–10 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "GERMANY",
+    "tier": 1,
+    "category": "parliament",
+    "sourceType": "official",
+    "actor": "German Bundestag",
+    "role": "Plenary, vote on the Reserve Strengthening Act (Reservestärkungsgesetz)",
+    "topic": "Plenary vote on the government’s reserve bill taken off the agenda on 10 Dec",
+    "date": "2026-12-10",
+    "quotes": [
+     {
+      "text": "The Bundestag removed the planned vote on the government’s draft Reservestärkungsgesetz (21/8407) from the plenary agenda; it was to follow the defence committee’s recommendation (21/9717).",
+      "label": "paraphrase of the Bundestag page (10 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "The Bundestag page gives no reason and no new date for the vote. Single official source; no outlet read that explains the postponement.",
+    "sourceName": "Deutscher Bundestag",
+    "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-reservestaerkungsgesetz-1238530",
+    "fr": {
+     "role": "Séance plénière, vote sur la loi de renforcement de la réserve (Reservestärkungsgesetz)",
+     "topic": "Vote en séance sur le projet de loi du gouvernement relatif à la réserve retiré de l’ordre du jour le 10 déc.",
+     "context": "La page du Bundestag n’indique ni motif ni nouvelle date pour le vote. Source officielle unique ; aucun média lu n’explique le report.",
+     "quotes": [
+      {
+       "text": "Le Bundestag a retiré de l’ordre du jour de la séance plénière le vote prévu sur le projet de loi du gouvernement sur la réserve (21/8407) ; il devait suivre la recommandation de la commission de la défense (21/9717).",
+       "label": "paraphrase de la page du Bundestag (10 déc.)"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": [
+   {
+    "date": "2026-12-09",
+    "country": "ROMANIA",
+    "attribution": "pattern",
+    "type": "Ukrainian refugee detained for alleged gathering of military information at the request of a Russian citizen (alleged sabotage preparation)",
+    "summary": "Mediafax (10 Dec), summarising a communiqué of the Romanian anti-organised-crime and terrorism directorate DIICOT, reports that a 55-year-old Ukrainian refugee was detained on 9 Dec on suspicion of complicity in attempted acts of sabotage. He allegedly helped identify and monitor military sites and collected information on Romanian and allied forces, sending photos by encrypted messaging, at the request of a 40-year-old Russian citizen placed in preventive arrest on 9 Sept. DIICOT asked the Bucharest Court of Appeal on 10 Dec for 30 days’ custody; no ruling reported. These are prosecutors’ allegations; no attribution to the Russian state is reported.",
+    "actor": "DIICOT",
+    "actorRole": "Romanian directorate for investigating organised crime and terrorism",
+    "sourceName": "Mediafax (DIICOT communiqué) / ua.news",
+    "url": "https://www.mediafax.ro/social/diicot-un-refugiat-ucrainean-si-un-cetatean-rus-cercetati-pentru-activitati-care-vizau-tehnica-militara-a-romaniei-si-a-aliatilor-23857526",
+    "fr": {
+     "type": "Réfugié ukrainien interpellé pour collecte présumée d’informations militaires à la demande d’un ressortissant russe (préparation présumée de sabotage)",
+     "summary": "Mediafax (10 déc.), résumant un communiqué de la direction roumaine de lutte contre la criminalité organisée et le terrorisme (DIICOT), rapporte qu’un réfugié ukrainien de 55 ans a été interpellé le 9 déc. pour complicité présumée dans des tentatives d’actes de sabotage. Il aurait aidé à repérer et surveiller des sites militaires et recueilli des informations sur les forces roumaines et alliées, transmises par messagerie chiffrée, à la demande d’un ressortissant russe de 40 ans placé en détention préventive le 9 sept. La DIICOT a demandé le 10 déc. à la Cour d’appel de Bucarest 30 jours de détention ; aucune décision rapportée. Il s’agit d’allégations du parquet ; aucune attribution à l’État russe n’est rapportée.",
+     "actorRole": "Direction roumaine d’enquête sur la criminalité organisée et le terrorisme"
+    }
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "generatedAt": "2026-12-10T07:20:00Z",
   "synthesis": "At its 9 Dec briefing the Russian foreign ministry restated a right to a nuclear response “in the extreme circumstance of repelling aggression” and rejected a “NATO lake” Baltic; Beijing, asked about Tusk’s account of its stance on nuclear use, only pointed to its own readout.",
