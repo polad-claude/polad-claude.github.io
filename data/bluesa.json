@@ -2,8 +2,8 @@
  {
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
-  "status": "draft",
-  "updatedAt": "2026-12-10T07:30:00Z",
+  "status": "final",
+  "updatedAt": "2026-12-11T06:40:00Z",
   "sections": [
    {
     "title": "",
@@ -12,52 +12,52 @@
     },
     "paragraphs": [
      {
-      "date": "2026-12-09",
-      "text": "NUCLEAR: after meeting Xi in Beijing on 8 Dec, Polish PM Tusk said China would “very systematically” oppose any Russian nuclear use (Defence24, translated). Asked about this on 9 Dec, Chinese MFA spokesperson Mao Ning said China had published its readout and she had “no information to add”; that readout does not mention nuclear weapons. Also on 9 Dec, Russian MFA spokeswoman Zakharova said Russia keeps the right to a nuclear response “in the extreme circumstance of repelling aggression” (TASS).",
+      "date": "2026-12-10",
+      "text": "NUCLEAR: on 10 Dec NATO SG Rutte and the 32 Permanent Representatives visited France’s Île Longue submarine base, a first for a Secretary General (NATO, AFP via Euronews). On 9 Dec Russian MFA spokeswoman Zakharova said Russia keeps the right to a nuclear response “in the extreme circumstance of repelling aggression” (TASS); China’s MFA, asked about Tusk’s account of Beijing’s stance on nuclear use, had “no information to add”.",
       "fr": {
-       "text": "NUCLÉAIRE : après sa rencontre avec M. Xi à Pékin le 8 déc., le Premier ministre polonais Tusk a dit que la Chine s’opposerait « très systématiquement » à tout emploi nucléaire russe (Defence24, traduit). Interrogée à ce sujet le 9 déc., la porte-parole du ministère chinois des Affaires étrangères Mao Ning a dit que la Chine avait publié son compte rendu et qu’elle n’avait « pas d’information à ajouter » ; ce compte rendu ne mentionne pas l’arme nucléaire. Le 9 déc. également, la porte-parole du ministère russe des Affaires étrangères Zakharova a dit que la Russie conserve le droit à une riposte nucléaire « dans la circonstance extrême de repousser une agression » (TASS)."
+       "text": "NUCLÉAIRE : le 10 déc., le SG de l’OTAN Rutte et les 32 représentants permanents ont visité la base de sous-marins de l’Île Longue (FRA), une première pour un secrétaire général (OTAN, AFP via Euronews). Le 9 déc., la porte-parole du MFA russe Zakharova a dit que la RUS se réserve le droit à une riposte nucléaire « dans la circonstance extrême de repousser une agression » (TASS) ; le MFA chinois, interrogé sur le récit de M. Tusk quant à la position de Pékin sur l’emploi nucléaire, n’avait « pas d’information à ajouter »."
       },
       "sources": [
        {
-        "name": "Defence24, 8 Dec",
-        "url": "https://defence24.pl/geopolityka/tusk-rozmawial-z-xi-jinpingiem-w-tle-wojna-na-ukrainie-i-bron-jadrowa"
+        "name": "NATO",
+        "url": "https://nato.int/en/news-and-events/articles/news/2026/12/10/nato-secretary-general-visits-french-submarine-base-at-ile-longue"
        },
        {
-        "name": "TVP World, 8 Dec",
-        "url": "https://tvpworld.com/96936786/tusk-china-has-stabilizing-effect-on-russian-nuclear-threat"
+        "name": "Euronews (AFP)",
+        "url": "https://fr.euronews.com/2026/12/10/pourquoi-le-chef-de-lotan-sest-il-rendu-sur-la-base-des-sous-marins-nucleaire-francaise-de"
        },
        {
-        "name": "Chinese Ministry of Foreign Affairs, readout 8 Dec",
-        "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261208_12075395.html"
-       },
-       {
-        "name": "Chinese MFA, press conference 9 Dec",
-        "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261209_12076058.html"
-       },
-       {
-        "name": "TASS, Zakharova 9 Dec",
+        "name": "TASS",
         "url": "https://tass.com/politics/2232073"
+       },
+       {
+        "name": "China MFA",
+        "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261209_12076058.html"
        }
       ]
      },
      {
-      "date": "2026-12-07",
-      "text": "USA: on 7 Dec Trump wrote on Truth Social that if Democrats force a shutdown “we will be forced to move our Troops from Asia, Europe” (including UKR and NATO) and could give no further foreign aid, “including to Ukraine”. Funding must pass by 11 Dec. Kyiv Independent notes it is unclear whether any withdrawal or aid change is planned, and that Pentagon contingency guidance generally keeps overseas operations running in a funding lapse.",
+      "date": "2026-12-10",
+      "text": "USA: Rubio said on 9 Dec the US should assume “there is not a quick and imminent end” to the war and prepare for the worst case (Mezha, citing RFE/RL; State Dept page not read). On 7 Dec Trump wrote that if funding lapses he would move troops from Europe and Asia and give no further aid, including to UKR; funding must pass by 11 Dec, and it is unclear whether any change is planned (Kyiv Independent).",
       "fr": {
-       "text": "USA : le 7 déc., M. Trump a écrit sur Truth Social que si les démocrates provoquent un « shutdown », « nous serons contraints de déplacer nos troupes d’Asie, d’Europe » (y compris UKR et OTAN) et ne pourrions plus fournir d’aide étrangère, « y compris à l’Ukraine ». Le financement doit être voté avant le 11 déc. Le Kyiv Independent note qu’on ignore si un retrait ou un changement d’aide est prévu, et que les consignes de continuité du Pentagone maintiennent en général les opérations à l’étranger lors d’une interruption de financement."
+       "text": "USA : le 9 déc., M. Rubio a dit qu’il fallait partir du principe qu’il n’y a « pas de fin rapide et imminente » de la guerre et se préparer au pire (Mezha, citant RFE/RL ; page du Département d’État non lue). Le 7 déc., M. Trump a écrit que si les crédits lapsent il retirerait des troupes d’Europe et d’Asie et cesserait toute aide, y compris à l’UKR ; le financement doit être voté avant le 11 déc., et on ignore si un changement est prévu (Kyiv Independent)."
       },
       "sources": [
        {
-        "name": "Euronews, 7 Dec",
+        "name": "Mezha",
+        "url": "https://mezha.net/eng/news/mezha-846ba8e548fe1786816fc7e5_rubio_says_ukraine"
+       },
+       {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/rubio-calls-zelenskyy-ungrateful-over-his-claims-on-trump-s-war-stance-126121000018_1.html"
+       },
+       {
+        "name": "Euronews",
         "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
        },
        {
-        "name": "Kyiv Independent, 7 Dec",
+        "name": "Kyiv Independent",
         "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/"
-       },
-       {
-        "name": "Defence24, 7 Dec",
-        "url": "https://defence24.pl/geopolityka/trump-grozi-wycofaniem-wojsk-z-europy-przez-shutdown"
        }
       ]
      },
@@ -87,52 +87,44 @@
       ]
      },
      {
-      "date": "2026-12-09",
-      "text": "KALININGRAD: Lithuania’s Interior Minister Katelynas has drafted an unsigned order (reported 7 Dec) confining Russian transit to fixed checkpoints and routes (24-hour limit kept; fines and expulsion for deviations). On 9 Dec Russian MFA spokeswoman Zakharova said Russia will not let the Baltic become anyone’s “internal waters”; per TASS she did not mention Kaliningrad. Earlier, Russian MoD claims of a blockade plan were met by a Lithuanian pause of extra border troops; Kyiv Independent says the claims rest on fabricated material.",
+      "date": "2026-12-10",
+      "text": "KALININGRAD: Lithuania’s Interior Minister drafted an unsigned order (reported 7 Dec) confining Russian transit to fixed checkpoints and routes, with the 24-hour limit kept. On 9 Dec Zakharova said Russia will not let the Baltic become anyone’s “internal waters”; per TASS she did not mention Kaliningrad. On 10 Dec Zelensky said Ukraine’s intelligence chief reported Russian troop deployments in Kaliningrad and plans for more operations in Europe (Ukrainian claim, no documents shown).",
       "fr": {
-       "text": "KALININGRAD : le ministre lituanien de l’Intérieur Katelynas a rédigé un arrêté non signé (rapporté le 7 déc.) qui limiterait le transit russe à des postes et itinéraires fixes (limite de 24 h maintenue ; amende et expulsion en cas d’écart). Le 9 déc., la porte-parole du ministère russe des Affaires étrangères Zakharova a dit que la Russie ne laissera pas la Baltique devenir « les eaux intérieures » de quiconque ; selon TASS, elle n’a pas mentionné Kaliningrad. Auparavant, les accusations du ministère russe de la Défense sur un plan de blocus ont été suivies d’une pause lituanienne du renfort de troupes à la frontière ; le Kyiv Independent juge ces accusations fondées sur des documents fabriqués."
+       "text": "KALININGRAD : le ministre lituanien de l’Intérieur a rédigé un arrêté non signé (rapporté le 7 déc.) limitant le transit russe à des postes et itinéraires fixes, la limite de 24 h étant maintenue. Le 9 déc., Mme Zakharova a dit que la RUS ne laisserait pas la Baltique devenir les « eaux intérieures » de quiconque ; selon TASS, elle n’a pas mentionné Kaliningrad. Le 10 déc., M. Zelensky a dit que le chef du renseignement ukrainien avait signalé des déploiements de troupes russes à Kaliningrad et des projets d’opérations accrues en Europe (affirmation ukrainienne, sans documents présentés)."
       },
       "sources": [
        {
-        "name": "Kyiv Independent, 4 Dec",
-        "url": "https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/"
+        "name": "President of Ukraine",
+        "url": "https://www.president.gov.ua/en/news/front-ne-daye-rosiyi-realnih-rezultativ-ale-na-zhal-u-balist-107769"
        },
        {
-        "name": "Meduza, 7 Dec",
-        "url": "https://meduza.io/en/news/2026/12/07/lithuania-plans-to-restrict-routes-for-russians-transiting-to-kaliningrad-region"
-       },
-       {
-        "name": "Brussels Signal, 7 Dec",
+        "name": "Brussels Signal",
         "url": "https://brusselssignal.eu/2026/12/lithuania-moves-to-confine-russian-transit-to-kaliningrad-to-fixed-routes/"
        },
        {
-        "name": "TASS, Zakharova 9 Dec",
+        "name": "Meduza",
+        "url": "https://meduza.io/en/news/2026/12/07/lithuania-plans-to-restrict-routes-for-russians-transiting-to-kaliningrad-region"
+       },
+       {
+        "name": "TASS",
         "url": "https://tass.com/politics/2232059"
        }
       ]
      },
      {
-      "date": "2026-12-08",
-      "text": "In Helsinki on 8 Dec Zelensky announced a new Finnish support package of more than 340 million euros including air defence (contents undisclosed), and 115 million euros raised for shelters. He asked the Finnish Parliament to keep supplying air defence and energy equipment. On 6 Dec he had said the first Gripens will join UKR’s air defence in the new year.",
+      "date": "2026-12-10",
+      "text": "UKR: in his 10 Dec address Zelensky said Ukraine asked partners for a “winter package” of air-defence interceptors in quantities they hold in stock, citing Patriot deliveries, and that he agreed joint steps with Macron ahead of the G20 (details not public). On 8 Dec in Helsinki he announced a Finnish package of over 340 million euros including air defence.",
       "fr": {
-       "text": "À Helsinki le 8 déc., M. Zelensky a annoncé un nouveau paquet d’aide finlandais de plus de 340 millions d’euros incluant la défense aérienne (contenu non divulgué) et 115 millions d’euros réunis pour des abris. Il a demandé au Parlement finlandais de continuer à fournir défense aérienne et équipements énergétiques. Le 6 déc., il avait dit que les premiers Gripen rejoindront la défense aérienne de l’UKR dans la nouvelle année."
+       "text": "UKR : dans son adresse du 10 déc., M. Zelensky a dit avoir demandé aux partenaires un « paquet hiver » d’intercepteurs de défense aérienne dans les quantités dont ils disposent, citant les livraisons de Patriot, et avoir convenu de mesures communes avec M. Macron avant le G20 (détails non publics). Le 8 déc., à Helsinki, il a annoncé un paquet finlandais de plus de 340 millions d’euros comprenant de la défense aérienne."
       },
       "sources": [
        {
-        "name": "Official website of the President of Ukraine, press conference 8 Dec",
+        "name": "President of Ukraine",
+        "url": "https://www.president.gov.ua/en/news/front-ne-daye-rosiyi-realnih-rezultativ-ale-na-zhal-u-balist-107769"
+       },
+       {
+        "name": "President of Ukraine",
         "url": "https://www.president.gov.ua/en/news/zayava-prezidenta-ukrayini-pid-chas-spilnogo-z-premyer-minis-107721"
-       },
-       {
-        "name": "Official website of the President of Ukraine, shelter summit 8 Dec",
-        "url": "https://www.president.gov.ua/en/news/za-rezultatami-samitu-koaliciyi-ukrittiv-vdalosya-zaluchiti-107725"
-       },
-       {
-        "name": "Official website of the President of Ukraine, address to Parliament 8 Dec",
-        "url": "https://www.president.gov.ua/en/news/v-ukrayini-kozhna-dodatkova-sistema-ppo-perehoplyuvach-i-odi-107737"
-       },
-       {
-        "name": "Official website of the President of Ukraine, Armed Forces Day address 6 Dec",
-        "url": "https://www.president.gov.ua/en/news/zvernennya-prezidenta-ukrayini-z-nagodi-dnya-zbrojnih-sil-uk-107661"
        }
       ]
      }
