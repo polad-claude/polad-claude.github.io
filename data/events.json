@@ -94,14 +94,25 @@
   }
  },
  {
-  "date": "2026-12-17",
-  "endDate": "2026-12-18",
+  "date": "2026-12-16",
   "category": "eu",
-  "title": "European Council",
+  "title": "European Council (shortened to one day; dinner with Indian PM Modi)",
   "place": "Brussels",
-  "url": "https://www.consilium.europa.eu/en/meetings/future-euco-meetings/",
+  "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/",
   "fr": {
-   "title": "Conseil européen",
+   "title": "Conseil européen (réduit à une journée ; dîner avec le Premier ministre indien Modi)",
+   "place": "Bruxelles"
+  }
+ },
+ {
+  "date": "2027-01",
+  "category": "eu",
+  "tbc": true,
+  "title": "Special European Council (EU budget 2028-2034, Ukraine loan for 2027)",
+  "place": "Brussels",
+  "url": "https://www.eunews.it/en/2026/12/10/sanchez-has-been-defeated-and-there-is-no-new-leader-yet-costa-postpones-eu-budget-negotiations-until-january-2027/",
+  "fr": {
+   "title": "Conseil européen extraordinaire (budget de l’UE 2028-2034, prêt à l’Ukraine pour 2027)",
    "place": "Bruxelles"
   }
  },

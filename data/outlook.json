@@ -2,9 +2,9 @@
  {
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
-  "updatedAt": "2026-12-10T06:28:08Z",
+  "updatedAt": "2026-12-11T09:09:11Z",
   "horizon": "to the end of January 2027",
-  "intro": "Thursday update of the Monday edition. Five questions for the coming weeks, based on recent published analysis; likelihoods are our own and are stated in plain terms.",
+  "intro": "Thursday update of the Monday edition, revised on 11 Dec after the postponement of the EU budget and Ukraine funding talks. Five questions for the coming weeks, based on recent published analysis; likelihoods are our own and are stated in plain terms.",
   "review": "Last week’s three questions all remain open. Ceasefire: no date has been set for talks, Moscow questioned European participation on 4 Dec and struck UKR again on 4–5 Dec, consistent with our ‘unlikely’. EU funding: no compromise emerged before the 17–18 Dec summit. Hybrid pressure: four Il-20 interceptions off POL in six days and an arson case attributed to Russian services transferred to POL fit our ‘likely’.",
   "cohesion": {
    "dimensions": [
@@ -37,21 +37,25 @@
      "key": "eu",
      "name": "European unity on Ukraine",
      "status": "amber",
-     "trend": "flat",
-     "text": "24 member states back the €45 billion instrument for 2027; HUN, CZE and SVK seek an opt-out as for the €90 billion loan, while GER, FIN, NLD and SWE want all 27 to share the cost, and the decision rests with the 17–18 Dec European Council.",
+     "trend": "down",
+     "text": "On 10 Dec President Costa postponed the 2028–2034 budget talks and the €45 billion Ukraine loan for 2027 to a special summit in the second half of January, at Spain’s caretaker government’s request; the December European Council is cut to 16 Dec.",
      "sources": [
       {
-       "name": "What’s up EU, 7 Dec",
-       "url": "https://whatsupeuenglish.substack.com/p/what-is-ukraines-position-going-into"
+       "name": "Eunews, 10 Dec",
+       "url": "https://www.eunews.it/en/2026/12/10/sanchez-has-been-defeated-and-there-is-no-new-leader-yet-costa-postpones-eu-budget-negotiations-until-january-2027/"
       },
       {
-       "name": "Kyiv Independent, 27 Nov",
-       "url": "https://kyivindependent.com/why-bulgaria-czechia-hungary-and-slovakia-are-complicating-the-latest-eu-push-for-a-ukraine-loan/"
+       "name": "Al Jazeera, 10 Dec",
+       "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate"
+      },
+      {
+       "name": "Meduza, 10 Dec",
+       "url": "https://meduza.io/en/news/2026/12/10/eu-postpones-talks-on-its-2028-2034-budget-including-money-for-ukraine-until-late-january-spain-s-prime-minister-requested-the-delay-after-losing-the-election"
       }
      ],
      "fr": {
       "name": "Unité européenne sur l’Ukraine",
-      "text": "24 États membres soutiennent l’instrument de 45 Md€ pour 2027 ; la HUN, la CZE et la SVK demandent une exemption comme pour le prêt de 90 Md€, tandis que la GER, la FIN, les NLD et la SWE veulent que les 27 partagent la charge ; la décision revient au Conseil européen des 17 et 18 déc."
+      "text": "Le 10 déc., le président Costa a reporté les négociations sur le budget 2028-2034 et le prêt de 45 Md€ à l’Ukraine pour 2027 à un sommet extraordinaire dans la seconde quinzaine de janvier, à la demande du gouvernement espagnol chargé des affaires courantes ; le Conseil européen de décembre est réduit au 16 déc."
      }
     },
     {
@@ -170,8 +174,8 @@
     }
    },
    {
-    "q": "Will the European Council agree the €45 billion instrument for Ukraine’s 2027 needs at its 17–18 December meeting?",
-    "likelihood": "likely",
+    "q": "Will EU leaders agree the €45 billion instrument for Ukraine’s 2027 needs at the special European Council expected in the second half of January 2027?",
+    "likelihood": "even",
     "analysts": [
      {
       "who": "Kiel Institute (Trebesch et al.)",
@@ -191,16 +195,16 @@
       }
      }
     ],
-    "divergence": "Chancellor Merz, backed by FIN, NLD and SWE, wants all 27 to share the cost and has linked the loan to the 2028–2034 budget; HUN, CZE and SVK seek an opt-out as for the €90 billion loan, and leaders must also settle how interest is paid (What’s up EU, 7 Dec; Kyiv Independent, 27 Nov).",
+    "divergence": "Acting Spanish PM Sánchez wrote to Costa of his “inability, in the current institutional context, to negotiate and commit to an agreement” (as reported by Al Jazeera, 10 Dec); GER and NLD tie a budget deal to the loan, while SVK, CZE and HUN oppose the loan (Meduza, citing Reuters, 10 Dec), and Merz wants all 27 to share the cost.",
     "indicators": [
-     "a new exemption formula for SVK, HUN and CZE, as for the €90 billion loan in December 2025",
-     "BGR’s participation limited to the non-military component",
-     "linkage to the 2028–2034 budget negotiation",
-     "the first disbursement date in 2027"
+     "the exact date of the special European Council",
+     "the formation of a new Spanish government with full powers",
+     "a Costa budget proposal (negotiating box) linking the MFF and Ukraine’s 2027 financing",
+     "an exemption formula for SVK, HUN and CZE, or a stop-gap for Ukraine’s early-2027 needs"
     ],
-    "judgement": "With 24 member states in favour and a precedent of an opt-out for the same three states, an agreement in some form on 17–18 Dec remains more likely than not; no public compromise text had emerged by 10 Dec. The demand by GER, FIN, NLD and SWE that all 27 contribute, and the linkage to the 2028–2034 budget, raise the risk of a slide past the summit. A refusal by either camp to accept an exemption formula would lower this to even.",
+    "judgement": "The question set on Monday (agreement at the 17–18 Dec European Council) is answered no: on 10 Dec President Costa postponed the budget and Ukraine funding talks to a special summit in the second half of January, and the December meeting is cut to 16 Dec. An agreement in January is now even at best: it depends on a new Spanish government being in place, on the linkage to the 2028–2034 budget that GER and NLD insist on, and on the same three holdouts. A dated summit with a Costa proposal that separates or bridges Ukraine’s 2027 needs would raise this to likely; a further slip of the summit into February would lower it to unlikely.",
     "fr": {
-     "q": "Le Conseil européen des 17 et 18 décembre adoptera-t-il l’instrument de 45 Md€ pour les besoins ukrainiens de 2027 ?",
+     "q": "Les dirigeants de l’UE adopteront-ils l’instrument de 45 Md€ pour les besoins ukrainiens de 2027 lors du Conseil européen extraordinaire attendu dans la seconde quinzaine de janvier 2027 ?",
      "analysts": [
       {
        "text": "avertit que la décision ne suffira pas à combler le déficit :",
@@ -211,14 +215,14 @@
        "quote": null
       }
      ],
-     "divergence": "Le chancelier Merz, soutenu par la FIN, les NLD et la SWE, veut que les 27 partagent la charge et a lié le prêt au budget 2028-2034 ; la HUN, la CZE et la SVK demandent une exemption comme pour le prêt de 90 Md€, et les dirigeants doivent aussi trancher le financement des intérêts (What’s up EU, 7 déc. ; Kyiv Independent, 27 nov.).",
+     "divergence": "Le Premier ministre espagnol par intérim Sánchez a écrit à M. Costa son « incapacité, dans le contexte institutionnel actuel, à négocier et à s’engager sur un accord » (rapporté par Al Jazeera, 10 déc.) ; la GER et les NLD lient un accord budgétaire au prêt, tandis que la SVK, la CZE et la HUN s’opposent au prêt (Meduza, citant Reuters, 10 déc.), et M. Merz veut que les 27 partagent la charge.",
      "indicators": [
-      "une nouvelle formule d’exemption pour la SVK, la HUN et la CZE, comme pour le prêt de 90 Md€ de décembre 2025",
-      "la participation de la BGR limitée au volet non militaire",
-      "le lien avec la négociation du budget 2028-2034",
-      "la date du premier décaissement en 2027"
+      "la date exacte du Conseil européen extraordinaire",
+      "la formation d’un nouveau gouvernement espagnol de plein exercice",
+      "une proposition budgétaire de M. Costa (« negotiating box ») liant le CFP et le financement ukrainien de 2027",
+      "une formule d’exemption pour la SVK, la HUN et la CZE, ou une solution transitoire pour les besoins ukrainiens du début 2027"
      ],
-     "judgement": "Avec 24 États membres favorables et le précédent d’une exemption pour les trois mêmes États, un accord sous une forme ou une autre les 17 et 18 déc. reste plus probable qu’improbable ; aucun texte de compromis public n’était apparu au 10 déc. L’exigence de la GER, de la FIN, des NLD et de la SWE d’une contribution des 27, et le lien avec le budget 2028-2034, accroissent le risque d’un report au-delà du sommet. Le refus de l’un des deux camps d’accepter une formule d’exemption ramènerait cette probabilité à égale."
+     "judgement": "La question posée lundi (accord au Conseil européen des 17 et 18 déc.) reçoit une réponse négative : le 10 déc., le président Costa a reporté les négociations sur le budget et le financement de l’Ukraine à un sommet extraordinaire dans la seconde quinzaine de janvier, et la réunion de décembre est réduite au 16 déc. Un accord en janvier est désormais au mieux une chance sur deux : il dépend de la mise en place d’un nouveau gouvernement espagnol, du lien avec le budget 2028-2034 exigé par la GER et les NLD, et des trois mêmes États réticents. Un sommet daté avec une proposition de M. Costa qui dissocie ou couvre provisoirement les besoins ukrainiens de 2027 porterait cette probabilité à probable ; un nouveau glissement du sommet en février la ramènerait à peu probable."
     }
    },
    {
@@ -475,7 +479,7 @@
   ],
   "fr": {
    "horizon": "jusqu’à fin janvier 2027",
-   "intro": "Mise à jour du jeudi de l’édition du lundi. Cinq questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples.",
+   "intro": "Mise à jour du jeudi de l’édition du lundi, révisée le 11 déc. après le report des négociations sur le budget de l’UE et le financement de l’Ukraine. Cinq questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples.",
    "review": "Les trois questions de la semaine dernière restent ouvertes. Cessez-le-feu : aucune date de pourparlers n’est fixée, Moscou a contesté le 4 déc. la participation européenne et a de nouveau frappé l’UKR dans la nuit du 4 au 5 déc., ce qui confirme notre « peu probable ». Financement de l’UE : aucun compromis n’est apparu avant le sommet des 17 et 18 déc. Pression hybride : quatre interceptions d’Il-20 au large de la POL en six jours et une affaire d’incendie liée aux services russes transférée à la POL confortent notre « probable »."
   }
  },
