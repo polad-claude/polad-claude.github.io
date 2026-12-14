@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T06:45:00Z",
+ "updatedAt": "2026-12-14T06:45:00Z",
  "heading": "Chronologies",
  "fr": {
   "heading": "Chronologies"
@@ -192,6 +192,15 @@
      "fr": {
       "text": "PROPOSÉ, NON ADOPTÉ : la Commission présente un 22e paquet (interdiction de transactions étendue à environ 60 banques russes de plus, interdiction de services énergétiques élargie, plus de 70 navires de la flotte fantôme supplémentaires, interdiction de visa pour les ex-combattants russes). Aucune adoption trouvée au 9 décembre."
      }
+    },
+    {
+     "date": "2026-12-11",
+     "text": "AGREED BY AMBASSADORS, NOT YET ADOPTED: EU permanent representatives (Coreper) agree the 22nd package, including a 36-month extension of sectoral sanctions and a visa ban on Russian combatants; the Foreign Affairs Council of 14 Dec is expected to welcome it before formal adoption.",
+     "url": "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/",
+     "sourceName": "Eunews; EU Neighbours East",
+     "fr": {
+      "text": "AGRÉÉ PAR LES AMBASSADEURS, PAS ENCORE ADOPTÉ : les représentants permanents de l’UE (Coreper) agréent le 22e paquet, dont une prolongation de 36 mois des sanctions sectorielles et une interdiction de visa pour les combattants russes ; le Conseil Affaires étrangères du 14 déc. devrait l’accueillir avant l’adoption formelle."
+     }
     }
    ]
   },
@@ -322,6 +331,15 @@
      "sourceName": "TASS",
      "fr": {
       "text": "Le porte-parole du Kremlin M. Peskov : pas d’accord précis avant le Nouvel An pour un nouveau cycle ; il est trop tôt pour parler d’enlisement (TASS)."
+     }
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Phone calls of US President Trump with Putin (45 minutes per Kremlin aide Ushakov, AP) and then with Zelensky (over 50 minutes per the Ukrainian presidency): Trump says Putin agreed to ceasefires of 31 Dec–2 Jan and 6–8 Jan and a prisoner exchange is finalised (Kremlin: 15–16 Dec); a 24–26 Dec pause is “being considered by both sides”. Announced, not in force.",
+     "url": "https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789",
+     "sourceName": "President of Ukraine; TASS; AP via ITV",
+     "fr": {
+      "text": "Appels du président américain Trump avec Poutine (45 minutes selon le conseiller du Kremlin Ouchakov, AP) puis avec Zelensky (plus de 50 minutes selon la présidence ukrainienne) : Trump dit que Poutine a accepté des cessez-le-feu du 31 déc. au 2 janv. et du 6 au 8 janv. et qu’un échange de prisonniers est finalisé (Kremlin : 15–16 déc.) ; une pause du 24 au 26 déc. est « envisagée par les deux parties ». Annoncé, pas en vigueur."
      }
     }
    ]
