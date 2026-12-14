@@ -1,5 +1,113 @@
 [
  {
+  "weekStart": "2026-12-12",
+  "weekEnd": "2026-12-18",
+  "status": "draft",
+  "updatedAt": "2026-12-14T06:40:00Z",
+  "sections": [
+   {
+    "title": "",
+    "fr": {
+     "title": ""
+    },
+    "paragraphs": [
+     {
+      "date": "2026-12-11",
+      "text": "EU: ambassadors of the 27 agreed the 22nd sanctions package on 11 Dec (36-month extension of sectoral sanctions, visa ban on Russian combatants, more shadow-fleet vessels, crypto and bank transaction bans). Formal adoption is still pending; the Irish Presidency expects the Foreign Affairs Council on 14 Dec to welcome it. The European Council meets for one day on 16 Dec.",
+      "fr": {
+       "text": "UE : les ambassadeurs des 27 ont agréé le 22e paquet de sanctions le 11 déc. (prolongation de 36 mois des sanctions sectorielles, interdiction de visa aux combattants russes, davantage de navires de la flotte fantôme, interdictions de transactions bancaires et en crypto-actifs). L’adoption formelle reste à venir ; la présidence irlandaise s’attend à ce que le Conseil Affaires étrangères du 14 déc. l’accueille. Le Conseil européen se réunit un seul jour, le 16 déc."
+      },
+      "sources": [
+       {
+        "name": "Eunews",
+        "url": "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/"
+       },
+       {
+        "name": "Council of the EU – FAC 14 Dec",
+        "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/"
+       },
+       {
+        "name": "Council – Forward look 14–27 Dec",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-12",
+      "text": "G20 summit in Miami (14–15 Dec per the Council’s calendar): Putin is not attending and FM Lavrov leads the Russian delegation; Zelensky was not invited and Poland was invited (Malay Mail, 12 Dec). Zelensky and Costa discussed the G20 and the EU agenda by phone on 12 Dec.",
+      "fr": {
+       "text": "Sommet du G20 à Miami (14–15 déc. selon le calendrier du Conseil) : Poutine n’y participe pas et le ministre Lavrov dirige la délégation russe ; Zelensky n’a pas été invité et la Pologne l’a été (Malay Mail, 12 déc.). Zelensky et Costa ont évoqué le G20 et l’agenda de l’UE par téléphone le 12 déc."
+      },
+      "sources": [
+       {
+        "name": "Malay Mail",
+        "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801"
+       },
+       {
+        "name": "TASS (Russian MFA)",
+        "url": "https://tass.com/politics/2234079"
+       },
+       {
+        "name": "President of Ukraine",
+        "url": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-z-antoniu-koshtoyu-prioriteti-107801"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "RUS-UKR war negotiations",
+    "fr": {
+     "title": "Négociations sur la guerre RUS-UKR"
+    },
+    "paragraphs": [
+     {
+      "date": "2026-12-11",
+      "text": "After a 45-minute Putin–Trump call on 11 Dec, Trump said Putin agreed to ceasefires on 31 Dec–2 Jan and 6–8 Jan and that a prisoner exchange is finalised; the Kremlin says Putin proposed them, with the exchange on 15–16 Dec. A 24–26 Dec pause is, per Trump, “being considered by both sides”. Zelensky says Ukraine is ready for nine days on its side; none is in force yet. Sizes of the exchange differ by outlet (1,702 each, or 3,404 in total).",
+      "fr": {
+       "text": "Après un appel Poutine–Trump de 45 minutes le 11 déc., Trump a dit que Poutine avait accepté des cessez-le-feu du 31 déc. au 2 janv. et du 6 au 8 janv. et qu’un échange de prisonniers était finalisé ; le Kremlin dit que Poutine les a proposés, l’échange ayant lieu les 15–16 déc. Une pause du 24 au 26 déc. est, selon Trump, « envisagée par les deux parties ». Zelensky dit que l’Ukraine est prête pour neuf jours de son côté ; aucun n’est en vigueur. L’ampleur de l’échange varie selon les médias (1 702 de chaque côté, ou 3 404 au total)."
+      },
+      "sources": [
+       {
+        "name": "President of Ukraine – address 11 Dec",
+        "url": "https://www.president.gov.ua/en/news/vazhlivo-sho-ye-domovlenist-pro-pripinennya-vognyu-na-rizdvy-107785"
+       },
+       {
+        "name": "President of Ukraine – call with Trump",
+        "url": "https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789"
+       },
+       {
+        "name": "TASS",
+        "url": "https://tass.com/politics/2233929"
+       },
+       {
+        "name": "Meduza",
+        "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin"
+       },
+       {
+        "name": "ITV News (AP)",
+        "url": "https://www.itv.com/news/2026-12-11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-12",
+      "text": "Zelensky told more than 100 ambassadors that “the format of the negotiation process has now changed, with Europe joining it”, while “Russia has not changed its attitude”; sanctions are his first priority.",
+      "fr": {
+       "text": "Zelensky a dit à plus de 100 ambassadeurs que « le format du processus de négociation a changé, l’Europe le rejoignant », tout en notant que « la Russie n’a pas changé d’attitude » ; les sanctions sont sa première priorité."
+      },
+      "sources": [
+       {
+        "name": "President of Ukraine",
+        "url": "https://www.president.gov.ua/en/news/dopomoga-v-prohodzhenni-zimi-finansova-pidtrimka-ta-dodatkov-107793"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "weekStart": "2026-12-05",
   "weekEnd": "2026-12-11",
   "status": "final",
