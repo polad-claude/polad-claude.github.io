@@ -1,5 +1,326 @@
 [
  {
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T06:30:00Z",
+  "synthesis": "Over the weekend the US and Russia announced holiday ceasefires (31 Dec–2 Jan and 6–8 Jan) and a prisoner exchange on 15–16 Dec after a Trump–Putin call on 11 Dec; Kyiv says it is ready, but no ceasefire is in force yet. EU ambassadors agreed the 22nd sanctions package on 11 Dec, pending formal adoption.",
+  "note": "The report covers the weekend. No item could be confirmed for NATO, the United Kingdom, France, Germany, Poland, the opposition or think tanks; Kremlin, Russian foreign ministry, NATO transcripts, State Department and IAEA pages could not be read.",
+  "hybridNote": "The Hybrid Warfare Tracker was unavailable and the other screens gave no confirmed incident in the window; none retained.",
+  "fr": {
+   "synthesis": "Ce week-end, les États-Unis et la Russie ont annoncé des cessez-le-feu des fêtes (31 déc.–2 janv. et 6–8 janv.) et un échange de prisonniers les 15–16 déc., après un appel Trump–Poutine le 11 déc. ; Kyïv se dit prête, mais aucun cessez-le-feu n’est en vigueur. Les ambassadeurs de l’UE ont agréé le 22e paquet de sanctions le 11 déc., en attente d’adoption formelle.",
+   "note": "Le rapport couvre le week-end. Aucun élément n’a pu être confirmé pour l’OTAN, le Royaume-Uni, la France, l’Allemagne, la Pologne, l’opposition ou les think tanks ; les pages du Kremlin, du ministère russe des Affaires étrangères, des transcriptions de l’OTAN, du département d’État et de l’AIEA n’ont pas pu être lues.",
+   "hybridNote": "Le tracker de guerre hybride était indisponible et les autres recoupements n’ont donné aucun incident confirmé dans la fenêtre ; aucun retenu."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Evening address of 11 Dec: Ukraine ready to observe a nine-day Christmas and New Year ceasefire; largest prisoner exchange being prepared",
+    "date": "2026-12-11",
+    "quotes": [
+     {
+      "text": "Ukraine is ready to ensure this on its side – nine days.",
+      "label": "Presidential address, 11 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "Our teams have been working for several weeks – we are preparing a prisoner exchange.",
+      "label": "Presidential address, 11 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "The address discusses ceasefire dates of 24, 25 and 26 Dec, with New Year and 6–8 Jan also under discussion, and says he spoke with the US President. The page does not say that Russia has agreed to anything; it presents the ceasefire as under discussion. The Russian and US accounts of the same day are in the items below.",
+    "sourceName": "President of Ukraine (official site)",
+    "url": "https://www.president.gov.ua/en/news/vazhlivo-sho-ye-domovlenist-pro-pripinennya-vognyu-na-rizdvy-107785",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Adresse du soir du 11 déc. : l’Ukraine est prête à observer un cessez-le-feu de neuf jours à Noël et au Nouvel An ; le plus grand échange de prisonniers est en préparation",
+     "context": "L’adresse évoque des dates de cessez-le-feu les 24, 25 et 26 déc., le Nouvel An et les 6–8 janv. étant aussi en discussion, et dit qu’il s’est entretenu avec le président américain. La page n’indique pas que la Russie ait accepté quoi que ce soit ; elle présente le cessez-le-feu comme en discussion. Les récits russe et américain du même jour figurent dans les items ci-dessous.",
+     "quotes": [
+      {
+       "text": "L’Ukraine est prête à l’assurer de son côté – neuf jours.",
+       "label": "Adresse présidentielle, 11 déc. (traduit de l’anglais)"
+      },
+      {
+       "text": "Nos équipes travaillent depuis plusieurs semaines – nous préparons un échange de prisonniers.",
+       "label": "Adresse présidentielle, 11 déc. (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Call with US President Trump (11 Dec): prisoner exchange and a US-proposed Christmas and New Year ceasefire",
+    "date": "2026-12-11",
+    "quotes": [
+     {
+      "text": "Call of more than 50 minutes, joined by Rubio, Umerov, Witkoff and Kushner; ceasefire proposed for 24–26 Dec, 31 Dec–2 Jan and 6–8 Jan; Zelensky asked for continued support including Patriot systems and invited Trump to visit Ukraine.",
+      "label": "Paraphrase of the presidential page (11 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "The Ukrainian page dates the call 11 Dec, 23:48 and says Ukraine should not return to war after a truce. TASS separately headlines that Witkoff, Kushner and Rubio attended the call. The ceasefire dates differ slightly from the Russian account (see the Russia and United States items).",
+    "sourceName": "President of Ukraine (official site)",
+    "url": "https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Entretien avec le président américain Trump (11 déc.) : échange de prisonniers et cessez-le-feu de Noël et du Nouvel An proposé par les États-Unis",
+     "context": "La page ukrainienne date l’appel du 11 déc., 23 h 48, et indique que l’Ukraine ne doit pas reprendre la guerre après une trêve. TASS titre par ailleurs que Witkoff, Kushner et Rubio ont assisté à l’appel. Les dates de cessez-le-feu diffèrent légèrement du récit russe (voir les items Russie et États-Unis).",
+     "quotes": [
+      {
+       "text": "Appel de plus de 50 minutes, avec Rubio, Oumerov, Witkoff et Kushner ; cessez-le-feu proposé pour les 24–26 déc., 31 déc.–2 janv. et 6–8 janv. ; Zelensky a demandé la poursuite du soutien, dont des systèmes Patriot, et a invité Trump en Ukraine.",
+       "label": "Paraphrase de la page présidentielle (11 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Instructions to more than 100 ambassadors: sanctions first; Europe now part of the negotiation format; Russia’s attitude unchanged",
+    "date": "2026-12-12",
+    "quotes": [
+     {
+      "text": "The format of the negotiation process has now changed, with Europe joining it.",
+      "label": "Presidential page, 12 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "But we understand that Russia has not changed its attitude.",
+      "label": "Presidential page, 12 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page dates the meeting 12 Dec, 00:45. Sanctions are the top priority, with the shadow fleet and ballistic-missile production named, plus frozen assets and the Special Tribunal; opening all EU accession clusters this year is the first priority on the European track. The page says the EU’s 22nd package was agreed on that day (see the EU item for what was and was not yet adopted).",
+    "sourceName": "President of Ukraine (official site)",
+    "url": "https://www.president.gov.ua/en/news/dopomoga-v-prohodzhenni-zimi-finansova-pidtrimka-ta-dodatkov-107793",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Instructions à plus de 100 ambassadeurs : les sanctions d’abord ; l’Europe intègre désormais le format de négociation ; l’attitude de la Russie n’a pas changé",
+     "context": "La page date la réunion du 12 déc., 00 h 45. Les sanctions sont la priorité, avec la flotte fantôme et la production de missiles balistiques cités, ainsi que les avoirs gelés et le Tribunal spécial ; l’ouverture de tous les clusters d’adhésion à l’UE cette année est la première priorité sur le volet européen. La page indique que le 22e paquet de l’UE a été agréé ce jour-là (voir l’item UE pour ce qui était ou non adopté).",
+     "quotes": [
+      {
+       "text": "Le format du processus de négociation a changé, l’Europe le rejoignant.",
+       "label": "Page présidentielle, 12 déc. (traduit de l’anglais)"
+      },
+      {
+       "text": "Mais nous comprenons que la Russie n’a pas changé d’attitude.",
+       "label": "Page présidentielle, 12 déc. (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Call with European Council President Costa (12 Dec): EU priorities, last accession clusters, holiday ceasefire proposal, G20",
+    "date": "2026-12-12",
+    "quotes": [
+     {
+      "text": "Zelensky urged opening Ukraine’s last two negotiation clusters by year-end, thanked the EU for the 22nd package, and discussed the US ceasefire proposal and the G20.",
+      "label": "Paraphrase of the presidential page (12 Dec, 14:23)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Paraphrase of the Ukrainian page; the page says they agreed to meet soon. The EU side has not been read for this call.",
+    "sourceName": "President of Ukraine (official site)",
+    "url": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-z-antoniu-koshtoyu-prioriteti-107801",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Entretien avec le président du Conseil européen Costa (12 déc.) : priorités de l’UE, derniers clusters d’adhésion, proposition de cessez-le-feu des fêtes, G20",
+     "context": "Paraphrase de la page ukrainienne ; elle indique qu’ils ont convenu de se rencontrer prochainement. Le côté UE n’a pas été lu pour cet appel.",
+     "quotes": [
+      {
+       "text": "Zelensky a demandé l’ouverture des deux derniers clusters de négociation d’ici la fin de l’année, a remercié l’UE pour le 22e paquet et a évoqué la proposition américaine de cessez-le-feu et le G20.",
+       "label": "Paraphrase de la page présidentielle (12 déc., 14 h 23)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Call with Polish PM Tusk (12 Dec): outcome of Tusk’s China visit; EU accession clusters",
+    "date": "2026-12-12",
+    "quotes": [
+     {
+      "text": "Zelensky thanked Tusk and said China is one of the countries that could push Russia toward peace; he wants all six clusters open by the start of 2027.",
+      "label": "Paraphrase of the presidential page (12 Dec, 17:34)",
+      "paraphrase": true
+     }
+    ],
+    "context": "The page says the call covered the results of Tusk’s visit to China and EU accession talks and does not mention a ceasefire. Polish government pages were not read for this call.",
+    "sourceName": "President of Ukraine (official site)",
+    "url": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-iz-donaldom-tuskom-jogo-vizit-107805",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Entretien avec le Premier ministre polonais Tusk (12 déc.) : résultats de la visite de Tusk en Chine ; clusters d’adhésion à l’UE",
+     "context": "La page indique que l’appel a porté sur les résultats de la visite de Tusk en Chine et sur les négociations d’adhésion, sans mention d’un cessez-le-feu. Les pages du gouvernement polonais n’ont pas été lues pour cet appel.",
+     "quotes": [
+      {
+       "text": "Zelensky a remercié Tusk et dit que la Chine est l’un des pays qui pourraient pousser la Russie vers la paix ; il veut les six clusters ouverts d’ici début 2027.",
+       "label": "Paraphrase de la page présidentielle (12 déc., 17 h 34)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "CHINA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Mao Ning",
+    "role": "Foreign Ministry spokesperson",
+    "topic": "Regular press conference of 11 Dec: China’s Europe policy “maintains continuity”; Shenzhen summit and nuclear risk",
+    "date": "2026-12-11",
+    "quotes": [
+     {
+      "text": "China’s policy towards Europe maintains continuity.",
+      "label": "MFA press conference, 11 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "Sent a positive message on preventing a nuclear war.",
+      "label": "MFA press conference, 11 Dec, on the Shenzhen Summit",
+      "paraphrase": false
+     }
+    ],
+    "context": "Asked about European leaders’ visits (the question cites Poland), she said cooperation is the mainstream of China-EU relations. Asked by RIA Novosti about Putin’s remarks on nuclear proliferation, she referred to the China-Russia-US Shenzhen Summit. The page does not mention Ukraine, NATO or Tusk. Signalling, not a decision.",
+    "sourceName": "Ministry of Foreign Affairs of China",
+    "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261211_12078063.html",
+    "fr": {
+     "role": "Porte-parole du ministère des Affaires étrangères",
+     "topic": "Conférence de presse du 11 déc. : la politique chinoise envers l’Europe « maintient sa continuité » ; sommet de Shenzhen et risque nucléaire",
+     "context": "Interrogée sur les visites de dirigeants européens (la question cite la Pologne), elle a dit que la coopération est le courant dominant des relations Chine-UE. Interrogée par RIA Novosti sur les propos de Poutine sur la prolifération nucléaire, elle a renvoyé au sommet de Shenzhen Chine-Russie-États-Unis. La page ne mentionne ni l’Ukraine, ni l’OTAN, ni Tusk. Signalement, pas une décision.",
+     "quotes": [
+      {
+       "text": "La politique de la Chine envers l’Europe maintient sa continuité.",
+       "label": "Conférence de presse du MFA, 11 déc. (traduit de l’anglais)"
+      },
+      {
+       "text": "A envoyé un message positif sur la prévention d’une guerre nucléaire.",
+       "label": "Conférence de presse du MFA, 11 déc., à propos du sommet de Shenzhen (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED STATES",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Donald Trump",
+    "role": "US President",
+    "topic": "After a call with Putin: says Putin agreed to ceasefires of 31 Dec–2 Jan and 6–8 Jan and that a prisoner exchange is finalised",
+    "date": "2026-12-11",
+    "quotes": [
+     {
+      "text": "Very productive conversation",
+      "label": "Trump on Truth Social, as reported by Meduza and ITV News (AP)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Per Meduza and AP, Trump also said the US asked for a pause on 24–26 Dec, “being considered by both sides”. The outlets give the exchange as 1,702 prisoners each (Meduza) or 3,404 in total (AP), agreed in Abu Dhabi talks according to AP. The White House post itself was not read.",
+    "sourceName": "Meduza; ITV News (AP)",
+    "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin",
+    "fr": {
+     "role": "Président des États-Unis",
+     "topic": "Après un appel avec Poutine : dit que Poutine a accepté des cessez-le-feu du 31 déc. au 2 janv. et du 6 au 8 janv. et qu’un échange de prisonniers est finalisé",
+     "context": "Selon Meduza et l’AP, Trump a aussi dit que les États-Unis avaient demandé une pause les 24–26 déc., « envisagée par les deux parties ». Les médias donnent l’échange à 1 702 prisonniers de chaque côté (Meduza) ou 3 404 au total (AP), convenu lors des discussions d’Abou Dabi selon l’AP. Le message lui-même n’a pas été lu.",
+     "quotes": [
+      {
+       "text": "Conversation très productive",
+       "label": "Trump sur Truth Social, rapporté par Meduza et ITV News (AP) (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Yury Ushakov",
+    "role": "Presidential aide (Kremlin)",
+    "topic": "Account of the Putin–Trump call (11 Dec): Putin proposed New Year and Orthodox Christmas ceasefires and a prisoner exchange on 15–16 Dec",
+    "date": "2026-12-11",
+    "quotes": [
+     {
+      "text": "Supported our proposal at once.",
+      "label": "Ushakov on Trump, as reported by TASS",
+      "paraphrase": false
+     }
+    ],
+    "context": "TASS: Putin proposed ceasefires on 31 Dec–2 Jan and 6–8 Jan, each starting one minute past midnight, and a large prisoner exchange on 15–16 Dec. AP (via ITV) adds that Ushakov said the call lasted 45 minutes, was the seventh this year, and that Trump committed to freeing a Russian journalist detained in the US. No official Kremlin page for this call was found in this run.",
+    "sourceName": "TASS; ITV News (AP)",
+    "url": "https://tass.com/politics/2233929",
+    "fr": {
+     "role": "Conseiller du président (Kremlin)",
+     "topic": "Récit de l’appel Poutine–Trump (11 déc.) : Poutine a proposé des cessez-le-feu du Nouvel An et de Noël orthodoxe et un échange de prisonniers les 15–16 déc.",
+     "context": "TASS : Poutine a proposé des cessez-le-feu du 31 déc. au 2 janv. et du 6 au 8 janv., chacun débutant à 00 h 01, et un grand échange de prisonniers les 15–16 déc. L’AP (via ITV) ajoute qu’Ouchakov a dit que l’appel a duré 45 minutes, le septième de l’année, et que Trump s’est engagé à libérer un journaliste russe détenu aux États-Unis. Aucune page officielle du Kremlin sur cet appel n’a été trouvée.",
+     "quotes": [
+      {
+       "text": "A soutenu notre proposition aussitôt.",
+       "label": "Ouchakov à propos de Trump, rapporté par TASS (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU INSTITUTIONS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "EU Permanent Representatives (Coreper)",
+    "role": "Ambassadors of the 27 member states",
+    "topic": "Agreement on the 22nd package of sanctions against Russia (11 Dec); formal adoption still pending",
+    "date": "2026-12-11",
+    "quotes": [
+     {
+      "text": "Agreement of the 27 ambassadors; the package goes to the Foreign Affairs Council on 14 Dec, where the Irish Presidency expects ministers to welcome it before formal adoption.",
+      "label": "Paraphrase of Eunews (11 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Eunews lists a 36-month extension of sectoral sanctions, a visa ban on Russian combatants, more shadow-fleet vessels, crypto-asset and bank transaction bans. The Council’s own page for the 14 Dec meeting (read) lists the war against Ukraine and hybrid activities on its agenda but not the adoption; the Commission’s proposal dates from 23–24 Nov. Zelensky’s office wrote that the package was “agreed”; it is not yet adopted.",
+    "sourceName": "Eunews",
+    "url": "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/",
+    "fr": {
+     "role": "Ambassadeurs des 27 États membres",
+     "topic": "Accord sur le 22e paquet de sanctions contre la Russie (11 déc.) ; adoption formelle encore à venir",
+     "context": "Eunews cite une prolongation de 36 mois des sanctions sectorielles, une interdiction de visa pour les combattants russes, davantage de navires de la flotte fantôme, des interdictions de transactions sur des banques et des crypto-actifs. La page du Conseil pour la réunion du 14 déc. (lue) inscrit la guerre contre l’Ukraine et les activités hybrides à l’ordre du jour, mais pas l’adoption ; la proposition de la Commission date des 23–24 nov. Le bureau de Zelensky a écrit que le paquet était « agréé » ; il n’est pas encore adopté.",
+     "quotes": [
+      {
+       "text": "Accord des 27 ambassadeurs ; le paquet va au Conseil Affaires étrangères du 14 déc., où la présidence irlandaise s’attend à ce que les ministres l’accueillent avant l’adoption formelle.",
+       "label": "Paraphrase d’Eunews (11 déc.)"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-12-11",
   "generatedAt": "2026-12-11T06:20:00Z",
   "synthesis": "NATO Secretary General Rutte and the 32 Permanent Representatives visited France’s Île Longue strategic submarine base on 10 Dec, a first for a Secretary General, as France extends its deterrent to partners; in Washington, Rubio said on 9 Dec the US should assume there is no imminent end to the Ukraine war.",
