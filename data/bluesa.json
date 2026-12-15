@@ -3,7 +3,7 @@
   "weekStart": "2026-12-12",
   "weekEnd": "2026-12-18",
   "status": "draft",
-  "updatedAt": "2026-12-14T06:40:00Z",
+  "updatedAt": "2026-12-15T05:43:00Z",
   "sections": [
    {
     "title": "",
@@ -12,44 +12,94 @@
     },
     "paragraphs": [
      {
-      "date": "2026-12-11",
-      "text": "EU: ambassadors of the 27 agreed the 22nd sanctions package on 11 Dec (36-month extension of sectoral sanctions, visa ban on Russian combatants, more shadow-fleet vessels, crypto and bank transaction bans). Formal adoption is still pending; the Irish Presidency expects the Foreign Affairs Council on 14 Dec to welcome it. The European Council meets for one day on 16 Dec.",
+      "date": "2026-12-14",
+      "text": "EU: on 14 Dec foreign ministers reached political agreement on the 22nd sanctions package, extending sectoral economic sanctions from six months to three years; formal adoption is not confirmed in the pages read. The Council also listed 8 individuals and 3 entities (including Kremlin official Kiriyenko) over information manipulation and condemned a “persistent and co-ordinated hybrid campaign”. The European Council on 16 Dec lasts one day; EU budget talks are moved to the second half of January.",
       "fr": {
-       "text": "UE : les ambassadeurs des 27 ont agréé le 22e paquet de sanctions le 11 déc. (prolongation de 36 mois des sanctions sectorielles, interdiction de visa aux combattants russes, davantage de navires de la flotte fantôme, interdictions de transactions bancaires et en crypto-actifs). L’adoption formelle reste à venir ; la présidence irlandaise s’attend à ce que le Conseil Affaires étrangères du 14 déc. l’accueille. Le Conseil européen se réunit un seul jour, le 16 déc."
+       "text": "UE : le 14 déc., les ministres des Affaires étrangères ont conclu un accord politique sur le 22e paquet de sanctions, qui prolonge les sanctions économiques sectorielles de six mois à trois ans ; l’adoption formelle n’est pas confirmée dans les pages lues. Le Conseil a aussi inscrit 8 personnes et 3 entités (dont le responsable du Kremlin Kirienko) pour manipulation de l’information et condamné une « campagne hybride persistante et coordonnée ». Le Conseil européen du 16 déc. dure un seul jour ; les discussions budgétaires de l’UE sont reportées à la seconde quinzaine de janvier."
       },
       "sources": [
        {
-        "name": "Eunews",
-        "url": "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/"
+        "name": "EEAS – Kallas press conference",
+        "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en"
        },
        {
-        "name": "Council of the EU – FAC 14 Dec",
-        "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/"
+        "name": "Council – HR statement on hybrid activity",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/"
        },
        {
-        "name": "Council – Forward look 14–27 Dec",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+        "name": "Council – FIMI listings",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
+       },
+       {
+        "name": "Council – Costa invitation letter, 16 Dec",
+        "url": "https://www.consilium.europa.eu/pl/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/"
+       },
+       {
+        "name": "Council – spokesperson statement, 10 Dec",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
        }
       ]
      },
      {
-      "date": "2026-12-12",
-      "text": "G20 summit in Miami (14–15 Dec per the Council’s calendar): Putin is not attending and FM Lavrov leads the Russian delegation; Zelensky was not invited and Poland was invited (Malay Mail, 12 Dec). Zelensky and Costa discussed the G20 and the EU agenda by phone on 12 Dec.",
+      "date": "2026-12-14",
+      "text": "G20 in Miami (14–15 Dec): Putin addressed the summit by video and rejected the “invasion” label; Burnham, Merz, von der Leyen and Meloni challenged him. Trump said Zelensky also has to work to end the war. Zelensky was not invited. No leaders’ outcome document has been read yet.",
       "fr": {
-       "text": "Sommet du G20 à Miami (14–15 déc. selon le calendrier du Conseil) : Poutine n’y participe pas et le ministre Lavrov dirige la délégation russe ; Zelensky n’a pas été invité et la Pologne l’a été (Malay Mail, 12 déc.). Zelensky et Costa ont évoqué le G20 et l’agenda de l’UE par téléphone le 12 déc."
+       "text": "G20 à Miami (14–15 déc.) : Poutine s’est adressé au sommet par vidéo et a rejeté le terme « invasion » ; Burnham, Merz, von der Leyen et Meloni l’ont contesté. Trump a dit que Zelensky devait aussi œuvrer à mettre fin à la guerre. Zelensky n’était pas invité. Aucun document final des dirigeants n’a encore été lu."
       },
       "sources": [
        {
-        "name": "Malay Mail",
-        "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801"
+        "name": "Yahoo News",
+        "url": "https://www.yahoo.com/news/politics/articles/putins-brief-g20-address-met-211851252.html?fr=yhssrp_catchall"
        },
        {
-        "name": "TASS (Russian MFA)",
-        "url": "https://tass.com/politics/2234079"
+        "name": "tvn24 (Reuters)",
+        "url": "https://tvn24.pl/swiat/reuters-o-szczycie-g20-wladimir-putin-potepiony-wolodymyr-zelenski-pominiety-donald-trump-zje-kolacje-z-xi-jinpingiem-st9388320"
        },
        {
-        "name": "President of Ukraine",
-        "url": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-z-antoniu-koshtoyu-prioriteti-107801"
+        "name": "TASS",
+        "url": "https://tass.com/world/2235067"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-14",
+      "text": "Kaliningrad: on 14 Dec Lithuania’s presidential security adviser Matulionis and the Lithuanian army said their intelligence does not support Zelensky’s reported plan for 40,000 Russian troops there in the near term; the army expects Russia to try to rebuild forces there in the long term. Putin had announced reinforcements at his press conference (about 10 Dec) without naming them.",
+      "fr": {
+       "text": "Kaliningrad : le 14 déc., le conseiller présidentiel lituanien pour la sécurité Matulionis et l’armée lituanienne ont dit que leur renseignement n’étaye pas, à court terme, le projet de 40 000 soldats russes rapporté par Zelensky ; l’armée s’attend à ce que la Russie tente de reconstituer ses forces à long terme. Poutine avait annoncé des renforts lors de sa conférence de presse (vers le 10 déc.) sans les préciser."
+      },
+      "sources": [
+       {
+        "name": "LRT (English)",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad"
+       },
+       {
+        "name": "LRT (Lithuanian, ELTA)",
+        "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3144455/lietuvos-kariuomene-apie-40-tukst-rusu-kariu-kaliningrade-ju-ten-nera-ir-negali-buti"
+       },
+       {
+        "name": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-14",
+      "text": "Hybrid: the UK sanctioned FSB Centre 16 over a June 2026 cyber-attack on its energy sector (limited impact); the same unit is linked to the 2025 attack on Poland’s grid. German police are investigating suspected sabotage of radio systems on the new Dutch–German Coevorden–Bad Bentheim rail line; no attribution is made.",
+      "fr": {
+       "text": "Hybride : le Royaume-Uni a sanctionné le Centre 16 du FSB pour une cyberattaque de juin 2026 contre son secteur énergétique (impact limité) ; la même unité est liée à l’attaque de 2025 contre le réseau polonais. La police allemande enquête sur un sabotage présumé des systèmes radio de la nouvelle ligne néerlando-allemande Coevorden–Bad Bentheim ; aucune attribution n’est faite."
+      },
+      "sources": [
+       {
+        "name": "GOV.UK",
+        "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+       },
+       {
+        "name": "DutchNews.nl",
+        "url": "https://www.dutchnews.nl/2026/12/new-dutch-german-train-line-hit-by-suspected-sabotage/"
+       },
+       {
+        "name": "NL Times",
+        "url": "https://nltimes.nl/2026/12/13/unknown-perpetrators-suspected-sabotage-newly-opened-netherlands-germany-railway"
        }
       ]
      }
@@ -62,44 +112,23 @@
     },
     "paragraphs": [
      {
-      "date": "2026-12-11",
-      "text": "After a 45-minute Putin–Trump call on 11 Dec, Trump said Putin agreed to ceasefires on 31 Dec–2 Jan and 6–8 Jan and that a prisoner exchange is finalised; the Kremlin says Putin proposed them, with the exchange on 15–16 Dec. A 24–26 Dec pause is, per Trump, “being considered by both sides”. Zelensky says Ukraine is ready for nine days on its side; none is in force yet. Sizes of the exchange differ by outlet (1,702 each, or 3,404 in total).",
+      "date": "2026-12-14",
+      "text": "Zelensky said on 14 Dec that Ukraine and the US agreed a ceasefire for three periods (Christmas, New Year, Orthodox Christmas), with military parameters due in the coming days and no dates on his page. Moscow had proposed 31 Dec–2 Jan and 6–8 Jan plus a prisoner exchange on 15–16 Dec (Ushakov, per Al Jazeera). No ceasefire is in force yet.",
       "fr": {
-       "text": "Après un appel Poutine–Trump de 45 minutes le 11 déc., Trump a dit que Poutine avait accepté des cessez-le-feu du 31 déc. au 2 janv. et du 6 au 8 janv. et qu’un échange de prisonniers était finalisé ; le Kremlin dit que Poutine les a proposés, l’échange ayant lieu les 15–16 déc. Une pause du 24 au 26 déc. est, selon Trump, « envisagée par les deux parties ». Zelensky dit que l’Ukraine est prête pour neuf jours de son côté ; aucun n’est en vigueur. L’ampleur de l’échange varie selon les médias (1 702 de chaque côté, ou 3 404 au total)."
+       "text": "Zelensky a dit le 14 déc. que l’Ukraine et les États-Unis avaient convenu d’un cessez-le-feu pour trois périodes (Noël, Nouvel An, Noël orthodoxe), les paramètres militaires étant attendus dans les prochains jours, sans dates sur sa page. Moscou avait proposé les 31 déc.–2 janv. et 6–8 janv. ainsi qu’un échange de prisonniers les 15–16 déc. (Ouchakov, selon Al Jazeera). Aucun cessez-le-feu n’est encore en vigueur."
       },
       "sources": [
        {
-        "name": "President of Ukraine – address 11 Dec",
-        "url": "https://www.president.gov.ua/en/news/vazhlivo-sho-ye-domovlenist-pro-pripinennya-vognyu-na-rizdvy-107785"
+        "name": "President of Ukraine – address 14 Dec",
+        "url": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"
        },
        {
-        "name": "President of Ukraine – call with Trump",
-        "url": "https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789"
+        "name": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
        },
        {
-        "name": "TASS",
-        "url": "https://tass.com/politics/2233929"
-       },
-       {
-        "name": "Meduza",
-        "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin"
-       },
-       {
-        "name": "ITV News (AP)",
-        "url": "https://www.itv.com/news/2026-12-11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine"
-       }
-      ]
-     },
-     {
-      "date": "2026-12-12",
-      "text": "Zelensky told more than 100 ambassadors that “the format of the negotiation process has now changed, with Europe joining it”, while “Russia has not changed its attitude”; sanctions are his first priority.",
-      "fr": {
-       "text": "Zelensky a dit à plus de 100 ambassadeurs que « le format du processus de négociation a changé, l’Europe le rejoignant », tout en notant que « la Russie n’a pas changé d’attitude » ; les sanctions sont sa première priorité."
-      },
-      "sources": [
-       {
-        "name": "President of Ukraine",
-        "url": "https://www.president.gov.ua/en/news/dopomoga-v-prohodzhenni-zimi-finansova-pidtrimka-ta-dodatkov-107793"
+        "name": "Interfax-Ukraine",
+        "url": "https://en.interfax.com.ua/news/general/1251306.html"
        }
       ]
      }
