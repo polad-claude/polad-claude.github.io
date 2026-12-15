@@ -1,5 +1,466 @@
 [
  {
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T05:42:00Z",
+  "synthesis": "At the G20 in Miami on 14 Dec, European leaders publicly challenged Putin’s video address while Trump said Zelensky must also work to end the war; Kyiv says a holiday ceasefire for three periods is agreed with Washington, military parameters still to come. In Brussels, EU ministers reached political agreement on the 22nd sanctions package (sectoral sanctions extended to three years) and condemned a Russian hybrid campaign.",
+  "note": "No qualifying item was confirmed for NATO, France, Poland, the opposition or parliaments in the window; Kremlin, Russian foreign ministry, State Department, War Department and IAEA pages could not be read, and several official searches returned only older material.",
+  "hybridNote": "Trackers and official sources screened: two incidents retained (a UK attribution to an FSB unit and suspected rail sabotage on the Dutch–German line); a reported German espionage case could not be confirmed.",
+  "fr": {
+   "synthesis": "Au G20 de Miami le 14 déc., des dirigeants européens ont publiquement contesté l’adresse vidéo de Poutine tandis que Trump a dit que Zelensky devait aussi œuvrer à mettre fin à la guerre ; Kyïv dit avoir convenu avec Washington d’un cessez-le-feu des fêtes pour trois périodes, les paramètres militaires restant à venir. À Bruxelles, les ministres de l’UE ont conclu un accord politique sur le 22e paquet de sanctions (sanctions sectorielles prolongées à trois ans) et condamné une campagne hybride russe.",
+   "note": "Aucun élément qualifiant n’a été confirmé pour l’OTAN, la France, la Pologne, l’opposition ou les parlements dans la fenêtre ; les pages du Kremlin, du ministère russe des Affaires étrangères, du département d’État, du département de la Guerre et de l’AIEA n’ont pas pu être lues, et plusieurs recherches officielles n’ont renvoyé que des documents plus anciens.",
+   "hybridNote": "Trackers et sources officielles examinés : deux incidents retenus (une attribution britannique à une unité du FSB et un sabotage présumé sur la ligne ferroviaire néerlando-allemande) ; une affaire d’espionnage signalée en Allemagne n’a pas pu être confirmée."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Evening address of 14 Dec: Ukraine and the US agree a ceasefire for three periods (Christmas, New Year, Orthodox Christmas); military parameters expected in the coming days",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Says Ukraine and the US agreed a ceasefire for three periods: Christmas, New Year and Christmas by the old calendar; military parameters expected in the coming days.",
+      "label": "Paraphrase, presidential address of 14 Dec",
+      "paraphrase": true
+     }
+    ],
+    "context": "The page gives no dates for the three periods. Zelensky says negotiators agreed the political parameters, that the ceasefire would be complete (front line, drone and missile strikes) and that Ukraine is ready to ensure it on its side; he says the American side confirms the Russians are ready too, but that Russia must have the same desire. The address also mentions a prisoner exchange being prepared, talks on postwar security guarantees and delays in US air-defence deliveries (NASAMS, Patriot interceptors). Russian confirmation of these periods was not found in an opened page.",
+    "sourceName": "President of Ukraine (official website)",
+    "url": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Adresse du soir du 14 déc. : l’Ukraine et les États-Unis conviennent d’un cessez-le-feu pour trois périodes (Noël, Nouvel An, Noël orthodoxe) ; paramètres militaires attendus dans les prochains jours",
+     "context": "La page ne donne pas de dates pour les trois périodes. Zelensky dit que les négociateurs se sont accordés sur les paramètres politiques, que le cessez-le-feu serait complet (ligne de front, frappes de drones et de missiles) et que l’Ukraine est prête à l’assurer de son côté ; il dit que la partie américaine confirme que les Russes sont prêts aussi, mais que la Russie doit avoir la même volonté. L’adresse mentionne aussi un échange de prisonniers en préparation, des discussions sur les garanties de sécurité d’après-guerre et des retards dans les livraisons américaines de défense aérienne (NASAMS, intercepteurs Patriot). Une confirmation russe de ces périodes n’a pas été trouvée dans une page ouverte.",
+     "quotes": [
+      {
+       "text": "Dit que l’Ukraine et les États-Unis ont convenu d’un cessez-le-feu pour trois périodes : Noël, Nouvel An et Noël selon l’ancien calendrier ; les paramètres militaires sont attendus dans les prochains jours.",
+       "label": "Paraphrase, adresse présidentielle du 14 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU INSTITUTIONS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Kaja Kallas",
+    "role": "High Representative of the Union for Foreign Affairs and Security Policy",
+    "topic": "Foreign Affairs Council of 14 Dec: political agreement on the 22nd sanctions package; economic sanctions extended from six months to three years",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Ministers reached political agreement on the 22nd package; it extends the EU’s economic sanctions from six months to three years.",
+      "label": "Paraphrase, press conference after the Foreign Affairs Council, 14 Dec",
+      "paraphrase": true
+     }
+    ],
+    "context": "Per the page, the package targets energy, banks, crypto and athletes and includes visa bans for Russian combatants; ministers also want the €45 billion Ukraine loan for 2027 agreed quickly, approved a hybrid response team for Montenegro and agreed European Peace Facility support for Ghana, Montenegro and Bosnia and Herzegovina. Kallas says peace is “nowhere on the horizon” (paraphrase of her remarks). The Council’s hybrid statement of the same day also reports political agreement on the package; formal adoption is not confirmed in the pages read (TASS reports it was delayed, single source).",
+    "sourceName": "EEAS",
+    "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en",
+    "fr": {
+     "role": "Haute représentante de l’Union pour les affaires étrangères et la politique de sécurité",
+     "topic": "Conseil des affaires étrangères du 14 déc. : accord politique sur le 22e paquet de sanctions ; sanctions économiques prolongées de six mois à trois ans",
+     "context": "Selon la page, le paquet vise l’énergie, les banques, les cryptoactifs et les sportifs et comprend des interdictions de visa pour les combattants russes ; les ministres veulent aussi que le prêt de 45 milliards d’euros à l’Ukraine pour 2027 soit agréé rapidement, ont approuvé une équipe de réponse hybride pour le Monténégro et convenu d’un soutien de la Facilité européenne pour la paix au Ghana, au Monténégro et à la Bosnie-Herzégovine. Kallas dit que la paix n’est « nulle part à l’horizon » (paraphrase de ses propos). La déclaration du Conseil sur les menaces hybrides du même jour fait aussi état d’un accord politique sur le paquet ; l’adoption formelle n’est pas confirmée dans les pages lues (TASS indique qu’elle a été retardée, source unique).",
+     "quotes": [
+      {
+       "text": "Les ministres ont conclu un accord politique sur le 22e paquet ; il prolonge les sanctions économiques de l’UE de six mois à trois ans.",
+       "label": "Paraphrase, conférence de presse après le Conseil des affaires étrangères, 14 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU INSTITUTIONS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "High Representative on behalf of the EU",
+    "role": "Statement published by the Council of the EU",
+    "topic": "Statement on Russia’s intensifying hybrid activity against the EU and its member states: a “persistent and co-ordinated hybrid campaign”",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "These are not isolated incidents, but part of a persistent and co-ordinated hybrid campaign.",
+      "label": "Statement on behalf of the EU, 14 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "The statement cites incidents that it says national authorities attributed to Russia: an attempted drone attack at Leipzig airport (4 Aug), arson at Milrem Robotics in Estonia (15 Aug), sabotage at the CARFIL site in Brașov (14 Sept), a foiled attack on Threod Systems in Estonia (14 Nov), thwarted assassination attempts in Poland (Aug) and Denmark (Sept), and airspace violations in Poland (30 Jul and 20 Nov). It reports more than 2,000 individuals and entities sanctioned since the start of 2026, announces a more restrictive visa policy toward Russia and plans to deepen cooperation with NATO.",
+    "sourceName": "Council of the EU",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/",
+    "fr": {
+     "role": "Déclaration publiée par le Conseil de l’UE",
+     "topic": "Déclaration sur l’intensification des activités hybrides de la Russie contre l’UE et ses États membres : une « campagne hybride persistante et coordonnée »",
+     "context": "La déclaration cite des incidents que, selon elle, les autorités nationales ont attribués à la Russie : une tentative d’attaque de drone à l’aéroport de Leipzig (4 août), un incendie criminel chez Milrem Robotics en Estonie (15 août), un sabotage sur le site CARFIL à Brașov (14 sept.), une attaque déjouée contre Threod Systems en Estonie (14 nov.), des tentatives d’assassinat déjouées en Pologne (août) et au Danemark (sept.), et des violations de l’espace aérien en Pologne (30 juil. et 20 nov.). Elle fait état de plus de 2 000 personnes et entités sanctionnées depuis début 2026, annonce une politique de visas plus restrictive envers la Russie et prévoit d’approfondir la coopération avec l’OTAN.",
+     "quotes": [
+      {
+       "text": "Il ne s’agit pas d’incidents isolés, mais d’une campagne hybride persistante et coordonnée.",
+       "label": "Déclaration au nom de l’UE, 14 déc. (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU INSTITUTIONS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Council of the EU",
+    "role": "Restrictive measures decision",
+    "topic": "Russian hybrid threats: eight individuals and three entities listed over information manipulation and interference, including Kremlin official Sergey Kiriyenko",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Lists eight individuals and three entities (asset freeze; travel ban for individuals) under the regime on Russia’s destabilising activities.",
+      "label": "Paraphrase, Council press release, 14 Dec",
+      "paraphrase": true
+     }
+    ],
+    "context": "Listed individuals include presidential-administration officials Sergey Kiriyenko, Tatiana Matveyeva, Sergey Novikov and Vadim Petrovich; entities include the Expert Institute for Social Research, Readovka and the studio Cats Who Play. The Council says the officials took part in influence operations including election interference and disinformation against the EU, its member states, Armenia and Moldova. The regime now covers 118 individuals and 24 entities.",
+    "sourceName": "Council of the EU",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+    "fr": {
+     "role": "Décision de mesures restrictives",
+     "topic": "Menaces hybrides russes : huit personnes et trois entités inscrites pour manipulation de l’information et ingérence, dont le responsable du Kremlin Sergueï Kirienko",
+     "context": "Parmi les personnes inscrites figurent des responsables de l’administration présidentielle (Sergueï Kirienko, Tatiana Matveïeva, Sergueï Novikov, Vadim Petrovitch) ; parmi les entités, l’Expert Institute for Social Research, Readovka et le studio Cats Who Play. Le Conseil indique que les responsables ont participé à des opérations d’influence, dont l’ingérence électorale et la désinformation, contre l’UE, ses États membres, l’Arménie et la Moldavie. Le régime couvre désormais 118 personnes et 24 entités.",
+     "quotes": [
+      {
+       "text": "Inscrit huit personnes et trois entités (gel des avoirs ; interdiction de voyager pour les personnes) au titre du régime sur les activités déstabilisatrices de la Russie.",
+       "label": "Paraphrase, communiqué du Conseil, 14 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU INSTITUTIONS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "António Costa",
+    "role": "President of the European Council",
+    "topic": "Invitation letter for the European Council of 16 Dec: one-day meeting; leaders to confirm support for Ukraine and more pressure on Russia",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Leaders to confirm “continued firm and unwavering support for Ukraine and increasing pressure on Russia”.",
+      "label": "Invitation letter, 14 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "The meeting takes place on Wednesday 16 Dec in Brussels, after a dinner with Indian PM Modi, and is to conclude that evening; the letter does not mention financing or defence. An earlier statement by Costa’s spokesperson (10 Dec) says the discussion of the next EU budget (MFF) was moved to a meeting in the second half of January 2027, date to be announced, after Spain’s acting PM said he could not commit to an agreement.",
+    "sourceName": "Council of the EU",
+    "url": "https://www.consilium.europa.eu/pl/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
+    "fr": {
+     "role": "Président du Conseil européen",
+     "topic": "Lettre d’invitation au Conseil européen du 16 déc. : réunion d’une journée ; les dirigeants doivent confirmer leur soutien à l’Ukraine et accroître la pression sur la Russie",
+     "context": "La réunion a lieu le mercredi 16 déc. à Bruxelles, après un dîner avec le Premier ministre indien Modi, et doit s’achever le soir même ; la lettre ne mentionne ni le financement ni la défense. Une déclaration antérieure du porte-parole de Costa (10 déc.) indique que la discussion sur le prochain budget de l’UE (CFP) a été reportée à une réunion de la seconde quinzaine de janvier 2027, date à annoncer, après que le Premier ministre espagnol par intérim a dit ne pouvoir s’engager sur un accord.",
+     "quotes": [
+      {
+       "text": "Les dirigeants doivent confirmer « le soutien continu, ferme et indéfectible à l’Ukraine et l’accroissement de la pression sur la Russie ».",
+       "label": "Lettre d’invitation, 14 déc. (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED KINGDOM",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Andy Burnham",
+    "role": "Prime Minister",
+    "topic": "Sanctions on FSB Centre 16 over a June 2026 cyber-attack on the UK energy sector, announced on arrival at the G20",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "We will not tolerate state-backed attacks on our critical infrastructure or on our allies.",
+      "label": "Prime Minister Burnham, 14 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page says FSB Centre 16 “almost certainly” carried out an offensive cyber-attack on Britain’s energy sector in June 2026, with limited impact and no threat to energy supply, and that the same unit was behind a December 2025 operation against Poland’s energy grid, attributed by the UK and EU in July 2026. It says today’s attributions rest on a formal assessment by the UK intelligence community.",
+    "sourceName": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+    "fr": {
+     "role": "Premier ministre",
+     "topic": "Sanctions contre le Centre 16 du FSB pour une cyberattaque de juin 2026 contre le secteur énergétique britannique, annoncées à l’arrivée au G20",
+     "context": "La page indique que le Centre 16 du FSB a « presque certainement » mené une cyberattaque offensive contre le secteur énergétique britannique en juin 2026, d’impact limité et sans menace pour l’approvisionnement, et que la même unité était derrière une opération de décembre 2025 contre le réseau électrique polonais, attribuée par le Royaume-Uni et l’UE en juillet 2026. Elle précise que les attributions d’aujourd’hui reposent sur une évaluation formelle de la communauté du renseignement britannique.",
+     "quotes": [
+      {
+       "text": "Nous ne tolérerons pas les attaques soutenues par un État contre nos infrastructures critiques ou contre nos alliés.",
+       "label": "Premier ministre Burnham, 14 déc. (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED KINGDOM",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Andy Burnham",
+    "role": "Prime Minister",
+    "topic": "At the G20 in Miami: says Putin could end the killing and bring a permanent ceasefire",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Said Putin could end the killing immediately and bring about a lasting ceasefire.",
+      "label": "Paraphrase, as reported by tvn24.pl (citing Reuters) and Yahoo News",
+      "paraphrase": true
+     }
+    ],
+    "context": "Two outlets report the exchange on the first day of the summit (14 Dec); Merz, Macron, Meloni and Carney are reported to have joined the appeal (tvn24/Reuters). Official readouts of the interventions were not found.",
+    "sourceName": "tvn24.pl (citing Reuters)",
+    "url": "https://tvn24.pl/swiat/reuters-o-szczycie-g20-wladimir-putin-potepiony-wolodymyr-zelenski-pominiety-donald-trump-zje-kolacje-z-xi-jinpingiem-st9388320",
+    "fr": {
+     "role": "Premier ministre",
+     "topic": "Au G20 de Miami : dit que Poutine pourrait mettre fin aux tueries et obtenir un cessez-le-feu permanent",
+     "context": "Deux médias rapportent l’échange du premier jour du sommet (14 déc.) ; Merz, Macron, Meloni et Carney se seraient joints à l’appel (tvn24/Reuters). Les comptes rendus officiels des interventions n’ont pas été trouvés.",
+     "quotes": [
+      {
+       "text": "A dit que Poutine pourrait mettre fin immédiatement aux tueries et amener un cessez-le-feu durable.",
+       "label": "Paraphrase, selon tvn24.pl (citant Reuters) et Yahoo News"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "GERMANY",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Friedrich Merz",
+    "role": "Federal Chancellor",
+    "topic": "At the G20: Putin “doesn’t listen”; asks Lavrov how many Russian soldiers Moscow will sacrifice",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Said Putin “just talks” and does not listen, and asked Lavrov how many Russian soldiers Moscow is prepared to sacrifice.",
+      "label": "Paraphrase, as reported by Yahoo News and tvn24.pl (citing Reuters)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Both outlets place the remarks on the first day of the G20 (14 Dec); Yahoo also reports von der Leyen telling Putin “you can end it any day” and Meloni saying “That was an invasion”. The Bundesregierung announcement of the trip (page undated in the version read) says the chancellor will press for an end to the fighting.",
+    "sourceName": "Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/putins-brief-g20-address-met-211851252.html?fr=yhssrp_catchall",
+    "fr": {
+     "role": "Chancelier fédéral",
+     "topic": "Au G20 : Poutine « n’écoute pas » ; demande à Lavrov combien de soldats russes Moscou compte sacrifier",
+     "context": "Les deux médias situent ces propos au premier jour du G20 (14 déc.) ; Yahoo rapporte aussi que von der Leyen a dit à Poutine « vous pouvez y mettre fin n’importe quel jour » et Meloni « C’était une invasion ». L’annonce du voyage par le gouvernement fédéral (page non datée dans la version lue) indique que le chancelier insistera pour un arrêt des combats.",
+     "quotes": [
+      {
+       "text": "A dit que Poutine « ne fait que parler » et n’écoute pas, et a demandé à Lavrov combien de soldats russes Moscou est prêt à sacrifier.",
+       "label": "Paraphrase, selon Yahoo News et tvn24.pl (citant Reuters)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "GERMANY",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Friedrich Merz",
+    "role": "Federal Chancellor",
+    "topic": "On the sidelines of the G20: Western and Ukrainian negotiators ready to open talks with Russia in a neutral country",
+    "date": "2026-12-15",
+    "quotes": [
+     {
+      "text": "Said Western and Ukrainian negotiators are available to begin negotiations in a neutral country at any time; a ceasefire alone would not resolve the conflict.",
+      "label": "Paraphrase, as reported by TASS (datelined Miami, 15 Dec)",
+      "paraphrase": true
+     }
+    ],
+    "context": "Single source: TASS, Russian state agency; the original remarks and the outlet to which they were made were not seen. He is reported to welcome a possible holiday pause in fighting, which he credits to Trump.",
+    "sourceName": "TASS",
+    "url": "https://tass.com/world/2235037",
+    "fr": {
+     "role": "Chancelier fédéral",
+     "topic": "En marge du G20 : les négociateurs occidentaux et ukrainiens prêts à ouvrir des pourparlers avec la Russie dans un pays neutre",
+     "context": "Source unique : TASS, agence d’État russe ; les propos d’origine et le média auquel ils ont été tenus n’ont pas été vus. Il saluerait une possible pause des combats pendant les fêtes, qu’il attribue à Trump.",
+     "quotes": [
+      {
+       "text": "A dit que les négociateurs occidentaux et ukrainiens sont disponibles pour entamer des négociations dans un pays neutre à tout moment ; un cessez-le-feu seul ne résoudrait pas le conflit.",
+       "label": "Paraphrase, selon TASS (dépêche de Miami, 15 déc.)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED STATES",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Donald Trump",
+    "role": "President",
+    "topic": "At the G20: Ukraine shares responsibility for ending the war; Zelensky “also has to work on it”",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Said Ukraine bears the same responsibility as Russia for ending the war and that Zelensky must also work on it (“it takes two to tango”).",
+      "label": "Paraphrase, as reported by tvn24.pl (citing Reuters) and TASS (citing the Washington Post)",
+      "paraphrase": true
+     }
+    ],
+    "context": "tvn24/Reuters also says Trump announced a further ceasefire for 25 Dec to be agreed with Putin; another outlet says Putin confirmed a third limited ceasefire covering Western Christmas, Orthodox Christmas and New Year. No official page confirming the dates was read. Zelensky was not invited to the G20; TASS adds, citing a diplomat quoted by the Post, that Europeans felt Trump cast Zelensky as the obstacle (single source).",
+    "sourceName": "tvn24.pl (citing Reuters)",
+    "url": "https://tvn24.pl/swiat/reuters-o-szczycie-g20-wladimir-putin-potepiony-wolodymyr-zelenski-pominiety-donald-trump-zje-kolacje-z-xi-jinpingiem-st9388320",
+    "fr": {
+     "role": "Président",
+     "topic": "Au G20 : l’Ukraine partage la responsabilité de mettre fin à la guerre ; Zelensky « doit aussi y travailler »",
+     "context": "tvn24/Reuters indique aussi que Trump a annoncé un nouveau cessez-le-feu le 25 déc. à convenir avec Poutine ; un autre média indique que Poutine a confirmé un troisième cessez-le-feu limité couvrant Noël occidental, Noël orthodoxe et Nouvel An. Aucune page officielle confirmant les dates n’a été lue. Zelensky n’était pas invité au G20 ; TASS ajoute, citant un diplomate cité par le Post, que les Européens ont estimé que Trump présentait Zelensky comme l’obstacle (source unique).",
+     "quotes": [
+      {
+       "text": "A dit que l’Ukraine porte la même responsabilité que la Russie pour mettre fin à la guerre et que Zelensky doit aussi y travailler (« il faut être deux pour danser le tango »).",
+       "label": "Paraphrase, selon tvn24.pl (citant Reuters) et TASS (citant le Washington Post)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "RUSSIA",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Vladimir Putin",
+    "role": "President",
+    "topic": "Video address to the G20 in Miami: rejects “invasion” wording, questions the legitimacy of Ukraine’s leadership, says a treaty should go to a Ukrainian referendum",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Rejected the description of the war as an invasion, questioned the legitimacy of Ukraine’s leadership and said a peace treaty should be approved by Ukrainians in a referendum.",
+      "label": "Paraphrase, as reported by Yahoo News, tvn24.pl (citing Reuters) and TASS",
+      "paraphrase": true
+     }
+    ],
+    "context": "Putin spoke by video link; Lavrov leads the Russian delegation in Miami. The Yahoo report adds that he named Europe as a possible negotiating partner, which European leaders saw as a positive signal (one outlet only). The Kremlin page for the address could not be opened (redirect), so no official text was read.",
+    "sourceName": "Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/putins-brief-g20-address-met-211851252.html?fr=yhssrp_catchall",
+    "fr": {
+     "role": "Président",
+     "topic": "Adresse vidéo au G20 de Miami : rejette le terme « invasion », met en cause la légitimité de la direction ukrainienne, dit qu’un traité devrait passer par un référendum ukrainien",
+     "context": "Poutine s’est exprimé par liaison vidéo ; Lavrov dirige la délégation russe à Miami. Le compte rendu de Yahoo ajoute qu’il a cité l’Europe comme partenaire possible de négociation, ce que les dirigeants européens ont vu comme un signal positif (un seul média). La page du Kremlin consacrée à l’adresse n’a pas pu être ouverte (redirection) ; aucun texte officiel n’a donc été lu.",
+     "quotes": [
+      {
+       "text": "A rejeté la qualification de la guerre en invasion, mis en cause la légitimité de la direction ukrainienne et dit qu’un traité de paix devrait être approuvé par les Ukrainiens par référendum.",
+       "label": "Paraphrase, selon Yahoo News, tvn24.pl (citant Reuters) et TASS"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "LITHUANIA",
+    "tier": 2,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Deividas Matulionis",
+    "role": "Chief national security adviser to President Nausėda",
+    "topic": "Kaliningrad: Lithuania has no intelligence of a near-term deployment of 40,000 Russian troops; “those numbers are not there”",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "Said Lithuania has no intelligence that Russia plans to deploy more than 40,000 additional troops to Kaliningrad soon; some increase in numbers, but threat indicators do not show a rising threat.",
+      "label": "Paraphrase, as reported by LRT (BNS), 14 Dec",
+      "paraphrase": true
+     }
+    ],
+    "context": "Responds to Zelensky’s claim (citing Ukrainian intelligence) of a planned 40,000-strong force. LRT’s Lithuanian-language report (ELTA) says the Lithuanian Armed Forces wrote on 14 Dec that such a force is not there and cannot be there in the near term, while expecting Russia to try to rebuild forces in Kaliningrad in the long term. Defence Minister Kaunas said military transport flights this year are about the same as last year. Matulionis says the hybrid-warfare risk has increased and false-flag operations remain possible. Putin’s announcement of reinforcements dates from his press conference (about 10 Dec).",
+    "sourceName": "LRT",
+    "url": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
+    "fr": {
+     "role": "Conseiller principal du président Nausėda pour la sécurité nationale",
+     "topic": "Kaliningrad : la Lituanie n’a aucun renseignement sur un déploiement prochain de 40 000 soldats russes ; « ces chiffres ne sont pas là »",
+     "context": "Répond à l’affirmation de Zelensky (citant le renseignement ukrainien) d’une force de 40 000 hommes prévue. Le reportage en lituanien de LRT (ELTA) indique que l’armée lituanienne a écrit le 14 déc. qu’une telle force n’est pas là et ne peut pas l’être à court terme, tout en s’attendant à ce que la Russie tente de reconstituer ses forces à Kaliningrad à long terme. Le ministre de la Défense Kaunas a dit que les vols de transport militaire de cette année sont à peu près au niveau de l’an dernier. Matulionis estime que le risque de guerre hybride a augmenté et que des opérations sous faux drapeau restent possibles. L’annonce de renforts par Poutine date de sa conférence de presse (vers le 10 déc.).",
+     "quotes": [
+      {
+       "text": "A dit que la Lituanie n’a aucun renseignement indiquant que la Russie prévoie de déployer prochainement plus de 40 000 soldats supplémentaires à Kaliningrad ; une certaine hausse des effectifs, mais les indicateurs ne montrent pas de menace croissante.",
+       "label": "Paraphrase, selon LRT (BNS), 14 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "CHATHAM HOUSE",
+    "tier": 1,
+    "category": "thinktank",
+    "sourceType": "publication",
+    "actor": "Chatham House (Keir Giles)",
+    "role": "Article in The World Today, 14 December 2026",
+    "docType": "Analysis article",
+    "topic": "Why Russia’s “irregular war” may be escalating: Europe’s reluctance to respond firmly lets Moscow keep probing",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "The current wave of sabotage and disruption across Europe reflects a long-held Kremlin strategy.",
+      "label": "Summary, Chatham House, 14 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "Opinion-analysis article by Keir Giles (Russia and Eurasia Programme), not an official position. Its argument, as summarised on the page: only a unified, unambiguous response will make Moscow reconsider. Page read once; the summary sentence was re-read.",
+    "sourceName": "Chatham House",
+    "url": "https://www.chathamhouse.org/publications/the-world-today/2026-12/why-russias-irregular-war-may-be-escalating-and-how-stop-it",
+    "fr": {
+     "role": "Article dans The World Today, 14 décembre 2026",
+     "topic": "Pourquoi la « guerre irrégulière » de la Russie pourrait s’intensifier : la réticence européenne à répondre fermement laisse Moscou continuer à sonder",
+     "context": "Article d’analyse et d’opinion de Keir Giles (programme Russie et Eurasie), non une position officielle. Son argument, tel que résumé sur la page : seule une réponse unifiée et sans ambiguïté amènera Moscou à reconsidérer. Page lue une fois ; la phrase de résumé a été relue.",
+     "quotes": [
+      {
+       "text": "La vague actuelle de sabotage et de perturbations en Europe reflète une stratégie de longue date du Kremlin.",
+       "label": "Résumé, Chatham House, 14 déc. (traduit de l’anglais)"
+      }
+     ],
+     "docType": "Article d’analyse"
+    }
+   }
+  ],
+  "hybrid": [
+   {
+    "date": "2026-12-14",
+    "country": "UNITED KINGDOM",
+    "attribution": "official",
+    "type": "Cyber-attack on the UK energy sector attributed to FSB Centre 16; UK sanctions",
+    "summary": "On 14 Dec the UK government sanctioned FSB Centre 16, which it says almost certainly carried out an offensive cyber-attack on Britain’s energy sector in June 2026; the page says the impact was limited and energy supply was never threatened. It adds that the same unit was behind a December 2025 operation against Poland’s energy grid, formally attributed by the UK and EU in July 2026. The attributions rest, it says, on a formal assessment by the UK intelligence community.",
+    "actor": "Andy Burnham",
+    "actorRole": "Prime Minister of the United Kingdom",
+    "sourceName": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+    "quote": {
+     "text": "We will not tolerate state-backed attacks on our critical infrastructure or on our allies.",
+     "label": "Prime Minister Burnham, 14 Dec"
+    },
+    "fr": {
+     "type": "Cyberattaque contre le secteur énergétique britannique attribuée au Centre 16 du FSB ; sanctions britanniques",
+     "summary": "Le 14 déc., le gouvernement britannique a sanctionné le Centre 16 du FSB, qui aurait « presque certainement » mené une cyberattaque offensive contre le secteur énergétique britannique en juin 2026 ; la page indique que l’impact a été limité et que l’approvisionnement n’a jamais été menacé. Elle ajoute que la même unité était derrière une opération de décembre 2025 contre le réseau électrique polonais, formellement attribuée par le Royaume-Uni et l’UE en juillet 2026. Les attributions reposent, dit-elle, sur une évaluation formelle de la communauté du renseignement britannique.",
+     "actorRole": "Premier ministre du Royaume-Uni",
+     "quote": {
+      "text": "Nous ne tolérerons pas les attaques soutenues par un État contre nos infrastructures critiques ou contre nos alliés.",
+      "label": "Premier ministre Burnham, 14 déc. (traduit de l’anglais)"
+     }
+    }
+   },
+   {
+    "date": "2026-12-13",
+    "country": "GERMANY",
+    "attribution": "unconfirmed",
+    "type": "Suspected sabotage of radio systems on the newly opened Coevorden–Bad Bentheim rail line (Netherlands–Germany)",
+    "summary": "German police are investigating suspected deliberate sabotage on the new passenger line between Coevorden (NL) and Bad Bentheim (DE): between Thursday and Saturday, technical equipment was tampered with at three sites on the German side and radio communications were damaged, causing delays and cancellations. Police say whoever did it acted deliberately and had technical expertise; the perpetrators are unknown and the sources read make no attribution to a state actor.",
+    "actor": "German police / Bentheimer Eisenbahn",
+    "actorRole": "Investigating police and rail operator (reported by DutchNews.nl and NL Times)",
+    "sourceName": "DutchNews.nl / NL Times",
+    "url": "https://www.dutchnews.nl/2026/12/new-dutch-german-train-line-hit-by-suspected-sabotage/",
+    "fr": {
+     "type": "Sabotage présumé des systèmes radio de la ligne ferroviaire Coevorden–Bad Bentheim (Pays-Bas–Allemagne) nouvellement ouverte",
+     "summary": "La police allemande enquête sur un sabotage délibéré présumé sur la nouvelle ligne voyageurs entre Coevorden (NL) et Bad Bentheim (DE) : entre jeudi et samedi, des équipements techniques ont été manipulés sur trois sites côté allemand et les communications radio endommagées, provoquant retards et annulations. La police estime que l’auteur a agi délibérément et disposait de compétences techniques ; les auteurs sont inconnus et les sources lues n’attribuent pas les faits à un acteur étatique.",
+     "actorRole": "Police et exploitant ferroviaire chargés de l’enquête (selon DutchNews.nl et NL Times)"
+    }
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "generatedAt": "2026-12-14T06:30:00Z",
   "synthesis": "Over the weekend the US and Russia announced holiday ceasefires (31 Dec–2 Jan and 6–8 Jan) and a prisoner exchange on 15–16 Dec after a Trump–Putin call on 11 Dec; Kyiv says it is ready, but no ceasefire is in force yet. EU ambassadors agreed the 22nd sanctions package on 11 Dec, pending formal adoption.",
