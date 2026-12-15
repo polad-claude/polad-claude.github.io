@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T06:45:00Z",
+ "updatedAt": "2026-12-15T05:43:00Z",
  "heading": "Chronologies",
  "fr": {
   "heading": "Chronologies"
@@ -201,6 +201,15 @@
      "fr": {
       "text": "AGRÉÉ PAR LES AMBASSADEURS, PAS ENCORE ADOPTÉ : les représentants permanents de l’UE (Coreper) agréent le 22e paquet, dont une prolongation de 36 mois des sanctions sectorielles et une interdiction de visa pour les combattants russes ; le Conseil Affaires étrangères du 14 déc. devrait l’accueillir avant l’adoption formelle."
      }
+    },
+    {
+     "date": "2026-12-14",
+     "text": "POLITICAL AGREEMENT, FORMAL ADOPTION NOT CONFIRMED: at the Foreign Affairs Council, ministers reach political agreement on the 22nd package; per Kallas it extends the EU’s economic sanctions from six months to three years. The Council also lists eight individuals and three entities over Russian information manipulation.",
+     "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en",
+     "sourceName": "EEAS; Council of the EU",
+     "fr": {
+      "text": "ACCORD POLITIQUE, ADOPTION FORMELLE NON CONFIRMÉE : lors du Conseil des affaires étrangères, les ministres concluent un accord politique sur le 22e paquet ; selon Kallas, il prolonge les sanctions économiques de l’UE de six mois à trois ans. Le Conseil inscrit aussi huit personnes et trois entités pour manipulation de l’information russe."
+     }
     }
    ]
   },
@@ -341,6 +350,15 @@
      "fr": {
       "text": "Appels du président américain Trump avec Poutine (45 minutes selon le conseiller du Kremlin Ouchakov, AP) puis avec Zelensky (plus de 50 minutes selon la présidence ukrainienne) : Trump dit que Poutine a accepté des cessez-le-feu du 31 déc. au 2 janv. et du 6 au 8 janv. et qu’un échange de prisonniers est finalisé (Kremlin : 15–16 déc.) ; une pause du 24 au 26 déc. est « envisagée par les deux parties ». Annoncé, pas en vigueur."
      }
+    },
+    {
+     "date": "2026-12-14",
+     "text": "Zelensky says Ukraine and the US agreed a ceasefire for three periods (Christmas, New Year, Orthodox Christmas): political parameters agreed, military parameters expected in the coming days; his page gives no dates and no Russian confirmation of these periods was read.",
+     "url": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821",
+     "sourceName": "President of Ukraine",
+     "fr": {
+      "text": "Zelensky dit que l’Ukraine et les États-Unis ont convenu d’un cessez-le-feu pour trois périodes (Noël, Nouvel An, Noël orthodoxe) : paramètres politiques agréés, paramètres militaires attendus dans les prochains jours ; sa page ne donne pas de dates et aucune confirmation russe de ces périodes n’a été lue."
+     }
     }
    ]
   },
@@ -470,6 +488,26 @@
      "sourceName": "Al Jazeera",
      "fr": {
       "text": "L’Estonie ferme ses points de passage routiers avec la Russie pour au moins six mois (annoncé le 20 novembre) après des sabotages liés au GRU ; Moscou parle d’une « provocation anti-russe »."
+     },
+     "kind": "response"
+    },
+    {
+     "date": "2026-12-14",
+     "text": "The UK sanctions FSB Centre 16, which it says almost certainly carried out a June 2026 cyber-attack on the UK energy sector (limited impact) and was behind a 2025 operation against Poland’s grid; attribution by the UK government.",
+     "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+     "sourceName": "GOV.UK",
+     "fr": {
+      "text": "Le Royaume-Uni sanctionne le Centre 16 du FSB, qui aurait presque certainement mené une cyberattaque de juin 2026 contre le secteur énergétique britannique (impact limité) et une opération de 2025 contre le réseau polonais ; attribution par le gouvernement britannique."
+     },
+     "kind": "response"
+    },
+    {
+     "date": "2026-12-14",
+     "text": "The EU, in a High Representative statement, condemns a “persistent and co-ordinated hybrid campaign” by Russia and cites incidents attributed by national authorities (Leipzig, Estonia, Romania, Poland, Denmark); no Article 4 request is mentioned.",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/",
+     "sourceName": "Council of the EU",
+     "fr": {
+      "text": "L’UE, dans une déclaration de la haute représentante, condamne une « campagne hybride persistante et coordonnée » de la Russie et cite des incidents attribués par des autorités nationales (Leipzig, Estonie, Roumanie, Pologne, Danemark) ; aucune demande au titre de l’article 4 n’est mentionnée."
      },
      "kind": "response"
     }
