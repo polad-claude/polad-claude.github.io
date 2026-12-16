@@ -3,7 +3,7 @@
   "weekStart": "2026-12-12",
   "weekEnd": "2026-12-18",
   "status": "draft",
-  "updatedAt": "2026-12-15T05:43:00Z",
+  "updatedAt": "2026-12-16T07:05:00Z",
   "sections": [
    {
     "title": "",
@@ -12,10 +12,10 @@
     },
     "paragraphs": [
      {
-      "date": "2026-12-14",
-      "text": "EU: on 14 Dec foreign ministers reached political agreement on the 22nd sanctions package, extending sectoral economic sanctions from six months to three years; formal adoption is not confirmed in the pages read. The Council also listed 8 individuals and 3 entities (including Kremlin official Kiriyenko) over information manipulation and condemned a “persistent and co-ordinated hybrid campaign”. The European Council on 16 Dec lasts one day; EU budget talks are moved to the second half of January.",
+      "date": "2026-12-15",
+      "text": "EU: on 14 Dec foreign ministers reached political agreement on the 22nd sanctions package, extending sectoral economic sanctions from six months to three years; Merz said on 15 Dec that the EU adopted it the day before; no Council page confirming formal adoption was read. The Council also listed 8 individuals and 3 entities (including Kremlin official Kiriyenko) over information manipulation and condemned a “persistent and co-ordinated hybrid campaign”. The European Council on 16 Dec lasts one day; EU budget talks are moved to the second half of January.",
       "fr": {
-       "text": "UE : le 14 déc., les ministres des Affaires étrangères ont conclu un accord politique sur le 22e paquet de sanctions, qui prolonge les sanctions économiques sectorielles de six mois à trois ans ; l’adoption formelle n’est pas confirmée dans les pages lues. Le Conseil a aussi inscrit 8 personnes et 3 entités (dont le responsable du Kremlin Kirienko) pour manipulation de l’information et condamné une « campagne hybride persistante et coordonnée ». Le Conseil européen du 16 déc. dure un seul jour ; les discussions budgétaires de l’UE sont reportées à la seconde quinzaine de janvier."
+       "text": "UE : le 14 déc., les ministres des Affaires étrangères ont conclu un accord politique sur le 22e paquet de sanctions, qui prolonge les sanctions économiques sectorielles de six mois à trois ans ; Merz a dit le 15 déc. que l’UE l’avait adopté la veille ; aucune page du Conseil confirmant l’adoption formelle n’a été lue. Le Conseil a aussi inscrit 8 personnes et 3 entités (dont le responsable du Kremlin Kirienko) pour manipulation de l’information et condamné une « campagne hybride persistante et coordonnée ». Le Conseil européen du 16 déc. dure un seul jour ; les discussions budgétaires de l’UE sont reportées à la seconde quinzaine de janvier."
       },
       "sources": [
        {
@@ -37,14 +37,18 @@
        {
         "name": "Council – spokesperson statement, 10 Dec",
         "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
+       },
+       {
+        "name": "Federal Government – Merz G20 statement 15 Dec",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressestatement-von-bundeskanzler-merz-zum-gipfeltreffen-der-staats-und-regierungschefs-der-g20-am-15-dezember-2026-in-miami-2466642"
        }
       ]
      },
      {
-      "date": "2026-12-14",
-      "text": "G20 in Miami (14–15 Dec): Putin addressed the summit by video and rejected the “invasion” label; Burnham, Merz, von der Leyen and Meloni challenged him. Trump said Zelensky also has to work to end the war. Zelensky was not invited. No leaders’ outcome document has been read yet.",
+      "date": "2026-12-15",
+      "text": "G20 in Miami (14–15 Dec): Putin addressed the summit by video and rejected the “invasion” label; Burnham, Merz, von der Leyen and Meloni challenged him. Trump said Zelensky also has to work to end the war. Zelensky was not invited. On 15 Dec Merz said pressure on Moscow rises until it joins talks that include Europe; the White House says Russia and Ukraine agreed holiday ceasefires at Trump’s urging. No joint leaders’ declaration was read.",
       "fr": {
-       "text": "G20 à Miami (14–15 déc.) : Poutine s’est adressé au sommet par vidéo et a rejeté le terme « invasion » ; Burnham, Merz, von der Leyen et Meloni l’ont contesté. Trump a dit que Zelensky devait aussi œuvrer à mettre fin à la guerre. Zelensky n’était pas invité. Aucun document final des dirigeants n’a encore été lu."
+       "text": "G20 à Miami (14–15 déc.) : Poutine s’est adressé au sommet par vidéo et a rejeté le terme « invasion » ; Burnham, Merz, von der Leyen et Meloni l’ont contesté. Trump a dit que Zelensky devait aussi œuvrer à mettre fin à la guerre. Zelensky n’était pas invité. Le 15 déc., Merz a dit que la pression sur Moscou augmente tant qu’elle ne rejoint pas des pourparlers incluant l’Europe ; la Maison-Blanche affirme que la Russie et l’Ukraine ont convenu de cessez-le-feu de fête à la demande de Trump. Aucune déclaration commune des dirigeants n’a été lue."
       },
       "sources": [
        {
@@ -58,6 +62,10 @@
        {
         "name": "TASS",
         "url": "https://tass.com/world/2235067"
+       },
+       {
+        "name": "White House – G20 summary",
+        "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/"
        }
       ]
      },
@@ -112,12 +120,16 @@
     },
     "paragraphs": [
      {
-      "date": "2026-12-14",
-      "text": "Zelensky said on 14 Dec that Ukraine and the US agreed a ceasefire for three periods (Christmas, New Year, Orthodox Christmas), with military parameters due in the coming days and no dates on his page. Moscow had proposed 31 Dec–2 Jan and 6–8 Jan plus a prisoner exchange on 15–16 Dec (Ushakov, per Al Jazeera). No ceasefire is in force yet.",
+      "date": "2026-12-15",
+      "text": "Zelensky said on 14 Dec that Ukraine and the US agreed a ceasefire for three periods (Christmas, New Year, Orthodox Christmas), with military parameters due in the coming days and no dates on his page. Moscow had proposed 31 Dec–2 Jan and 6–8 Jan plus a prisoner exchange on 15–16 Dec (Ushakov, per Al Jazeera). On 15 Dec he reported the first stage of a prisoner exchange (500 people) with a second expected on 16 Dec. No ceasefire is in force yet.",
       "fr": {
-       "text": "Zelensky a dit le 14 déc. que l’Ukraine et les États-Unis avaient convenu d’un cessez-le-feu pour trois périodes (Noël, Nouvel An, Noël orthodoxe), les paramètres militaires étant attendus dans les prochains jours, sans dates sur sa page. Moscou avait proposé les 31 déc.–2 janv. et 6–8 janv. ainsi qu’un échange de prisonniers les 15–16 déc. (Ouchakov, selon Al Jazeera). Aucun cessez-le-feu n’est encore en vigueur."
+       "text": "Zelensky a dit le 14 déc. que l’Ukraine et les États-Unis avaient convenu d’un cessez-le-feu pour trois périodes (Noël, Nouvel An, Noël orthodoxe), les paramètres militaires étant attendus dans les prochains jours, sans dates sur sa page. Moscou avait proposé les 31 déc.–2 janv. et 6–8 janv. ainsi qu’un échange de prisonniers les 15–16 déc. (Ouchakov, selon Al Jazeera). Le 15 déc., il a fait état du premier volet d’un échange de prisonniers (500 personnes), le second étant attendu le 16 déc. Aucun cessez-le-feu n’est encore en vigueur."
       },
       "sources": [
+       {
+        "name": "President of Ukraine – address 15 Dec",
+        "url": "https://www.president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837"
+       },
        {
         "name": "President of Ukraine – address 14 Dec",
         "url": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"
