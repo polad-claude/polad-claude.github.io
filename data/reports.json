@@ -1,5 +1,163 @@
 [
  {
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:55:00Z",
+  "synthesis": "Zelensky reports that the first stage of a prisoner exchange brought 500 people home on 15 Dec, with a second stage expected on 16 Dec. Merz says Western pressure on Moscow will rise until it joins talks, while the White House credits Trump with holiday ceasefires whose dates Moscow has not confirmed in any page read.",
+  "note": "No qualifying item was confirmed for NATO (nothing new from Secretary General Rutte), the United Kingdom, Poland, China, the opposition, parliaments or think tanks. Kremlin, Russian foreign ministry and IAEA pages could not be read; the European Council of 16 Dec had published no outcome at the time of reading.",
+  "hybridNote": "Trackers screened, no incident retained: a German espionage lead could not be confirmed, the Dutch–German rail sabotage was already reported, and a Czech interior ministry cyberattack has no attribution.",
+  "fr": {
+   "synthesis": "Zelensky indique que le premier volet d’un échange de prisonniers a ramené 500 personnes le 15 déc., le second étant attendu le 16 déc. Merz dit que la pression occidentale sur Moscou augmentera tant qu’elle ne rejoint pas les négociations, tandis que la Maison-Blanche attribue à Trump des cessez-le-feu de fête dont aucune page russe lue ne confirme les dates.",
+   "note": "Aucun élément qualifiant n’a pu être confirmé pour l’OTAN (rien de nouveau du secrétaire général Rutte), le Royaume-Uni, la Pologne, la Chine, l’opposition, les parlements ou les think tanks. Les pages du Kremlin, du ministère russe des Affaires étrangères et de l’AIEA n’ont pas pu être lues ; le Conseil européen du 16 déc. n’avait publié aucun résultat au moment de la lecture.",
+   "hybridNote": "Traqueurs examinés, aucun incident retenu : une piste d’espionnage en Allemagne n’a pu être confirmée, le sabotage ferroviaire germano-néerlandais était déjà signalé et une cyberattaque contre le ministère tchèque de l’Intérieur n’est pas attribuée."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Evening address of 15 Dec: first stage of prisoner exchange brought 500 people home; second stage expected on 16 Dec; air defence and anti-ballistic capabilities remain priorities",
+    "date": "2026-12-15",
+    "quotes": [
+     {
+      "text": "Our priorities remain unchanged: air defense for Ukraine and anti-ballistic capabilities.",
+      "label": "Presidential address, 15 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page says the first stage of the exchange was carried out that day, calls it meant to be the largest of the war and says the second stage is expected the next day. It also mentions the FREYJA anti-ballistic programme with European partners, accelerated delivery of Gripen jets from Sweden expected at the beginning of the year, and coordination with Europe after the G20. The ceasefire and nuclear plants are not mentioned on this page.",
+    "sourceName": "President of Ukraine (official website)",
+    "url": "https://www.president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Adresse du soir du 15 déc. : le premier volet de l’échange de prisonniers a ramené 500 personnes ; le second est attendu le 16 déc. ; la défense aérienne et les capacités antibalistiques restent prioritaires",
+     "context": "La page indique que le premier volet de l’échange a eu lieu ce jour-là, le présente comme devant être le plus important de la guerre et annonce le second pour le lendemain. Elle mentionne aussi le programme antibalistique FREYJA avec des partenaires européens, une livraison accélérée de Gripen suédois attendue début d’année et la coordination avec l’Europe après le G20. Le cessez-le-feu et les centrales nucléaires ne sont pas évoqués sur cette page.",
+     "quotes": [
+      {
+       "text": "Nos priorités restent inchangées : la défense aérienne pour l’Ukraine et les capacités antibalistiques.",
+       "label": "Adresse présidentielle, 15 déc. (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "GERMANY",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Friedrich Merz",
+    "role": "Chancellor of Germany",
+    "topic": "Press statement at the G20 in Miami (15 Dec): pressure on Moscow rises until it comes to the table; talks must include Europe",
+    "date": "2026-12-15",
+    "quotes": [
+     {
+      "text": "Until Moscow comes to the table, we will increase the pressure.",
+      "label": "Translated from German, press statement 15 Dec",
+      "paraphrase": false
+     },
+     {
+      "text": "Not about Ukraine without Ukraine, and not about Europe without Europe.",
+      "label": "Translated from German, press statement 15 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "Merz says he wants peace negotiations with an agreed agenda covering territorial and security questions and the postwar order, and that Putin conceded negotiations are needed. He says the EU adopted its 22nd sanctions package the day before; the Council pages read do not yet confirm formal adoption. The words ceasefire and security guarantees do not appear in the text.",
+    "sourceName": "Federal Government of Germany (official website)",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressestatement-von-bundeskanzler-merz-zum-gipfeltreffen-der-staats-und-regierungschefs-der-g20-am-15-dezember-2026-in-miami-2466642",
+    "fr": {
+     "role": "Chancelier fédéral d’Allemagne",
+     "topic": "Déclaration à la presse au G20 de Miami (15 déc.) : la pression sur Moscou augmente tant qu’elle ne vient pas à la table ; les négociations doivent inclure l’Europe",
+     "context": "Merz dit vouloir des négociations de paix avec un ordre du jour convenu portant sur les questions territoriales et de sécurité et sur l’ordre d’après-guerre, et que Poutine a concédé que des négociations sont nécessaires. Il affirme que l’UE a adopté la veille son 22e paquet de sanctions ; les pages du Conseil lues ne confirment pas encore l’adoption formelle. Les mots cessez-le-feu et garanties de sécurité n’apparaissent pas dans le texte.",
+     "quotes": [
+      {
+       "text": "Tant que Moscou ne viendra pas à la table, nous accroîtrons la pression.",
+       "label": "Traduit de l’allemand, déclaration à la presse du 15 déc."
+      },
+      {
+       "text": "Pas sur l’Ukraine sans l’Ukraine, ni sur l’Europe sans l’Europe.",
+       "label": "Traduit de l’allemand, déclaration à la presse du 15 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED STATES",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "White House",
+    "role": "Executive Office of the President",
+    "topic": "G20 summary: the White House says Russia and Ukraine agreed holiday ceasefires at President Trump’s urging",
+    "date": "2026-12-15",
+    "quotes": [
+     {
+      "text": "We got a Christmas ceasefire.",
+      "label": "Trump, as quoted by the White House",
+      "paraphrase": false
+     },
+     {
+      "text": "I’m here to make peace.",
+      "label": "Trump, as quoted by the White House",
+      "paraphrase": false
+     }
+    ],
+    "context": "The release says the ceasefires cover Christmas, New Year and Orthodox Christmas, beginning Christmas Eve. Moscow’s proposals as reported (IBTimes, 12 Dec, citing Ushakov) were 31 Dec–2 Jan and 6–8 Jan, with 24–26 Dec unresolved, so the White House wording is not confirmed by an opened Russian page. The release does not mention NATO or nuclear weapons.",
+    "sourceName": "White House (official website)",
+    "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+    "fr": {
+     "role": "Présidence des États-Unis",
+     "topic": "Bilan du G20 : la Maison-Blanche affirme que la Russie et l’Ukraine ont convenu de cessez-le-feu de fête à la demande du président Trump",
+     "context": "Le communiqué dit que les cessez-le-feu couvrent Noël, le Nouvel An et Noël orthodoxe, à partir de la veille de Noël. Les propositions de Moscou rapportées (IBTimes, 12 déc., citant Ouchakov) portaient sur 31 déc.–2 janv. et 6–8 janv., la période du 24 au 26 déc. restant non tranchée ; la formulation de la Maison-Blanche n’est donc pas confirmée par une page russe ouverte. Le communiqué ne mentionne ni l’OTAN ni l’arme nucléaire.",
+     "quotes": [
+      {
+       "text": "Nous avons obtenu un cessez-le-feu de Noël.",
+       "label": "Trump, cité par la Maison-Blanche (traduit de l’anglais)"
+      },
+      {
+       "text": "Je suis ici pour faire la paix.",
+       "label": "Trump, cité par la Maison-Blanche (traduit de l’anglais)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "FRANCE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Emmanuel Macron",
+    "role": "President of France",
+    "topic": "G20 speech in Miami (14 Dec): calls for the Christmas ceasefire to become an armistice",
+    "date": "2026-12-14",
+    "quotes": [
+     {
+      "text": "That this ceasefire become an armistice.",
+      "label": "Translated from French, speech of 14 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "The Élysée page, published 15 Dec, says Macron asked Russia to end its war of aggression, said sanctions could be lifted once the war ends and asked that fighting not resume after Orthodox Christmas. The text does not address nuclear deterrence.",
+    "sourceName": "Élysée (official website)",
+    "url": "https://www.elysee.fr/emmanuel-macron/2026/12/15/sommet-du-g20-a-miami",
+    "fr": {
+     "role": "Président de la République française",
+     "topic": "Discours au G20 de Miami (14 déc.) : appelle à ce que le cessez-le-feu de Noël devienne un armistice",
+     "context": "La page de l’Élysée, publiée le 15 déc., indique que Macron a demandé à la Russie de mettre fin à sa guerre d’agression, a dit que les sanctions pourraient être levées après la fin de la guerre et a demandé que les combats ne reprennent pas après Noël orthodoxe. Le texte n’aborde pas la dissuasion nucléaire.",
+     "quotes": [
+      {
+       "text": "Que ce cessez-le-feu devienne armistice.",
+       "label": "Discours du 14 déc."
+      }
+     ]
+    },
+    "firstReported": "2026-12-15"
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-12-15",
   "generatedAt": "2026-12-15T05:42:00Z",
   "synthesis": "At the G20 in Miami on 14 Dec, European leaders publicly challenged Putin’s video address while Trump said Zelensky must also work to end the war; Kyiv says a holiday ceasefire for three periods is agreed with Washington, military parameters still to come. In Brussels, EU ministers reached political agreement on the 22nd sanctions package (sectoral sanctions extended to three years) and condemned a Russian hybrid campaign.",
