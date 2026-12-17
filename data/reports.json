@@ -1,5 +1,227 @@
 [
  {
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:39:30Z",
+  "synthesis": "",
+  "note": "No qualifying item was confirmed for the United States, the United Kingdom, Germany, Poland, China, Russia, opposition, parliaments or think tanks, and nothing substantive from Secretary General Rutte was dated in the window. The Kremlin, Russian foreign ministry, State Department and IAEA pages could not be read.",
+  "hybridNote": "Trackers screened, no incident retained: the Estonian, German and Polish leads were older than the window, already reported or could not be confirmed.",
+  "fr": {
+   "synthesis": "",
+   "note": "Aucun élément qualifiant n’a été confirmé pour les États-Unis, le Royaume-Uni, l’Allemagne, la Pologne, la Chine, la Russie, l’opposition, les parlements ou les think tanks, et aucune déclaration substantielle du secrétaire général Rutte n’était datée de la fenêtre. Les pages du Kremlin, du ministère russe des Affaires étrangères, du Département d’État et de l’AIEA n’ont pas pu être lues.",
+   "hybridNote": "Pistes des trackers examinées, aucun incident retenu : les pistes estonienne, allemande et polonaise étaient antérieures à la fenêtre, déjà signalées ou non confirmables."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Press conference with Macron after the Anti-Ballistic Missile Coalition meeting (16 Dec): Belgium and Canada join; FREYJA must be operational next year",
+    "date": "2026-12-16",
+    "quotes": [
+     {
+      "text": "Next year must indeed mark the real launch of the FREYJA anti-ballistic system.",
+      "label": "Presidential website, 16 Dec (page title)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page says Belgium and Canada joined the coalition, that Denmark hosts the FREYJA project office, and that approval processes need to speed up; Zelensky asked for more interceptors and aircraft, and Macron called on countries holding interceptor stocks to provide them. Page read once; official source.",
+    "sourceName": "President of Ukraine (official website)",
+    "url": "https://www.president.gov.ua/en/news/nastupnij-rik-maye-stati-dijsno-spravzhnim-startom-dlya-anti-107845",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Conférence de presse avec Macron après la réunion de la Coalition antibalistique (16 déc.) : la Belgique et le Canada rejoignent ; FREYJA doit être opérationnel l’an prochain",
+     "context": "La page indique que la Belgique et le Canada ont rejoint la coalition, que le Danemark héberge le bureau du projet FREYJA et que les procédures d’approbation doivent s’accélérer ; Zelensky a demandé davantage d’intercepteurs et d’avions, et Macron a appelé les pays disposant de stocks d’intercepteurs à en fournir. Page lue une fois ; source officielle.",
+     "quotes": [
+      {
+       "text": "L’an prochain doit véritablement marquer le vrai lancement du système antibalistique FREYJA.",
+       "label": "Site de la présidence, 16 déc. (titre de la page)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "FRANCE / UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky and Emmanuel Macron",
+    "role": "Presidents of Ukraine and France",
+    "topic": "Meeting in Paris (16 Dec): outcome of the G20 and opening of EU negotiating clusters; Macron rejects any call for Ukraine’s capitulation",
+    "date": "2026-12-16",
+    "quotes": [
+     {
+      "text": "Anyone who respects Europeans cannot call for Ukraine's capitulation.",
+      "label": "Macron, as given on the Ukrainian presidency page",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page (dated 16 Dec, 18:30) says Zelensky is working to open two more EU negotiating clusters this year and that France’s support is key, and that Macron said a just and lasting peace should not mean capitulation or a violation of sovereignty and rejected the idea that the Kremlin is ready to agree to peace. Page read once; official Ukrainian source only (no Élysée page found).",
+    "sourceName": "President of Ukraine (official website)",
+    "url": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-z-emmanyuelem-makronom-pidsumk-107849",
+    "fr": {
+     "role": "Présidents de l’Ukraine et de la France",
+     "topic": "Rencontre à Paris (16 déc.) : bilan du G20 et ouverture de chapitres de négociation avec l’UE ; Macron rejette tout appel à la capitulation de l’Ukraine",
+     "context": "La page (datée du 16 déc., 18 h 30) indique que Zelensky s’emploie à ouvrir deux chapitres de négociation supplémentaires avec l’UE cette année et que le soutien de la France est déterminant, et que Macron a dit qu’une paix juste et durable ne doit pas signifier capitulation ni atteinte à la souveraineté, et a rejeté l’idée que le Kremlin soit prêt à accepter la paix. Page lue une fois ; source officielle ukrainienne seule (aucune page de l’Élysée trouvée).",
+     "quotes": [
+      {
+       "text": "Quiconque respecte les Européens ne peut appeler à la capitulation de l’Ukraine.",
+       "label": "Macron, tel que rapporté par la page de la présidence ukrainienne"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU INSTITUTIONS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "European Council",
+    "role": "Conclusions of the European Council of 16 December 2026",
+    "topic": "Conclusions: Ukraine, air and missile defence, 22nd sanctions package, financing, Russian hybrid threats, accession clusters",
+    "date": "2026-12-16",
+    "docType": "Conclusions",
+    "quotes": [
+     {
+      "text": "The path to peace in Ukraine cannot be decided without Ukraine.",
+      "label": "Conclusions, para 5",
+      "paraphrase": false
+     },
+     {
+      "text": "Member States urged to increase bilateral support, in particular for air and missile defence; the Council welcomes the agreement on the 22nd sanctions package and strongly condemns Russia’s intensified hybrid threats.",
+      "label": "Paraphrase of paras 4, 9 and 18",
+      "paraphrase": true
+     }
+    ],
+    "context": "The conclusions also welcome disbursements from the EUR 90 billion Ukraine Support Loan, say the Council will revert to Ukraine’s financing gap at its next meeting, look forward to opening the remaining accession clusters for Ukraine and Moldova by the end of the year and welcome progress on security guarantees through the Coalition of the Willing. Formal adoption of the 22nd package is not shown on the page read.",
+    "sourceName": "Council of the EU (EUCO 20/26)",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf",
+    "fr": {
+     "role": "Conclusions du Conseil européen du 16 décembre 2026",
+     "topic": "Conclusions : Ukraine, défense aérienne et antimissile, 22e paquet de sanctions, financement, menaces hybrides russes, chapitres d’adhésion",
+     "docType": "Conclusions",
+     "context": "Les conclusions saluent aussi les décaissements du prêt de soutien à l’Ukraine de 90 milliards d’euros, indiquent que le Conseil reviendra sur le déficit de financement de l’Ukraine à sa prochaine réunion, attendent l’ouverture des derniers chapitres d’adhésion de l’Ukraine et de la Moldavie d’ici la fin de l’année et saluent les progrès sur les garanties de sécurité via la Coalition des volontaires. L’adoption formelle du 22e paquet ne figure pas sur la page lue.",
+     "quotes": [
+      {
+       "text": "La voie vers la paix en Ukraine ne peut être décidée sans l’Ukraine.",
+       "label": "Conclusions, par. 5"
+      },
+      {
+       "text": "Les États membres sont invités à accroître leur soutien bilatéral, notamment en défense aérienne et antimissile ; le Conseil salue l’accord sur le 22e paquet de sanctions et condamne fermement l’intensification des menaces hybrides russes.",
+       "label": "Paraphrase des par. 4, 9 et 18"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU INSTITUTIONS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "António Costa",
+    "role": "President of the European Council",
+    "topic": "Press conference after the European Council (16 Dec): pressure on Russia, 22nd package “this week”, Ukraine financing decision expected in January",
+    "date": "2026-12-16",
+    "firstReported": "2026-12-17",
+    "quotes": [
+     {
+      "text": "this week, we are adopting our 22nd sanctions package",
+      "label": "Costa, remarks published 17 Dec (as quoted)",
+      "paraphrase": false
+     },
+     {
+      "text": "Costa says the European Council expects a decision on Ukraine support for 2027 and beyond at its January meeting, and that pressure on Russia continues because it shows no sign of wanting peace.",
+      "label": "Paraphrase",
+      "paraphrase": true
+     }
+    ],
+    "context": "The page does not name the venue and does not mention a reparations loan; it says the Union is on track to open all accession clusters by the end of the year. The page gives the date of the meeting as 16 December and the publication as 17 December.",
+    "sourceName": "Council of the EU (official website)",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
+    "fr": {
+     "role": "Président du Conseil européen",
+     "topic": "Conférence de presse après le Conseil européen (16 déc.) : pression sur la Russie, 22e paquet « cette semaine », décision sur le financement de l’Ukraine attendue en janvier",
+     "context": "La page ne nomme pas le lieu et ne mentionne pas de prêt de réparations ; elle dit que l’Union est en voie d’ouvrir tous les chapitres d’adhésion d’ici la fin de l’année. La page donne la réunion au 16 décembre et la publication au 17 décembre.",
+     "quotes": [
+      {
+       "text": "cette semaine, nous adoptons notre 22e paquet de sanctions",
+       "label": "Costa, propos publiés le 17 déc. (tels que cités)"
+      },
+      {
+       "text": "Costa dit que le Conseil européen attend une décision sur le soutien à l’Ukraine pour 2027 et au-delà lors de sa réunion de janvier, et que la pression sur la Russie se poursuit car elle ne montre aucun signe de vouloir la paix.",
+       "label": "Paraphrase"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "NATO",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "NATO",
+    "role": "Announcement of the next Foreign Ministers’ meeting",
+    "topic": "Croatia to host the next meeting of NATO Foreign Ministers in Zagreb on 7–8 April 2027",
+    "date": "2026-12-16",
+    "quotes": [
+     {
+      "text": "will take place in the capital Zagreb on 7-8 April 2027",
+      "label": "NATO article, 16 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page says this is the first NATO ministerial-level meeting held in Croatia. Separate NATO media advisories give the Secretary General meeting Finnish PM Orpo on 16 Dec and President Zelensky at NATO Headquarters on 17 Dec, with no media opportunity; no substantive Rutte statement dated in the window was found.",
+    "sourceName": "NATO (official website)",
+    "url": "https://nato.int/en/news-and-events/articles/news/2026/12/16/croatia-to-host-the-next-meeting-of-nato-ministers-of-foreign-affairs",
+    "fr": {
+     "role": "Annonce de la prochaine réunion des ministres des Affaires étrangères",
+     "topic": "La Croatie accueillera la prochaine réunion des ministres des Affaires étrangères de l’OTAN à Zagreb les 7 et 8 avril 2027",
+     "context": "La page indique qu’il s’agit de la première réunion ministérielle de l’OTAN tenue en Croatie. Des avis aux médias distincts annoncent la rencontre du secrétaire général avec le Premier ministre finlandais Orpo le 16 déc. et avec le président Zelensky au siège de l’OTAN le 17 déc., sans accès des médias ; aucune déclaration substantielle de Rutte datée de la fenêtre n’a été trouvée.",
+     "quotes": [
+      {
+       "text": "aura lieu dans la capitale, Zagreb, les 7 et 8 avril 2027",
+       "label": "Article de l’OTAN, 16 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "LITHUANIA",
+    "tier": 2,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Kęstutis Budrys",
+    "role": "Foreign Minister of Lithuania",
+    "topic": "At a news conference in Ukraine: Russia has tried to organise false-flag operations from Kaliningrad to blame Ukraine",
+    "date": "2026-12-16",
+    "quotes": [
+     {
+      "text": "We have observed attempts to organise false-flag operations from Kaliningrad",
+      "label": "Budrys, as reported by LRT (BNS)",
+      "paraphrase": false
+     }
+    ],
+    "context": "Per LRT, Budrys said Lithuania has informed allies and is ready to respond, rejected Russian claims from late November that Lithuania helped drone attacks on Kaliningrad, and said Russian troop numbers there have fallen significantly since early 2022. This is a Russian-intent claim attributed to the minister; the page gives no evidence. Single source.",
+    "sourceName": "LRT English (BNS)",
+    "url": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv",
+    "fr": {
+     "role": "Ministre des Affaires étrangères de la Lituanie",
+     "topic": "Lors d’une conférence de presse en Ukraine : la Russie a tenté d’organiser des opérations sous fausse bannière depuis Kaliningrad pour en accuser l’Ukraine",
+     "context": "Selon LRT, Budrys a dit que la Lituanie a informé ses alliés et est prête à répondre, a rejeté les accusations russes de fin novembre selon lesquelles la Lituanie aiderait des attaques de drones contre Kaliningrad, et a dit que les effectifs russes y ont nettement baissé depuis début 2022. Il s’agit d’une affirmation sur les intentions russes attribuée au ministre ; la page ne fournit pas de preuve. Source unique.",
+     "quotes": [
+      {
+       "text": "Nous avons observé des tentatives d’organiser des opérations sous fausse bannière depuis Kaliningrad",
+       "label": "Budrys, tel que rapporté par LRT (BNS)"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": []
+ },
+ {
   "date": "2026-12-16",
   "generatedAt": "2026-12-16T06:55:00Z",
   "synthesis": "Zelensky reports that the first stage of a prisoner exchange brought 500 people home on 15 Dec, with a second stage expected on 16 Dec. Merz says Western pressure on Moscow will rise until it joins talks, while the White House credits Trump with holiday ceasefires whose dates Moscow has not confirmed in any page read.",
