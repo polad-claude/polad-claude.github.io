@@ -3,7 +3,7 @@
   "weekStart": "2026-12-12",
   "weekEnd": "2026-12-18",
   "status": "draft",
-  "updatedAt": "2026-12-16T07:05:00Z",
+  "updatedAt": "2026-12-17T05:39:55Z",
   "sections": [
    {
     "title": "",
@@ -12,35 +12,23 @@
     },
     "paragraphs": [
      {
-      "date": "2026-12-15",
-      "text": "EU: on 14 Dec foreign ministers reached political agreement on the 22nd sanctions package, extending sectoral economic sanctions from six months to three years; Merz said on 15 Dec that the EU adopted it the day before; no Council page confirming formal adoption was read. The Council also listed 8 individuals and 3 entities (including Kremlin official Kiriyenko) over information manipulation and condemned a “persistent and co-ordinated hybrid campaign”. The European Council on 16 Dec lasts one day; EU budget talks are moved to the second half of January.",
+      "date": "2026-12-16",
+      "text": "EU: the European Council of 16 Dec welcomed agreement on the 22nd sanctions package, urged more bilateral air and missile defence for Ukraine, condemned Russia’s “intensified and systematic hybrid threats” and will revert to Ukraine’s financing gap at its next meeting; Costa expects a decision on support for 2027 and beyond in January. The Council pages read do not show formal adoption of the package.",
       "fr": {
-       "text": "UE : le 14 déc., les ministres des Affaires étrangères ont conclu un accord politique sur le 22e paquet de sanctions, qui prolonge les sanctions économiques sectorielles de six mois à trois ans ; Merz a dit le 15 déc. que l’UE l’avait adopté la veille ; aucune page du Conseil confirmant l’adoption formelle n’a été lue. Le Conseil a aussi inscrit 8 personnes et 3 entités (dont le responsable du Kremlin Kirienko) pour manipulation de l’information et condamné une « campagne hybride persistante et coordonnée ». Le Conseil européen du 16 déc. dure un seul jour ; les discussions budgétaires de l’UE sont reportées à la seconde quinzaine de janvier."
+       "text": "UE : le Conseil européen du 16 déc. a salué l’accord sur le 22e paquet de sanctions, appelé à davantage de soutien bilatéral en défense aérienne et antimissile pour l’Ukraine, condamné les « menaces hybrides intensifiées et systématiques » de la Russie et reviendra sur le déficit de financement de l’Ukraine à sa prochaine réunion ; Costa attend une décision sur le soutien pour 2027 et au-delà en janvier. Les pages du Conseil lues ne montrent pas l’adoption formelle du paquet."
       },
       "sources": [
        {
-        "name": "EEAS – Kallas press conference",
-        "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en"
+        "name": "European Council conclusions, 16 Dec",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf"
+       },
+       {
+        "name": "Costa press conference, 16–17 Dec",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/"
        },
        {
         "name": "Council – HR statement on hybrid activity",
         "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/"
-       },
-       {
-        "name": "Council – FIMI listings",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
-       },
-       {
-        "name": "Council – Costa invitation letter, 16 Dec",
-        "url": "https://www.consilium.europa.eu/pl/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/"
-       },
-       {
-        "name": "Council – spokesperson statement, 10 Dec",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
-       },
-       {
-        "name": "Federal Government – Merz G20 statement 15 Dec",
-        "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressestatement-von-bundeskanzler-merz-zum-gipfeltreffen-der-staats-und-regierungschefs-der-g20-am-15-dezember-2026-in-miami-2466642"
        }
       ]
      },
@@ -70,10 +58,10 @@
       ]
      },
      {
-      "date": "2026-12-14",
-      "text": "Kaliningrad: on 14 Dec Lithuania’s presidential security adviser Matulionis and the Lithuanian army said their intelligence does not support Zelensky’s reported plan for 40,000 Russian troops there in the near term; the army expects Russia to try to rebuild forces there in the long term. Putin had announced reinforcements at his press conference (about 10 Dec) without naming them.",
+      "date": "2026-12-16",
+      "text": "Kaliningrad: on 14–15 Dec Lithuania’s army and presidential security adviser said their intelligence does not support Zelensky’s reported plan for 40,000 Russian troops there soon, though a longer-term rebuild is expected. On 16 Dec FM Budrys said Russia has tried to organise false-flag operations from Kaliningrad to blame Ukraine (single source, LRT; no evidence given). Putin has announced unnamed reinforcements.",
       "fr": {
-       "text": "Kaliningrad : le 14 déc., le conseiller présidentiel lituanien pour la sécurité Matulionis et l’armée lituanienne ont dit que leur renseignement n’étaye pas, à court terme, le projet de 40 000 soldats russes rapporté par Zelensky ; l’armée s’attend à ce que la Russie tente de reconstituer ses forces à long terme. Poutine avait annoncé des renforts lors de sa conférence de presse (vers le 10 déc.) sans les préciser."
+       "text": "Kaliningrad : les 14–15 déc., l’armée lituanienne et le conseiller présidentiel pour la sécurité ont dit que leur renseignement n’étaye pas le projet de 40 000 soldats russes rapporté par Zelensky à court terme, une reconstitution à plus long terme étant attendue. Le 16 déc., le ministre Budrys a dit que la Russie a tenté d’organiser des opérations sous fausse bannière depuis Kaliningrad pour en accuser l’Ukraine (source unique, LRT ; sans preuve fournie). Poutine a annoncé des renforts non précisés."
       },
       "sources": [
        {
@@ -87,6 +75,27 @@
        {
         "name": "Al Jazeera",
         "url": "https://aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"
+       },
+       {
+        "name": "LRT, Budrys, 16 Dec",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "text": "UKR/FRA: on 16 Dec, after an Anti-Ballistic Missile Coalition meeting, Zelensky said Belgium and Canada joined and that FREYJA must be operational next year; Macron urged states holding interceptor stocks to supply them. Zelensky and Macron also said they aim to open two more EU negotiating clusters for Ukraine this year.",
+      "fr": {
+       "text": "UKR/FRA : le 16 déc., après une réunion de la Coalition antibalistique, Zelensky a dit que la Belgique et le Canada la rejoignent et que FREYJA doit être opérationnel l’an prochain ; Macron a appelé les États disposant de stocks d’intercepteurs à en fournir. Zelensky et Macron ont aussi dit viser l’ouverture de deux chapitres de négociation supplémentaires avec l’UE pour l’Ukraine cette année."
+      },
+      "sources": [
+       {
+        "name": "President of Ukraine, FREYJA",
+        "url": "https://www.president.gov.ua/en/news/nastupnij-rik-maye-stati-dijsno-spravzhnim-startom-dlya-anti-107845"
+       },
+       {
+        "name": "President of Ukraine, Macron meeting",
+        "url": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-z-emmanyuelem-makronom-pidsumk-107849"
        }
       ]
      },
