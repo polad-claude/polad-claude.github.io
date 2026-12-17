@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T05:43:00Z",
+ "updatedAt": "2026-12-17T05:39:55Z",
  "heading": "Chronologies",
  "fr": {
   "heading": "Chronologies"
@@ -209,6 +209,15 @@
      "sourceName": "EEAS; Council of the EU",
      "fr": {
       "text": "ACCORD POLITIQUE, ADOPTION FORMELLE NON CONFIRMÉE : lors du Conseil des affaires étrangères, les ministres concluent un accord politique sur le 22e paquet ; selon Kallas, il prolonge les sanctions économiques de l’UE de six mois à trois ans. Le Conseil inscrit aussi huit personnes et trois entités pour manipulation de l’information russe."
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "text": "The European Council conclusions welcome the agreement on the 22nd sanctions package and call for further measures on energy revenues, circumvention and the shadow fleet; Costa says “this week, we are adopting” the package. The pages read do not show formal adoption.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf",
+     "sourceName": "Council of the EU (EUCO conclusions; Costa remarks)",
+     "fr": {
+      "text": "Les conclusions du Conseil européen saluent l’accord sur le 22e paquet de sanctions et appellent à des mesures supplémentaires sur les revenus énergétiques, le contournement et la flotte fantôme ; Costa dit que « cette semaine, nous adoptons » le paquet. Les pages lues ne montrent pas l’adoption formelle."
      }
     }
    ]
