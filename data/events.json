@@ -114,6 +114,12 @@
   "fr": {
    "title": "Conseil européen (réduit à une journée ; dîner avec le Premier ministre indien Modi)",
    "place": "Bruxelles"
+  },
+  "outcome": {
+   "text": "The European Council reaffirmed support for Ukraine, urged Member States to increase bilateral support, in particular for air and missile defence, welcomed the agreement on the 22nd sanctions package and disbursements from the EUR 90 billion Ukraine Support Loan, and said it will revert to Ukraine’s financing gap at its next meeting. It strongly condemned Russia’s intensified and systematic hybrid threats and looked forward to opening the remaining accession clusters for Ukraine and Moldova by the end of the year. Costa said a decision on support for 2027 and beyond is expected at the January European Council and that the 22nd package is being adopted “this week”; the pages read do not show its formal adoption and do not mention a reparations loan.",
+   "date": "2026-12-16",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf",
+   "fr": "Le Conseil européen a réaffirmé son soutien à l’Ukraine, appelé les États membres à accroître leur soutien bilatéral, notamment en défense aérienne et antimissile, salué l’accord sur le 22e paquet de sanctions et les décaissements du prêt de soutien à l’Ukraine de 90 milliards d’euros, et indiqué qu’il reviendra sur le déficit de financement de l’Ukraine à sa prochaine réunion. Il a fermement condamné l’intensification et la systématisation des menaces hybrides russes et attend l’ouverture des derniers chapitres d’adhésion de l’Ukraine et de la Moldavie d’ici la fin de l’année. Costa a dit qu’une décision sur le soutien pour 2027 et au-delà est attendue au Conseil européen de janvier et que le 22e paquet est adopté « cette semaine » ; les pages lues ne montrent pas son adoption formelle ni ne mentionnent de prêt de réparations."
   }
  },
  {
@@ -208,6 +214,18 @@
   "fr": {
    "title": "Sommet de la Communauté politique européenne",
    "place": "Zurich"
+  }
+ },
+ {
+  "date": "2027-04-07",
+  "endDate": "2027-04-08",
+  "category": "nato",
+  "title": "NATO Foreign Ministers’ meeting",
+  "place": "Zagreb",
+  "url": "https://nato.int/en/news-and-events/articles/news/2026/12/16/croatia-to-host-the-next-meeting-of-nato-ministers-of-foreign-affairs",
+  "fr": {
+   "title": "Réunion des ministres des Affaires étrangères de l’OTAN",
+   "place": "Zagreb"
   }
  },
  {
