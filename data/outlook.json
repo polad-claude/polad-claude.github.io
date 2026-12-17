@@ -2,9 +2,9 @@
  {
   "weekStart": "2026-12-12",
   "weekEnd": "2026-12-18",
-  "updatedAt": "2026-12-14T06:34:50Z",
+  "updatedAt": "2026-12-17T06:29:08Z",
   "horizon": "to the end of January 2027",
-  "intro": "New edition for the week of 12–18 December, after the 11 Dec Trump–Putin call on holiday ceasefires. Four questions for the coming weeks, based on recent published analysis; likelihoods are our own and are stated in plain terms.",
+  "intro": "Edition for the week of 12–18 December, updated on 17 December after the G20 in Miami, the Russian announcement of three holiday ceasefires and the European Council of 16 December. Four questions for the coming weeks, based on recent published analysis; likelihoods are our own and are stated in plain terms.",
   "review": "Ceasefire (unlikely): no general ceasefire is in sight, but we did not foresee that a Trump–Putin call on 11 Dec would produce holiday pauses for 31 Dec–2 Jan and 6–8 Jan and a prisoner exchange on 15–16 Dec; the question is narrowed to those pauses. EU funding: the 17–18 Dec question was answered no on 10 Dec, and the January meeting still has no date. Hybrid pressure (likely): consistent with the Polish–Ukrainian action against an FSB- and GRU-linked sabotage network (arrests to 10 Dec) and a detention in ROU on 9 Dec. Interception over UKR (unlikely): confirmed in substance, with no allied position, and the question is retired; Moscow (unlikely to soften): still open, with Putin and Medvedev restating their aims on 10 and 12 Dec.",
   "cohesion": {
    "dimensions": [
@@ -12,25 +12,25 @@
      "key": "transatlantic",
      "name": "Transatlantic bond",
      "status": "amber",
-     "trend": "up",
-     "text": "The Senate passed a stopgap to 19 March on 11 Dec and President Trump said on 12 Dec he had signed it, removing the shutdown threat to US forces in Europe; the holiday ceasefires were settled in a bilateral Trump–Putin call on 11 Dec.",
+     "trend": "flat",
+     "text": "The final NDAA text released on 9 Dec keeps the 76,000 floor on US troops in Europe, pending passage, with a posture review due within weeks; at the G20 on 14 Dec President Trump said Ukraine shares responsibility for ending the war, while European leaders challenged Putin.",
      "sources": [
       {
-       "name": "KPBS (NPR), 11 Dec",
-       "url": "https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+       "name": "Stars and Stripes, 9 Dec",
+       "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html"
       },
       {
-       "name": "ABC News, 12 Dec",
-       "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+       "name": "tvn24 (Reuters), 14 Dec",
+       "url": "https://tvn24.pl/swiat/reuters-o-szczycie-g20-wladimir-putin-potepiony-wolodymyr-zelenski-pominiety-donald-trump-zje-kolacje-z-xi-jinpingiem-st9388320"
       },
       {
-       "name": "Meduza, 11 Dec",
-       "url": "https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin"
+       "name": "White House, 15 Dec",
+       "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/"
       }
      ],
      "fr": {
       "name": "Lien transatlantique",
-      "text": "Le Sénat a adopté le 11 déc. un financement provisoire jusqu’au 19 mars et le président Trump a dit le 12 déc. l’avoir signé, ce qui écarte la menace d’un « shutdown » pesant sur les forces américaines en Europe ; les cessez-le-feu des fêtes ont été arrêtés lors d’un appel bilatéral Trump–Poutine le 11 déc."
+      "text": "Le texte final du NDAA publié le 9 déc. maintient le plancher de 76 000 militaires américains en Europe, sous réserve de son adoption, une revue de posture étant attendue sous quelques semaines ; au G20 du 14 déc., le président Trump a dit que l’Ukraine partage la responsabilité de mettre fin à la guerre, tandis que les dirigeants européens ont interpellé Poutine."
      }
     },
     {
@@ -38,45 +38,49 @@
      "name": "European unity on Ukraine",
      "status": "amber",
      "trend": "flat",
-     "text": "The 27 EU ambassadors agreed the 22nd sanctions package on 11 Dec, pending formal adoption, but the €45 billion Ukraine loan for 2027 stays deferred with the budget talks to a meeting in the second half of January whose date is not yet set.",
+     "text": "The European Council of 16 Dec reaffirmed support for Ukraine and welcomed the 22nd sanctions package (political agreement on 14 Dec; formal adoption not yet shown), but deferred Ukraine’s 2027 financing gap to its next meeting, which has no official date.",
      "sources": [
       {
-       "name": "Eunews, 11 Dec",
-       "url": "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/"
+       "name": "European Council conclusions, 16 Dec",
+       "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf"
       },
       {
-       "name": "European Council statement, 10 Dec",
-       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
+       "name": "Costa press conference, 17 Dec",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/"
       },
       {
-       "name": "Agence Europe, 10 Dec",
-       "url": "https://agenceurope.eu/en/bulletin/article/14001/1/mff-2028-2034-surprise-postponement-of-17-december-european-council-summit-deepens-uncertainty-over-budget-timetable"
+       "name": "bne IntelliNews, 10 Dec",
+       "url": "https://www.intellinews.com/spains-handover-row-sinks-eu-budget-summit-pushes-e45bn-ukraine-loan-decision-to-january/"
       }
      ],
      "fr": {
       "name": "Unité européenne sur l’Ukraine",
-      "text": "Les 27 ambassadeurs de l’UE ont agréé le 22e paquet de sanctions le 11 déc., en attente d’adoption formelle, mais le prêt de 45 milliards d’euros pour l’Ukraine en 2027 reste reporté, avec les négociations budgétaires, à une réunion de la seconde quinzaine de janvier dont la date n’est pas encore fixée."
+      "text": "Le Conseil européen du 16 déc. a réaffirmé son soutien à l’Ukraine et salué le 22e paquet de sanctions (accord politique le 14 déc. ; adoption formelle pas encore constatée), mais a renvoyé le déficit de financement de l’Ukraine pour 2027 à sa prochaine réunion, qui n’a pas de date officielle."
      }
     },
     {
      "key": "east",
      "name": "Eastern flank solidarity",
      "status": "amber",
-     "trend": "flat",
-     "text": "POL and UKR are acting jointly against a sabotage network that UKR’s SBU says is run by the FSB and GRU, with two suspects detained in POL by 10 Dec; ROU detained a suspect on 9 Dec. Allies still have no common position on intercepting missiles over UKR.",
+     "trend": "up",
+     "text": "On 14 Dec the EU condemned a “persistent and co-ordinated” Russian hybrid campaign and listed eight individuals and three entities, the UK sanctioned FSB Centre 16, and on 16 Dec the European Council condemned Russia’s hybrid threats; allies still have no common position on intercepting missiles over UKR.",
      "sources": [
       {
-       "name": "Notes from Poland, 10 Dec",
-       "url": "https://notesfrompoland.com/2026/12/10/poland-detains-ukrainian-teen-in-operation-targeting-russian-spy-network-in-eu-and-ukraine/"
+       "name": "HR statement on behalf of the EU, 14 Dec",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/"
       },
       {
-       "name": "Mediafax (DIICOT), 10 Dec",
-       "url": "https://www.mediafax.ro/social/diicot-un-refugiat-ucrainean-si-un-cetatean-rus-cercetati-pentru-activitati-care-vizau-tehnica-militara-a-romaniei-si-a-aliatilor-23857526"
+       "name": "GOV.UK, 14 Dec",
+       "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+      },
+      {
+       "name": "European Council conclusions, 16 Dec",
+       "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf"
       }
      ],
      "fr": {
       "name": "Solidarité sur le flanc Est",
-      "text": "La POL et l’UKR agissent conjointement contre un réseau de sabotage que le SBU ukrainien dit piloté par le FSB et le GRU, deux suspects ayant été interpellés en POL au 10 déc. ; la ROU a interpellé un suspect le 9 déc. Les alliés n’ont toujours pas de position commune sur l’interception de missiles au-dessus de l’UKR."
+      "text": "Le 14 déc., l’UE a condamné une campagne hybride russe « persistante et coordonnée » et inscrit huit personnes et trois entités sur sa liste, le Royaume-Uni a sanctionné le Centre 16 du FSB, et le 16 déc. le Conseil européen a condamné les menaces hybrides russes ; les alliés n’ont toujours pas de position commune sur l’interception de missiles au-dessus de l’UKR."
      }
     },
     {
@@ -84,48 +88,45 @@
      "name": "Defence effort",
      "status": "green",
      "trend": "flat",
-     "text": "The Bundestag budget committee set GER’s 2027 defence ministry budget at €109.75 billion, up €27.1 billion (13 Nov); five allies agreed on 26 Nov to buy over 430 CV90 vehicles jointly; on 10 Dec President Macron cited a defence budget doubled in nearly ten years.",
+     "text": "The Bundestag budget committee set GER’s 2027 defence ministry budget at €109.75 billion (13 Nov); on 16 Dec BEL and CAN joined the Anti-Ballistic Missile Coalition, which aims to make the European FREYJA system operational in 2027.",
      "sources": [
       {
        "name": "Bundestag, 13 Nov",
        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-haushalt-1231890"
       },
       {
-       "name": "Anadolu Agency, 26 Nov",
-       "url": "https://www.aa.com.tr/en/europe/5-european-countries-join-forces-to-procure-bae-systems-combat-vehicles/4139348"
-      },
-      {
-       "name": "Élysée, 10 Dec",
-       "url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre"
+       "name": "President of Ukraine, 16 Dec",
+       "url": "https://www.president.gov.ua/en/news/nastupnij-rik-maye-stati-dijsno-spravzhnim-startom-dlya-anti-107845"
       }
      ],
      "fr": {
       "name": "Effort de défense",
-      "text": "La commission budgétaire du Bundestag a fixé le budget 2027 du ministère allemand de la Défense à 109,75 milliards d’euros, en hausse de 27,1 milliards (13 nov.) ; cinq alliés sont convenus le 26 nov. d’acheter conjointement plus de 430 véhicules CV90 ; le 10 déc., le président Macron a évoqué un budget de défense doublé en près de dix ans."
+      "text": "La commission budgétaire du Bundestag a fixé le budget 2027 du ministère allemand de la Défense à 109,75 milliards d’euros (13 nov.) ; le 16 déc., la BEL et le CAN ont rejoint la Coalition antibalistique, qui vise à rendre le système européen FREYJA opérationnel en 2027."
      }
     }
    ]
   },
   "questions": [
    {
-    "q": "Will both holiday ceasefires announced for 31 December–2 January and 6–8 January take effect and broadly hold, with no large-scale air strikes by either side during them?",
+    "q": "Will the three holiday ceasefires announced by Russia’s Ministry of Defence (24–26 December, 31 December–2 January and 6–8 January) take effect and broadly hold, with no large-scale air strikes by either side during them?",
     "likelihood": "likely",
     "analysts": [
      {
-      "who": "CIA Director Ratcliffe (as reported by ISW)",
-      "text": "assesses that Putin, expecting winter strikes to break Ukraine’s resilience,",
-      "quote": "remains unlikely to engage in meaningful peace negotiations until at least Spring 2027",
+      "who": "ISW / Critical Threats",
+      "text": "notes that the Kremlin agreed to three ceasefires totalling nine days, matching Zelensky’s 11 Dec proposal, but assesses that Putin, who restated preconditions at the G20, is",
+      "quote": "unserious about peace negotiations in the near term",
       "source": {
-       "name": "ISW, 6 Dec",
-       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-6-2026"
+       "name": "ISW, 14 Dec",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026"
       }
      },
      {
-      "who": "ISW / Critical Threats",
-      "text": "reads Medvedev’s call on 12 Dec to seize the “constitutionally-Russian” territories as evidence that Moscow’s negotiating position is unchanged and that it remains unwilling to make meaningful compromises; 151 drones were launched against UKR overnight on 11–12 Dec.",
+      "who": "OSW (Nieczypor, Goliszewski, Tarociński)",
+      "text": "count at least 855 strike and decoy drones and 33 Kh-101 missiles launched at UKR between 8 and 15 Dec, and point to Russian front-line claims distorted by",
+      "quote": "false reporting at various levels of the Russian chain of command",
       "source": {
-       "name": "ISW, 12 Dec",
-       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-12-2026"
+       "name": "OSW, 15 Dec",
+       "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-15/russias-difficulties-assessing-situation-front-line-day-1756-war"
       }
      },
      {
@@ -138,37 +139,38 @@
       }
      }
     ],
-    "divergence": "President Trump said Putin agreed to the two pauses and that a 24–26 Dec pause is “being considered by both sides” (Meduza and AP, 11 Dec); the Kremlin presents the pauses as Putin’s own proposal, each starting one minute past midnight (TASS, 11 Dec); Zelensky says UKR is ready for nine days on its side but that Russia “has not changed its attitude” (12 Dec).",
+    "divergence": "The Russian MoD set each pause from 00:01 Moscow time and warned of a “reasonable response” to Ukrainian violations (TASS, 14 Dec); the White House says the pauses begin on Christmas Eve at President Trump’s urging (15 Dec); Zelensky says the military parameters agreed with the US were still to come (14 Dec). A four-way meeting at Novaya Guta discussed the ceasefire behind closed doors (BelTA via TASS, 17 Dec).",
     "indicators": [
-     "whether the prisoner exchange planned for 15–16 Dec takes place at the announced scale",
-     "whether a 24–26 Dec pause is also agreed",
-     "the number of drones and missiles launched on the nights inside each window, and mutual accusations of violations",
-     "any monitoring or reporting arrangement agreed through the US channel"
+     "publication of matching orders by UKR’s General Staff and any monitoring or reporting arrangement through the US channel",
+     "the scale of Russian strikes on the nights of 22–23 Dec, just before the first window",
+     "drone and missile launches and mutual accusations of violations during 24–26 Dec",
+     "whether the prisoner exchange begun on 15 Dec is completed at the announced scale"
     ],
-    "judgement": "Likely, but only for the narrow test set here: both presidents and Kyiv have publicly committed, the windows are short, and Moscow has an interest in showing Washington goodwill at low cost. Front-line violations and disputed claims are near-certain, and a pause is not a step towards a general ceasefire, which we still see as unlikely by end-January (see the Moscow question). A failed or partial prisoner exchange on 15–16 Dec, or a large strike wave on the eve of 31 Dec, would lower this to even.",
+    "judgement": "Still likely, for this narrow test. The question now covers three windows, since the Russian MoD added 24–26 Dec on 14 Dec; Moscow, Kyiv and Washington have all committed publicly and the first stage of the exchange took place on 15 Dec. Front-line violations and disputed claims are near-certain, and the first window on 24–26 Dec will show whether the arrangement holds; a large strike wave during it, or a collapse of the exchange, would lower this to even.",
     "fr": {
-     "q": "Les deux cessez-le-feu des fêtes annoncés du 31 décembre au 2 janvier et du 6 au 8 janvier entreront-ils en vigueur et tiendront-ils dans l’ensemble, sans frappes aériennes massives de part et d’autre ?",
+     "q": "Les trois cessez-le-feu des fêtes annoncés par le ministère russe de la Défense (24–26 décembre, 31 décembre–2 janvier et 6–8 janvier) entreront-ils en vigueur et tiendront-ils dans l’ensemble, sans frappes aériennes massives de part et d’autre ?",
      "analysts": [
       {
-       "text": "estime que Poutine, comptant sur les frappes hivernales pour briser la résilience ukrainienne,",
-       "quote": "reste peu susceptible d’engager de véritables négociations de paix avant au moins le printemps 2027 (traduit de l’anglais)"
+       "text": "note que le Kremlin a accepté trois cessez-le-feu totalisant neuf jours, conformes à la proposition de Zelensky du 11 déc., mais estime que Poutine, qui a réaffirmé ses préalables au G20, n’est",
+       "quote": "pas sérieux quant à des négociations de paix à court terme (traduit de l’anglais)"
       },
       {
-       "text": "voit dans l’appel de Medvedev, le 12 déc., à s’emparer des territoires « constitutionnellement russes » la preuve que la position de négociation de Moscou est inchangée et qu’elle reste réticente à tout compromis significatif ; 151 drones ont été lancés contre l’UKR dans la nuit du 11 au 12 déc."
+       "text": "recensent au moins 855 drones d’attaque et leurres et 33 missiles Kh-101 lancés contre l’UKR entre le 8 et le 15 déc., et relèvent des affirmations russes sur le front faussées par",
+       "quote": "de faux comptes rendus à différents niveaux de la chaîne de commandement russe (traduit de l’anglais)"
       },
       {
        "text": "lit dans les propos de fin d’année de Poutine l’absence de terme territorial ou de calendrier, citant son avertissement selon lequel, tant que ses objectifs ne sont pas atteints,",
        "quote": "l’ordre d’arrêter ne sera pas donné (traduit de l’anglais)"
       }
      ],
-     "divergence": "Le président Trump a dit que Poutine avait accepté les deux pauses et qu’une pause du 24 au 26 déc. est « envisagée par les deux parties » (Meduza et AP, 11 déc.) ; le Kremlin présente ces pauses comme une proposition de Poutine, chacune débutant une minute après minuit (TASS, 11 déc.) ; Zelensky dit que l’UKR est prête à neuf jours de son côté mais que la Russie « n’a pas changé d’attitude » (12 déc.).",
+     "divergence": "Le ministère russe de la Défense a fixé chaque pause à partir de 00 h 01, heure de Moscou, et a averti d’une « réponse raisonnable » à toute violation ukrainienne (TASS, 14 déc.) ; la Maison-Blanche dit que les pauses commencent la veille de Noël à la demande du président Trump (15 déc.) ; Zelensky dit que les paramètres militaires convenus avec les États-Unis restaient à venir (14 déc.). Une réunion à quatre à Novaïa Gouta a abordé le cessez-le-feu à huis clos (BelTA via TASS, 17 déc.).",
      "indicators": [
-      "la tenue de l’échange de prisonniers prévu les 15 et 16 déc. à l’échelle annoncée",
-      "un éventuel accord sur une pause du 24 au 26 déc.",
-      "le nombre de drones et de missiles lancés les nuits comprises dans chaque fenêtre, et les accusations mutuelles de violations",
-      "tout dispositif de surveillance ou de signalement convenu par le canal américain"
+      "la publication d’ordres correspondants par l’état-major ukrainien et tout dispositif de surveillance ou de signalement passant par le canal américain",
+      "l’ampleur des frappes russes dans les nuits du 22 au 23 déc., juste avant la première fenêtre",
+      "les lancements de drones et de missiles et les accusations mutuelles de violations du 24 au 26 déc.",
+      "l’achèvement, à l’échelle annoncée, de l’échange de prisonniers commencé le 15 déc."
      ],
-     "judgement": "Probable, mais seulement au sens étroit retenu ici : les deux présidents et Kyïv se sont engagés publiquement, les fenêtres sont courtes et Moscou a intérêt à montrer à peu de frais sa bonne volonté à Washington. Des violations sur la ligne de front et des accusations contradictoires sont quasi certaines, et une pause n’est pas un pas vers un cessez-le-feu général, que nous jugeons toujours peu probable d’ici fin janvier (voir la question sur Moscou). Un échange de prisonniers manqué ou partiel les 15 et 16 déc., ou une vague de frappes massive à la veille du 31 déc., ramènerait cette appréciation à « incertain »."
+     "judgement": "Toujours probable, au sens étroit retenu ici. La question couvre désormais trois fenêtres, le ministère russe de la Défense ayant ajouté le 24–26 déc. le 14 déc. ; Moscou, Kyïv et Washington se sont engagés publiquement et le premier volet de l’échange a eu lieu le 15 déc. Des violations sur la ligne de front et des accusations contradictoires sont quasi certaines, et la première fenêtre, du 24 au 26 déc., montrera si le dispositif tient ; une vague de frappes massive pendant celle-ci, ou l’échec de l’échange, ramènerait l’appréciation à « incertain »."
     }
    },
    {
@@ -194,14 +196,14 @@
       }
      }
     ],
-    "divergence": "Commissioner Dombrovskis said Ukraine’s finances are not threatened because €45 billion for next year already exists within the €90 billion loan for 2026–27, while a senior official said the new loan is politically linked to the budget for some member states; Chancellor Merz is “convinced” of success in the new year, whereas President Macron had said he would not be in a position to conclude an agreement after 31 December (all as reported by Agence Europe, 10 Dec).",
+    "divergence": "President Costa said on 16 Dec that a decision on support for 2027 and beyond is expected at the January European Council, but the Council calendar read in this run lists no January summit and shows an informal leaders’ retreat on 5 Feb; as reported by bne IntelliNews (10 Dec), GER and NLD tie the loan to the 2028–2034 budget, and SVK, HUN and CZE stay out of it.",
     "indicators": [
-     "the official date of the special European Council (announced only as “second half of January”)",
-     "the formation of a Spanish government with full powers",
-     "whether France takes part in a January agreement",
-     "a Costa proposal that separates Ukraine’s 2027 loan from the 2028–2034 budget, or a bridging use of the existing €90 billion loan"
+     "an official date for the January European Council on consilium.europa.eu",
+     "the formation of a Spanish government with full powers (new parliament sits on 23 Dec, as reported)",
+     "whether the Ukraine loan is separated from the 2028–2034 budget talks",
+     "the formal adoption of the 22nd sanctions package as a sign of the Council’s pace"
     ],
-    "judgement": "Lowered from even to unlikely. No date has been set, the budget package still depends on Spain’s caretaker status and, as reported, on French reservations, and the Commission’s view that 2027 needs are partly covered reduces the pressure to decide in January. A dated summit with a separate Ukraine track would raise this to even; a slip of the budget meeting into February would make it very unlikely.",
+    "judgement": "Still unlikely. The European Council of 16 Dec only promised to revert to Ukraine’s financing gap at its next meeting; that meeting has no official date, and if it is the 5 Feb retreat the decision falls after the horizon. Spain’s new government is not expected before early January, as reported. An official January date with a separate Ukraine track would raise this to even.",
     "fr": {
      "q": "Les dirigeants de l’UE s’accorderont-ils d’ici le 31 janvier 2027 sur le prêt supplémentaire de 45 milliards d’euros pour les besoins de l’Ukraine en 2027 ?",
      "analysts": [
@@ -214,20 +216,38 @@
        "quote": "devraient persister ou s’aggraver (traduit de l’anglais)."
       }
      ],
-     "divergence": "Le commissaire Dombrovskis a dit que les finances de l’Ukraine ne sont pas menacées, puisque 45 milliards d’euros pour l’an prochain existent déjà dans le prêt de 90 milliards pour 2026–2027, tandis qu’un haut responsable a indiqué que le nouveau prêt est politiquement lié au budget pour certains États membres ; le chancelier Merz se dit « convaincu » d’un succès dans la nouvelle année, alors que le président Macron avait dit qu’il ne serait pas en mesure de conclure un accord après le 31 décembre (selon Agence Europe, 10 déc.).",
+     "divergence": "Le président Costa a dit le 16 déc. qu’une décision sur le soutien pour 2027 et au-delà est attendue au Conseil européen de janvier, mais le calendrier du Conseil consulté lors de cette mise à jour ne mentionne aucun sommet en janvier et indique une retraite informelle des dirigeants le 5 févr. ; selon bne IntelliNews (10 déc.), la GER et les Pays-Bas lient le prêt au budget 2028–2034, et la SVK, la HUN et la CZE n’y participent pas.",
      "indicators": [
-      "la date officielle du Conseil européen extraordinaire (annoncé seulement pour la « seconde quinzaine de janvier »)",
-      "la formation d’un gouvernement espagnol de plein exercice",
-      "la participation de la France à un accord en janvier",
-      "une proposition de M. Costa dissociant le prêt 2027 à l’Ukraine du budget 2028–2034, ou un recours transitoire au prêt existant de 90 milliards d’euros"
+      "une date officielle du Conseil européen de janvier sur consilium.europa.eu",
+      "la formation d’un gouvernement espagnol de plein exercice (le nouveau Parlement siège le 23 déc., selon la presse)",
+      "la dissociation éventuelle du prêt à l’Ukraine des négociations sur le budget 2028–2034",
+      "l’adoption formelle du 22e paquet de sanctions, indicateur du rythme du Conseil"
      ],
-     "judgement": "Abaissé d’« incertain » à « peu probable ». Aucune date n’est fixée, le paquet budgétaire dépend toujours du statut intérimaire du gouvernement espagnol et, selon la presse, de réserves françaises, et l’appréciation de la Commission selon laquelle les besoins de 2027 sont en partie couverts réduit la pression pour décider en janvier. Un sommet daté assorti d’un volet ukrainien distinct ramènerait l’appréciation à « incertain » ; un glissement de la réunion budgétaire en février la rendrait très peu probable."
+     "judgement": "Toujours peu probable. Le Conseil européen du 16 déc. s’est borné à promettre de revenir sur le déficit de financement de l’Ukraine à sa prochaine réunion ; celle-ci n’a pas de date officielle et, s’il s’agit de la retraite du 5 févr., la décision tomberait après l’horizon. Le nouveau gouvernement espagnol n’est pas attendu avant début janvier, selon la presse. Une date officielle en janvier assortie d’un volet ukrainien distinct ramènerait l’appréciation à « incertain »."
     }
    },
    {
     "q": "Will Russian hybrid pressure on European NATO states increase over the winter?",
     "likelihood": "likely",
     "analysts": [
+     {
+      "who": "EU High Representative, on behalf of the EU",
+      "text": "lists incidents that national authorities attributed to Russia in 2026, from Leipzig airport to Estonia and Brașov, and calls them",
+      "quote": "part of a persistent and co-ordinated hybrid campaign",
+      "source": {
+       "name": "HR statement on behalf of the EU, 14 Dec",
+       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/"
+      }
+     },
+     {
+      "who": "RUSI (Zoe Neiman, Natia Seskuria)",
+      "text": "argue that EST’s border closure is a limited, reactive response, that Russia is adapting by recruiting people already in Europe, and that the closure is",
+      "quote": "a signal and a first step",
+      "source": {
+       "name": "RUSI, 7 Dec",
+       "url": "https://www.rusi.org/explore-our-research/publications/commentary/estonias-border-closure-and-limits-europes-reactive-approach"
+      }
+     },
      {
       "who": "IISS",
       "text": "finds that European services are foiling more plots but that",
@@ -236,43 +256,40 @@
        "name": "IISS press release, Nov 2026",
        "url": "https://www.iiss.org/press/2026/11/russian-sabotage-in-europe-growing-more-capable-even-as-more-plots-are-foiled-iiss-finds/"
       }
-     },
-     {
-      "who": "ISW / Critical Threats",
-      "text": "calls false Medvedev’s claim of 12 Dec that Russia is not interested in conflict with Europe, citing Russian sabotage, drone incursions and other actions against NATO states.",
-      "source": {
-       "name": "ISW, 12 Dec",
-       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-12-2026"
-      }
      }
     ],
-    "divergence": "Moscow denies hostile intent towards Europe (Medvedev, 12 Dec, as reported by ISW), while UKR’s SBU attributes the “Proxy Break” network, active in POL, the Baltic states, ROU, CZE and GER, to the FSB and GRU (as reported by Notes from Poland, 10 Dec); in ROU, prosecutors have not attributed the 9 Dec case to the Russian state.",
+    "divergence": "Moscow denies hostile intent (Medvedev, 12 Dec, as reported by ISW; Nebenzya, 14 Dec: “no interests in Europe other than establishing genuine cooperation”, TASS); LTU’s foreign minister says Russia tried to organise false-flag operations from Kaliningrad (LRT, 16 Dec, no evidence given), while LTU’s military does not support Kyiv’s claim of a planned 40,000-strong build-up there (LRT, 14 Dec).",
     "indicators": [
      "further arrests or official attributions in POL, the Baltic states, ROU, GER and the UK",
-     "drone incursions, reconnaissance flights and GPS interference around the Baltic",
-     "whether Russian hybrid activity pauses or continues during the holiday ceasefires",
-     "a coordinated European response (sanctions on sabotage networks, Schengen access rules)"
+     "drone incursions, GPS interference and incidents around Kaliningrad and the Baltic Sea",
+     "whether hybrid activity pauses or continues during the holiday ceasefires",
+     "follow-up EU listings or Schengen measures after the 14 Dec decisions"
     ],
-    "judgement": "Still likely: the dismantling of a network that UKR says is run by Russian services across several allied states, and a new case in ROU, show sustained activity, and the holiday pauses cover strikes on UKR, not actions in Europe. More arrests also reflect better detection, so a count of cases overstates the trend. A clear fall in attributed incidents through January would change this view.",
+    "judgement": "Still likely. The EU’s 14 Dec statement records a sustained, attributed campaign across several member states, and the holiday pauses cover strikes on UKR, not actions in Europe. More attributions also reflect better detection and greater political will to name Russia, so the count of cases overstates the trend. A clear fall in attributed incidents through January would change this view.",
     "fr": {
      "q": "La pression hybride russe sur les États européens de l’OTAN s’accentuera-t-elle cet hiver ?",
      "analysts": [
       {
-       "text": "constate que les services européens déjouent davantage de projets, mais que",
-       "quote": "la campagne de sabotage russe en Europe est devenue plus performante au cours de l’année écoulée (traduit de l’anglais)"
+       "text": "énumère des incidents que les autorités nationales ont attribués à la Russie en 2026, de l’aéroport de Leipzig à l’Estonie et à Brașov, et y voit",
+       "quote": "une partie d’une campagne hybride persistante et coordonnée (traduit de l’anglais)"
       },
       {
-       "text": "juge fausse l’affirmation de Medvedev, le 12 déc., selon laquelle la Russie ne cherche pas de conflit avec l’Europe, en citant les sabotages, les incursions de drones et d’autres actions russes contre des États de l’OTAN."
+       "text": "estiment que la fermeture de la frontière par l’EST est une réponse limitée et réactive, que la Russie s’adapte en recrutant des personnes déjà présentes en Europe, et que cette fermeture est",
+       "quote": "un signal et un premier pas (traduit de l’anglais)"
+      },
+      {
+       "text": "constate que les services européens déjouent davantage de projets, mais que",
+       "quote": "la campagne de sabotage russe en Europe est devenue plus performante au cours de l’année écoulée (traduit de l’anglais)"
       }
      ],
-     "divergence": "Moscou nie toute intention hostile envers l’Europe (Medvedev, 12 déc., selon l’ISW), tandis que le SBU ukrainien attribue au FSB et au GRU le réseau « Proxy Break », actif en POL, dans les États baltes, en ROU, en CZE et en GER (selon Notes from Poland, 10 déc.) ; en ROU, le parquet n’a pas attribué l’affaire du 9 déc. à l’État russe.",
+     "divergence": "Moscou nie toute intention hostile (Medvedev, 12 déc., selon l’ISW ; Nebenzia, 14 déc. : « aucun intérêt en Europe autre que l’établissement d’une véritable coopération », TASS) ; le ministre lituanien des Affaires étrangères affirme que la Russie a tenté d’organiser des opérations sous fausse bannière depuis Kaliningrad (LRT, 16 déc., sans preuve fournie), tandis que l’armée lituanienne n’étaye pas l’affirmation de Kyïv sur un renforcement prévu de 40 000 hommes (LRT, 14 déc.).",
      "indicators": [
       "de nouvelles arrestations ou attributions officielles en POL, dans les États baltes, en ROU, en GER et au Royaume-Uni",
-      "incursions de drones, vols de reconnaissance et brouillage GPS autour de la Baltique",
-      "la suspension ou la poursuite de l’activité hybride russe pendant les cessez-le-feu des fêtes",
-      "une réponse européenne coordonnée (sanctions contre les réseaux de sabotage, règles d’accès à l’espace Schengen)"
+      "incursions de drones, brouillage GPS et incidents autour de Kaliningrad et de la mer Baltique",
+      "la suspension ou la poursuite de l’activité hybride pendant les cessez-le-feu des fêtes",
+      "de nouvelles inscriptions sur les listes de l’UE ou des mesures Schengen après les décisions du 14 déc."
      ],
-     "judgement": "Toujours probable : le démantèlement d’un réseau que l’UKR dit piloté par les services russes dans plusieurs États alliés, et une nouvelle affaire en ROU, montrent une activité soutenue, et les pauses des fêtes portent sur les frappes contre l’UKR, non sur les actions en Europe. La hausse des arrestations reflète aussi une meilleure détection, si bien qu’un simple décompte des affaires surestime la tendance. Une nette baisse des incidents attribués d’ici janvier modifierait cette appréciation."
+     "judgement": "Toujours probable. La déclaration de l’UE du 14 déc. constate une campagne soutenue et attribuée dans plusieurs États membres, et les pauses des fêtes portent sur les frappes contre l’UKR, non sur les actions en Europe. La hausse des attributions reflète aussi une meilleure détection et une volonté politique accrue de désigner la Russie, si bien que le décompte des affaires surestime la tendance. Une nette baisse des incidents attribués d’ici janvier modifierait cette appréciation."
     }
    },
    {
@@ -280,138 +297,137 @@
     "likelihood": "unlikely",
     "analysts": [
      {
-      "who": "Presidential aide Ushakov (TASS, 11 Dec)",
-      "text": "says Putin proposed a New Year ceasefire (31 Dec–2 Jan), an Orthodox Christmas ceasefire (6–8 Jan) and a large prisoner exchange on 15–16 Dec, and that President Trump backed them immediately.",
-      "quote": "Supported our proposal at once.",
+      "who": "Russian Ministry of Defence (TASS, 14 Dec)",
+      "text": "announces three ceasefires (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan), each from 00:01 Moscow time, with a halt to strikes across UKR, and warns of a “reasonable response” to violations.",
+      "quote": "a ceasefire will be in effect during the New Year's and Christmas holidays",
       "source": {
-       "name": "TASS, 11 Dec",
-       "url": "https://tass.com/politics/2233929"
+       "name": "TASS, 14 Dec",
+       "url": "https://tass.com/defense/2234671"
       }
      },
      {
-      "who": "President Putin (TASS, 10 Dec, year-end Direct Line)",
-      "text": "says Russia would sign security guarantees as part of a settlement, while warning adversaries not to provoke Russia and that",
-      "quote": "it would be better not to violate these guarantees",
+      "who": "Kremlin spokesman Peskov (TASS, 14 Dec)",
+      "text": "says, before the MoD announcement covered it, that Moscow would state its position on a Catholic Christmas pause when ready, and that the US has not answered a proposed reconstruction fund.",
+      "quote": "As soon as the Russian side is ready, a corresponding statement will be made.",
       "source": {
-       "name": "TASS, 10 Dec",
-       "url": "https://tass.com/politics/2232447"
+       "name": "TASS, 14 Dec",
+       "url": "https://tass.com/politics/2234601"
       }
      },
      {
-      "who": "Special envoy Dmitriev (TASS, 12 Dec)",
-      "text": "presents the holiday ceasefire and the prisoner exchange as the result of the presidents’ call.",
-      "quote": "Major humanitarian breakthroughs from President Putin and President Trump's call",
+      "who": "Foreign Minister Lavrov (TASS, 16 Dec)",
+      "text": "says Moscow invited German, French and UK national security advisers to Moscow to clarify Europe’s position, that they proposed a neutral-country meeting with the Americans and Ukrainians instead, and calls this impolite.",
+      "quote": "How impolite.",
       "source": {
-       "name": "TASS, 12 Dec",
-       "url": "https://tass.com/politics/2233967"
+       "name": "TASS, 16 Dec",
+       "url": "https://tass.com/politics/2235779"
       }
      },
      {
-      "who": "Security Council Deputy Chairman Medvedev (as reported by ISW, 12 Dec)",
-      "text": "repeats that Russian forces should take the “constitutionally-Russian” territories of Ukraine, while claiming Russia is",
-      "quote": "not interested in any military conflict with Europe",
+      "who": "UN Ambassador Nebenzya (TASS, 14 Dec)",
+      "text": "says Russia is ready to put security guarantees in writing, while warning that Western signatures may not last.",
+      "quote": "We are prepared to formalize security guarantees for everyone",
       "source": {
-       "name": "ISW, 12 Dec",
-       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-12-2026"
+       "name": "TASS, 14 Dec",
+       "url": "https://tass.com/politics/2235001"
       }
      },
      {
-      "who": "Kremlin spokesman Peskov (TASS, 9 Dec)",
-      "text": "declines to say whether contacts with Europeans continue, after confirming the 8 Dec Ushakov–Kushner call on a possible European role in talks.",
-      "quote": "We have nothing to add so far",
+      "who": "President Putin, G20 video address of 14 Dec (as reported by the Atlantic Council, 15 Dec)",
+      "text": "rejects the “invasion” label, ties any agreement to Ukraine’s Constitutional Court and vows to complete the capture of Zaporizhzhia Oblast.",
+      "quote": "We will continue until we all reach victory.",
       "source": {
-       "name": "TASS, 9 Dec",
-       "url": "https://tass.com/politics/2231933"
+       "name": "Atlantic Council, 15 Dec",
+       "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
+      }
+     },
+     {
+      "who": "ISW / Critical Threats",
+      "text": "says Putin used the G20 to restate",
+      "quote": "unexecutable demands of Ukraine as preconditions for a peace agreement",
+      "source": {
+       "name": "ISW, 14 Dec",
+       "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026"
+      }
+     },
+     {
+      "who": "Atlantic Council (Peter Dickinson)",
+      "text": "argues that Putin’s G20 address contradicts US assessments that Russia’s territorial demands are limited to Donbas and shows him as the main obstacle to a settlement.",
+      "source": {
+       "name": "Atlantic Council, 15 Dec",
+       "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace/"
       }
      },
      {
       "who": "Carnegie Russia Eurasia Center (Tatiana Stanovaya)",
-      "text": "reads Putin’s year-end remarks as seeking a seat at the table on European security on Moscow’s terms, with Europe’s support for Ukraine as the key to ending the war, and judges the Western hope",
+      "text": "reads Putin’s year-end remarks as seeking negotiation on Moscow’s terms, backed by the threat of escalation, and judges the Western hope",
       "quote": "that Russia will alter its position—is impossible",
       "source": {
        "name": "Carnegie Politika, 11 Dec",
        "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/12/russia-putin-press-conference-meaning"
       }
-     },
-     {
-      "who": "ICDS (Kristi Raik)",
-      "text": "argues that Europe lacks the leverage to make Russia negotiate seriously and should raise pressure and set its own agenda, while",
-      "quote": "Moscow knows that a peace agreement will eventually require Europe's participation",
-      "source": {
-       "name": "ICDS, 8 Dec",
-       "url": "https://icds.ee/en/europe-still-lets-russia-and-the-us-frame-the-ukraine-peace-process-can-it-grab-the-initiative/"
-      }
-     },
-     {
-      "who": "ECFR (Anton Barbashin)",
-      "text": "argues that the Abu Dhabi talks showed Moscow seeking to revise Europe’s post-Cold War security order, with Ukraine as the entry point.",
-      "quote": "Ukraine is not the end goal but the way into a much larger bargain.",
-      "source": {
-       "name": "ECFR, 13 Nov",
-       "url": "https://ecfr.eu/article/more-than-ukraine-how-the-abu-dhabi-talks-laid-bare-russias-priorities/"
-      }
      }
     ],
-    "divergence": "Moscow’s stated line (attributed above) combines humanitarian gestures agreed with Washington and readiness to sign security guarantees with unchanged territorial aims and no answer on European participation; Western analysts read this as a bet on time and on Europe’s will. The Russian statements are positions, not established facts; Kyiv says Russia’s attitude has not changed (12 Dec).",
+    "divergence": "Moscow’s stated line (attributed above) combines holiday pauses agreed through Washington and an offer of written guarantees with unchanged territorial aims and a Moscow-only channel for Europeans; European leaders say they are ready for talks in a neutral country (Merz, as reported by TASS, 15 Dec). The Russian statements are positions, not established facts.",
     "indicators": [
-     "whether the 15–16 Dec exchange and the holiday pauses are carried out as announced",
+     "whether the 24–26 Dec pause is observed by both sides",
      "a date and venue for the next trilateral round, and whether European delegates are admitted",
-     "any change in how Moscow describes its demands on NATO’s posture and on Donetsk Oblast",
+     "any change in how Moscow describes its demands on NATO’s posture, Donetsk and Zaporizhzhia",
      "the nightly scale of Russian strikes outside the holiday windows",
      "new US pressure on Moscow or Kyiv that changes the cost–benefit balance"
     ],
-    "judgement": "OUR READING OF MOSCOW’S CALCULATION (our own inference, informed by the Russian statements attributed above and by Western analysis). (1) Time and leverage: Moscow appears to believe time favours it; Putin (10 Dec) and Medvedev (12 Dec) restated territorial aims, strikes of 150 drones a night continue, and holiday gestures agreed directly with Washington help keep the US engaged at little cost. (2) Costs and constraints: stalled advances on several axes, new Western long-range and air-defence deliveries, a US stopgap that removes a near-term funding lapse, and the 22nd EU sanctions package. (3) Preferred course: trade short, reversible humanitarian steps for US goodwill, keep Europeans out of the room or as listeners, tie any deal to Europe’s security order, and press Europe through deniable hybrid action and nuclear rhetoric rather than open confrontation. Our probabilities to 31 January 2027 (judgemental ranges, not a model): Moscow publicly softens its NATO-rollback or Donetsk demands: 5–10% (unchanged). A general, open-ended ceasefire in effect (beyond the holiday pauses): 5–10% (unchanged). The two holiday pauses take effect and broadly hold: 60–70% (new; agreed in the 11 Dec Trump–Putin call). Agreement to a dated new round of talks: 30–40% (was 25–35%; the 11 Dec call produced concrete agreements and a scheduled exchange). Formal acceptance of European delegates at the table: 10–15% (unchanged; no Russian answer since 9 Dec). Continued nightly strikes of 100+ drones on several occasions: about 90% (unchanged; 151 drones on 11–12 Dec). More Russian missiles or drones entering allied airspace: about 85% (unchanged). An increase in deniable hybrid incidents: about 70% (unchanged). Continued nuclear signalling in rhetoric: about 85% (was about 80%; Putin’s 10 Dec remarks, read by Stanovaya as a readiness to cross the nuclear threshold). A deliberate overt attack on NATO territory: below 3%. Use of a nuclear weapon: below 1%. These figures would move up on a US–Russia arrangement that excludes Europe or a breakdown of the holiday pauses, and down on a visible Russian battlefield setback, sharper US pressure on Moscow, or a dated round of talks with Europeans present.",
+    "judgement": "OUR READING OF MOSCOW’S CALCULATION (our own inference, informed by the Russian statements attributed above and by Western analysis). (1) Time and leverage: Moscow appears to believe time favours it; at the G20 on 14 Dec Putin restated preconditions on Ukraine’s legitimacy and, as reported by the Atlantic Council, vowed to continue to victory, while drone strikes continued at more than 100 a night (123 on 13–14 Dec, per ISW). (2) Costs and constraints: European leaders confronted Putin at the G20, the EU agreed a 22nd sanctions package and new hybrid listings on 14 Dec, the Anti-Ballistic Missile Coalition widened on 16 Dec, and OSW reports unreliable Russian front-line reporting. (3) Preferred course: trade short, reversible humanitarian pauses for US goodwill, offer written ‘guarantees’ (Nebenzya, 14 Dec) without changing territorial aims, and engage Europeans only on its terms, by inviting their advisers to Moscow rather than meeting in a neutral country (Lavrov, 16 Dec). Our probabilities to 31 January 2027 (judgemental ranges, not a model): Moscow publicly softens its NATO-rollback or territorial demands: 5–10% (unchanged; Putin’s G20 address restated them). A general, open-ended ceasefire in effect (beyond the holiday pauses): 5–10% (unchanged). The holiday pauses take effect and broadly hold: 60–70% (unchanged; now three windows, after the Russian MoD added 24–26 Dec on 14 Dec). Agreement to a dated new round of talks: 30–40% (unchanged; a four-way meeting at Novaya Guta on 17 Dec discussed the ceasefire, but no date for political talks). Formal acceptance of European delegates at the table: 10–15% (unchanged; Lavrov’s 16 Dec invitation to Moscow is a bilateral channel, not acceptance at the table). Continued nightly strikes of 100+ drones on several occasions: about 90% (unchanged; 123 drones on 13–14 Dec). More Russian missiles or drones entering allied airspace: about 85% (unchanged). An increase in deniable hybrid incidents: about 70% (unchanged). Continued nuclear signalling in rhetoric: about 85% (unchanged). A deliberate overt attack on NATO territory: below 3%. Use of a nuclear weapon: below 1%. These figures would move up on a US–Russia arrangement that excludes Europe or a breakdown of the 24–26 Dec pause, and down on a visible Russian battlefield setback, sharper US pressure on Moscow, or a dated round of talks with Europeans present.",
     "fr": {
      "q": "Vu de Moscou : la Russie assouplira-t-elle ses exigences de fond sur l’OTAN et l’Ukraine avant fin janvier 2027 ?",
      "analysts": [
       {
-       "text": "dit que Poutine a proposé un cessez-le-feu du Nouvel An (31 déc.–2 janv.), un cessez-le-feu du Noël orthodoxe (6–8 janv.) et un vaste échange de prisonniers les 15 et 16 déc., et que le président Trump les a aussitôt soutenus.",
-       "quote": "A soutenu notre proposition immédiatement. (traduit de l’anglais)"
+       "text": "annonce trois cessez-le-feu (24–26 déc., 31 déc.–2 janv., 6–8 janv.), chacun à partir de 00 h 01, heure de Moscou, avec l’arrêt des frappes sur l’ensemble de l’UKR, et avertit d’une « réponse raisonnable » en cas de violation.",
+       "quote": "un cessez-le-feu sera en vigueur pendant les fêtes du Nouvel An et de Noël (traduit de l’anglais)"
       },
       {
-       "text": "dit que la Russie signerait des garanties de sécurité dans le cadre d’un règlement, tout en avertissant ses adversaires de ne pas provoquer la Russie et qu’",
-       "quote": "il vaudrait mieux ne pas violer ces garanties (traduit de l’anglais)"
+       "text": "dit, avant que l’annonce du ministère de la Défense ne la couvre, que Moscou ferait connaître sa position sur une pause pour le Noël catholique le moment venu, et que les États-Unis n’ont pas répondu à un projet de fonds de reconstruction.",
+       "quote": "Dès que la partie russe sera prête, une déclaration sera faite. (traduit de l’anglais)"
       },
       {
-       "text": "présente le cessez-le-feu des fêtes et l’échange de prisonniers comme le fruit de l’appel entre les présidents.",
-       "quote": "Des avancées humanitaires majeures issues de l’appel entre les présidents Poutine et Trump (traduit de l’anglais)"
+       "text": "dit que Moscou a invité les conseillers à la sécurité nationale allemand, français et britannique à Moscou pour clarifier la position européenne, qu’ils ont proposé à la place une réunion dans un pays neutre avec les Américains et les Ukrainiens, et juge cela impoli.",
+       "quote": "Quelle impolitesse. (traduit de l’anglais)"
       },
       {
-       "text": "répète que les forces russes doivent prendre les territoires « constitutionnellement russes » de l’Ukraine, tout en affirmant que la Russie n’a",
-       "quote": "aucun intérêt à un conflit militaire avec l’Europe (traduit de l’anglais)"
+       "text": "dit que la Russie est prête à mettre des garanties de sécurité par écrit, tout en avertissant que les signatures occidentales pourraient ne pas durer.",
+       "quote": "Nous sommes prêts à formaliser des garanties de sécurité pour tous (traduit de l’anglais)"
       },
       {
-       "text": "refuse de dire si les contacts avec les Européens se poursuivent, après avoir confirmé l’appel Ouchakov–Kushner du 8 déc. sur un éventuel rôle européen dans les pourparlers.",
-       "quote": "Nous n’avons rien à ajouter pour l’instant (traduit de l’anglais)"
+       "text": "rejette le terme d’« invasion », lie tout accord à la Cour constitutionnelle ukrainienne et promet d’achever la prise de l’oblast de Zaporijjia.",
+       "quote": "Nous continuerons jusqu’à ce que nous atteignions tous la victoire. (traduit de l’anglais)"
       },
       {
-       "text": "lit dans les propos de fin d’année de Poutine la volonté d’obtenir une place à la table de la sécurité européenne aux conditions de Moscou, le soutien européen à l’Ukraine étant la clé de la fin de la guerre, et juge l’espoir occidental",
+       "text": "estime que Poutine a profité du G20 pour réaffirmer",
+       "quote": "des exigences inexécutables envers l’Ukraine comme préalables à un accord de paix (traduit de l’anglais)"
+      },
+      {
+       "text": "estime que le discours de Poutine au G20 contredit les évaluations américaines selon lesquelles les exigences territoriales russes se limitent au Donbass, et montre qu’il est le principal obstacle à un règlement.",
+       "quote": null
+      },
+      {
+       "text": "lit dans les propos de fin d’année de Poutine la volonté de négocier aux conditions de Moscou, sous la menace d’une escalade, et juge l’espoir occidental",
        "quote": "que la Russie modifie sa position est impossible (traduit de l’anglais)"
-      },
-      {
-       "text": "estime que l’Europe n’a pas le levier nécessaire pour amener la Russie à négocier sérieusement et devrait accroître la pression et fixer son propre agenda, tout en notant que",
-       "quote": "Moscou sait qu’un accord de paix exigera à terme la participation de l’Europe (traduit de l’anglais)"
-      },
-      {
-       "text": "soutient que les pourparlers d’Abou Dhabi ont montré que Moscou cherche à réviser l’ordre de sécurité européen de l’après-guerre froide, l’Ukraine servant de point d’entrée.",
-       "quote": "L’Ukraine n’est pas le but final, mais la porte d’un marchandage bien plus large. (traduit de l’anglais)"
       }
      ],
-     "divergence": "La ligne affichée par Moscou (attribuée ci-dessus) associe des gestes humanitaires convenus avec Washington et une disposition à signer des garanties de sécurité à des objectifs territoriaux inchangés, sans réponse sur la participation européenne ; les analystes occidentaux y voient un pari sur le temps et sur la volonté de l’Europe. Les déclarations russes sont des positions, non des faits établis ; Kyïv estime que l’attitude de la Russie n’a pas changé (12 déc.).",
+     "divergence": "La ligne affichée par Moscou (attribuée ci-dessus) associe des pauses des fêtes convenues par l’intermédiaire de Washington et une offre de garanties écrites à des objectifs territoriaux inchangés et à un canal réservé à Moscou pour les Européens ; les dirigeants européens se disent prêts à des pourparlers dans un pays neutre (Merz, selon TASS, 15 déc.). Les déclarations russes sont des positions, non des faits établis.",
      "indicators": [
-      "la réalisation de l’échange des 15 et 16 déc. et des pauses des fêtes comme annoncé",
+      "le respect par les deux parties de la pause du 24–26 déc.",
       "une date et un lieu pour le prochain cycle trilatéral, et l’admission ou non de délégués européens",
-      "toute évolution dans la manière dont Moscou formule ses exigences sur le dispositif de l’OTAN et sur l’oblast de Donetsk",
+      "toute évolution dans la manière dont Moscou formule ses exigences sur le dispositif de l’OTAN, le Donetsk et Zaporijjia",
       "l’ampleur des frappes nocturnes russes en dehors des fenêtres des fêtes",
       "une nouvelle pression américaine sur Moscou ou Kyïv modifiant l’équilibre coûts-avantages"
      ],
-     "judgement": "NOTRE LECTURE DU CALCUL DE MOSCOU (notre propre déduction, éclairée par les déclarations russes attribuées ci-dessus et par l’analyse occidentale). (1) Temps et levier : Moscou semble estimer que le temps joue pour elle ; Poutine (10 déc.) et Medvedev (12 déc.) ont réaffirmé leurs objectifs territoriaux, les frappes de 150 drones par nuit se poursuivent et des gestes des fêtes convenus directement avec Washington aident à garder les États-Unis engagés à peu de frais. (2) Coûts et contraintes : avancées bloquées sur plusieurs axes, nouvelles livraisons occidentales de frappe à longue portée et de défense aérienne, un financement provisoire américain qui écarte une interruption à court terme, et le 22e paquet de sanctions de l’UE. (3) Ligne privilégiée : échanger des gestes humanitaires courts et réversibles contre la bienveillance américaine, tenir les Européens hors de la salle ou comme simples auditeurs, lier tout accord à l’ordre de sécurité européen, et faire pression sur l’Europe par des actions hybrides déniables et une rhétorique nucléaire plutôt que par une confrontation ouverte. Nos probabilités au 31 janvier 2027 (fourchettes de jugement, pas un modèle) : Moscou assouplit publiquement ses exigences de repli de l’OTAN ou sur le Donetsk : 5–10 % (inchangé). Un cessez-le-feu général et sans terme en vigueur (au-delà des pauses des fêtes) : 5–10 % (inchangé). Les deux pauses des fêtes entrent en vigueur et tiennent dans l’ensemble : 60–70 % (nouveau ; convenues lors de l’appel Trump–Poutine du 11 déc.). Accord sur une date pour un nouveau cycle de pourparlers : 30–40 % (contre 25–35 % ; l’appel du 11 déc. a débouché sur des accords concrets et un échange programmé). Acceptation formelle de délégués européens à la table : 10–15 % (inchangé ; aucune réponse russe depuis le 9 déc.). Poursuite de frappes nocturnes de plus de 100 drones à plusieurs reprises : environ 90 % (inchangé ; 151 drones dans la nuit du 11 au 12 déc.). Nouvelles entrées de missiles ou de drones russes dans l’espace aérien allié : environ 85 % (inchangé). Hausse des incidents hybrides déniables : environ 70 % (inchangé). Poursuite des signaux nucléaires dans la rhétorique : environ 85 % (contre environ 80 % ; propos de Poutine du 10 déc., lus par Mme Stanovaïa comme une disposition à franchir le seuil nucléaire). Attaque ouverte délibérée contre le territoire de l’OTAN : moins de 3 %. Emploi d’une arme nucléaire : moins de 1 %. Ces chiffres augmenteraient en cas d’arrangement russo-américain excluant l’Europe ou d’échec des pauses des fêtes, et baisseraient en cas de revers russe visible sur le terrain, de pression américaine accrue sur Moscou ou d’une date de pourparlers fixée avec des Européens présents."
+     "judgement": "NOTRE LECTURE DU CALCUL DE MOSCOU (notre propre déduction, éclairée par les déclarations russes attribuées ci-dessus et par l’analyse occidentale). (1) Temps et levier : Moscou semble estimer que le temps joue pour elle ; au G20 du 14 déc., Poutine a réaffirmé ses préalables sur la légitimité des dirigeants ukrainiens et, selon l’Atlantic Council, promis de continuer jusqu’à la victoire, tandis que les frappes de drones se poursuivaient à plus de 100 par nuit (123 dans la nuit du 13 au 14 déc., selon l’ISW). (2) Coûts et contraintes : les dirigeants européens ont interpellé Poutine au G20, l’UE a convenu d’un 22e paquet de sanctions et de nouvelles inscriptions au titre des menaces hybrides le 14 déc., la Coalition antibalistique s’est élargie le 16 déc., et l’OSW relève le manque de fiabilité des comptes rendus russes sur le front. (3) Ligne privilégiée : échanger des pauses humanitaires courtes et réversibles contre la bienveillance américaine, proposer des « garanties » écrites (Nebenzia, 14 déc.) sans modifier les objectifs territoriaux, et ne traiter avec les Européens qu’à ses conditions, en invitant leurs conseillers à Moscou plutôt qu’en se réunissant dans un pays neutre (Lavrov, 16 déc.). Nos probabilités au 31 janvier 2027 (fourchettes de jugement, pas un modèle) : Moscou assouplit publiquement ses exigences de repli de l’OTAN ou territoriales : 5–10 % (inchangé ; le discours de Poutine au G20 les a réaffirmées). Un cessez-le-feu général et sans terme en vigueur (au-delà des pauses des fêtes) : 5–10 % (inchangé). Les pauses des fêtes entrent en vigueur et tiennent dans l’ensemble : 60–70 % (inchangé ; désormais trois fenêtres, le ministère russe de la Défense ayant ajouté le 24–26 déc. le 14 déc.). Accord sur une date pour un nouveau cycle de pourparlers : 30–40 % (inchangé ; une réunion à quatre à Novaïa Gouta le 17 déc. a abordé le cessez-le-feu, mais sans date pour des pourparlers politiques). Acceptation formelle de délégués européens à la table : 10–15 % (inchangé ; l’invitation à Moscou lancée par Lavrov le 16 déc. est un canal bilatéral, non une place à la table). Poursuite de frappes nocturnes de plus de 100 drones à plusieurs reprises : environ 90 % (inchangé ; 123 drones dans la nuit du 13 au 14 déc.). Nouvelles entrées de missiles ou de drones russes dans l’espace aérien allié : environ 85 % (inchangé). Hausse des incidents hybrides déniables : environ 70 % (inchangé). Poursuite des signaux nucléaires dans la rhétorique : environ 85 % (inchangé). Attaque ouverte délibérée contre le territoire de l’OTAN : moins de 3 %. Emploi d’une arme nucléaire : moins de 1 %. Ces chiffres augmenteraient en cas d’arrangement russo-américain excluant l’Europe ou d’échec de la pause du 24–26 déc., et baisseraient en cas de revers russe visible sur le terrain, de pression américaine accrue sur Moscou ou d’une date de pourparlers fixée avec des Européens présents."
     }
    }
   ],
   "fr": {
    "horizon": "jusqu’à fin janvier 2027",
-   "intro": "Nouvelle édition pour la semaine du 12 au 18 décembre, après l’appel Trump–Poutine du 11 déc. sur les cessez-le-feu des fêtes. Quatre questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples.",
+   "intro": "Édition de la semaine du 12 au 18 décembre, mise à jour le 17 décembre après le G20 de Miami, l’annonce russe de trois cessez-le-feu des fêtes et le Conseil européen du 16 décembre. Quatre questions pour les semaines à venir, à partir d’analyses publiées récemment ; les probabilités sont les nôtres et exprimées en termes simples.",
    "review": "Cessez-le-feu (peu probable) : aucun cessez-le-feu général n’est en vue, mais nous n’avions pas anticipé qu’un appel Trump–Poutine le 11 déc. déboucherait sur des pauses des fêtes du 31 déc. au 2 janv. et du 6 au 8 janv. et sur un échange de prisonniers les 15 et 16 déc. ; la question est recentrée sur ces pauses. Financement de l’UE : la question sur les 17 et 18 déc. a reçu une réponse négative le 10 déc., et la réunion de janvier n’a toujours pas de date. Pression hybride (probable) : conforme à l’action polono-ukrainienne contre un réseau de sabotage lié au FSB et au GRU (arrestations jusqu’au 10 déc.) et à une interpellation en ROU le 9 déc. Interception au-dessus de l’UKR (peu probable) : confirmé en substance, sans position alliée, et la question est retirée ; Moscou (assouplissement peu probable) : toujours ouverte, Poutine et Medvedev ayant réaffirmé leurs objectifs les 10 et 12 déc."
   }
  },
