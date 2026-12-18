@@ -1,5 +1,287 @@
 [
  {
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:39:27Z",
+  "synthesis": "",
+  "note": "No qualifying item was confirmed for the United States, Germany, Russia, China, opposition, parliaments or think tanks, and nothing new from Secretary General Rutte was found in the window. The Russian foreign ministry briefing page could not be read.",
+  "hybridNote": "Trackers screened, two incidents retained; the Estonian rail-ticketing, Polish surveillance and German follow-up leads were not confirmed or already reported.",
+  "fr": {
+   "synthesis": "",
+   "note": "Aucun élément qualifiant n’a été confirmé pour les États-Unis, l’Allemagne, la Russie, la Chine, l’opposition, les parlements ou les think tanks, et rien de nouveau du secrétaire général Rutte n’a été trouvé dans la fenêtre. La page des points de presse du ministère russe des Affaires étrangères n’a pas pu être lue.",
+   "hybridNote": "Pistes des trackers examinées, deux incidents retenus ; les pistes estonienne (billetterie ferroviaire), polonaise (surveillance) et allemande (suivi) n’ont pas été confirmées ou étaient déjà signalées."
+  },
+  "items": [
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "In Brussels (17 Dec): all EU accession negotiating clusters to be opened by the end of the year",
+    "date": "2026-12-17",
+    "quotes": [
+     {
+      "text": "All Negotiating Clusters on Ukraine’s Accession to the European Union Will Be Opened by the End of This Year",
+      "label": "Presidential website, 17 Dec (page title)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page says Zelensky met European Council President Costa and Commission President von der Leyen and discussed the G20 outcomes, peace efforts, security guarantees, a recovery plan and 2027 financial support, including an expected decision on EUR 45 billion in additional funding. He thanked them for a tranche of nearly EUR 3 billion under the Ukraine Facility. Official page, read twice (search result title and page).",
+    "sourceName": "President of Ukraine (official website)",
+    "url": "https://www.president.gov.ua/en/news/do-kincya-roku-vsi-peregovorni-klasteri-pro-vstup-ukrayini-d-107857",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "À Bruxelles (17 déc.) : tous les chapitres de négociation d’adhésion à l’UE doivent être ouverts d’ici la fin de l’année",
+     "context": "La page indique que Zelensky a rencontré le président du Conseil européen Costa et la présidente de la Commission von der Leyen et abordé les résultats du G20, les efforts de paix, les garanties de sécurité, un plan de relèvement et le soutien financier pour 2027, dont une décision attendue sur 45 milliards d’euros supplémentaires. Il les a remerciés pour une tranche de près de 3 milliards d’euros au titre de la Facilité pour l’Ukraine. Page officielle, lue deux fois (titre du résultat de recherche et page).",
+     "quotes": [
+      {
+       "text": "Tous les chapitres de négociation sur l’adhésion de l’Ukraine à l’Union européenne seront ouverts d’ici la fin de cette année",
+       "label": "Site de la présidence, 17 déc. (titre de la page)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UKRAINE",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Volodymyr Zelensky",
+    "role": "President of Ukraine",
+    "topic": "Signs with the EU a memorandum on a Strategic Defence Industrial Partnership; road-freight “transport visa-free” regime extended to March 2029",
+    "date": "2026-12-17",
+    "quotes": [
+     {
+      "text": "Ukraine and the EU Signed the Memorandum of Understanding on a Strategic Defence Industrial Partnership",
+      "label": "Presidential website, 17 Dec (page title)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page says Zelensky and von der Leyen signed the memorandum in Brussels. It covers joint procurement and a support instrument under the European Defence Industry Programme, with the possibility (not a firm commitment) of an extra EUR 1 billion by the end of 2027 for missile and air defence, unmanned systems and ammunition. Page read once; the Commission page confirms the signature (see EU item).",
+    "sourceName": "President of Ukraine (official website)",
+    "url": "https://www.president.gov.ua/en/news/ukrayina-ta-yevrosoyuz-pidpisali-memorandum-pro-strategichne-107861",
+    "fr": {
+     "role": "Président de l’Ukraine",
+     "topic": "Signe avec l’UE un mémorandum sur un partenariat stratégique de l’industrie de défense ; le régime de « libre circulation des transports » prolongé jusqu’en mars 2029",
+     "context": "La page indique que Zelensky et von der Leyen ont signé le mémorandum à Bruxelles. Il porte sur des achats conjoints et un instrument de soutien relevant du Programme européen pour l’industrie de défense, avec la possibilité (non ferme) de 1 milliard d’euros supplémentaire d’ici fin 2027 pour la défense antimissile et aérienne, les systèmes sans pilote et les munitions. Page lue une fois ; la page de la Commission confirme la signature (voir l’élément UE).",
+     "quotes": [
+      {
+       "text": "L’Ukraine et l’UE ont signé le mémorandum d’entente sur un partenariat stratégique de l’industrie de défense",
+       "label": "Site de la présidence, 17 déc. (titre de la page)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "EU INSTITUTIONS",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "European Commission (President Ursula von der Leyen)",
+    "role": "Commission press release, 17 Dec",
+    "topic": "EU–Ukraine Defence Industrial Partnership signed; Commission disburses EUR 2.9 billion under the Ukraine Facility",
+    "date": "2026-12-17",
+    "quotes": [
+     {
+      "text": "A single, coherent framework to scale up the production of battle-proven capabilities.",
+      "label": "Commission page, 17 Dec (attributed to von der Leyen)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page says the MoU creates one EU–Ukraine framework to coordinate existing bilateral drone agreements, scale up counter-drone and missile capabilities and link to SAFE and EDIP, with concrete results targeted from 2027. The Commission disbursed EUR 2.9 billion (EUR 2.2 billion under the Ukraine Facility) and will transfer EUR 1 billion from the Ukraine Support Loan to the Ukraine Support Instrument. Page read once; official.",
+    "sourceName": "European Commission (Defence Industry and Space)",
+    "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+    "fr": {
+     "role": "Communiqué de la Commission, 17 déc.",
+     "topic": "Partenariat de l’industrie de défense UE–Ukraine signé ; la Commission verse 2,9 milliards d’euros au titre de la Facilité pour l’Ukraine",
+     "context": "La page indique que le mémorandum crée un cadre unique UE–Ukraine pour coordonner les accords bilatéraux existants sur les drones, accroître les capacités anti-drones et antimissiles et s’articuler avec SAFE et EDIP, des résultats concrets étant visés dès 2027. La Commission a versé 2,9 milliards d’euros (dont 2,2 milliards au titre de la Facilité pour l’Ukraine) et transférera 1 milliard d’euros du prêt de soutien à l’Ukraine vers l’instrument de soutien à l’Ukraine. Page lue une fois ; officielle.",
+     "quotes": [
+      {
+       "text": "Un cadre unique et cohérent pour accroître la production de capacités éprouvées au combat.",
+       "label": "Page de la Commission, 17 déc. (attribué à von der Leyen)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "FRANCE / BELGIUM",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "France and Belgium (joint statement)",
+    "role": "Joint statement published by the Élysée, 16 Dec",
+    "topic": "Joint statement on strengthening Franco-Belgian cooperation on forward deterrence (nuclear)",
+    "date": "2026-12-16",
+    "quotes": [
+     {
+      "text": "Joint statement on strengthening Franco-Belgian cooperation on forward deterrence",
+      "label": "Élysée page title, 16 Dec; translated from French",
+      "paraphrase": true
+     }
+    ],
+    "context": "Only the title and date of the Élysée page were readable; the text and the signatories are not known. It follows the first France–Belgium Nuclear Steering Group meeting (25 Sep, Élysée release of 1 Oct) and the Franco-Dutch (2 Dec) and Franco-Danish (3 Dec) statements. Not in the 17 Dec report; first reported here.",
+    "sourceName": "Élysée (official website)",
+    "url": "https://elysee.fr/emmanuel-macron/2026/12/16/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-belge-en-matiere-de-dissuasion-avancee",
+    "firstReported": "2026-12-18",
+    "fr": {
+     "role": "Déclaration conjointe publiée par l’Élysée, 16 déc.",
+     "topic": "Déclaration conjointe sur le renforcement de la coopération franco-belge en matière de dissuasion avancée (nucléaire)",
+     "context": "Seuls le titre et la date de la page de l’Élysée étaient lisibles ; le texte et les signataires ne sont pas connus. Elle fait suite à la première réunion du groupe de pilotage nucléaire France–Belgique (25 sept., communiqué de l’Élysée du 1er oct.) et aux déclarations franco-néerlandaise (2 déc.) et franco-danoise (3 déc.). Absente du rapport du 17 déc. ; signalée ici pour la première fois.",
+     "quotes": [
+      {
+       "text": "Déclaration conjointe sur le renforcement de la coopération franco-belge en matière de dissuasion avancée",
+       "label": "Titre de la page de l’Élysée, 16 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "UNITED KINGDOM",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "official",
+    "actor": "Andy Burnham",
+    "role": "Prime Minister",
+    "topic": "Statement to the House of Commons on the 10-year plan: NATO defence-investment commitment, 3.5% by 2035; reset with the EU",
+    "date": "2026-12-17",
+    "quotes": [
+     {
+      "text": "our NATO commitments to invest in defence",
+      "label": "GOV.UK, 17 Dec (page text)",
+      "paraphrase": false
+     }
+    ],
+    "context": "The page confirms the target of 3.5% by 2035, to be funded by shifting spending toward prevention, and a “reset” of the relationship with the EU. It does not mention Ukraine, Russia or the European Council. Official page, read once.",
+    "sourceName": "GOV.UK",
+    "url": "https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026",
+    "fr": {
+     "role": "Premier ministre",
+     "topic": "Déclaration à la Chambre des communes sur le plan décennal : engagement d’investissement de défense dans l’OTAN, 3,5 % d’ici 2035 ; remise à plat des relations avec l’UE",
+     "context": "La page confirme l’objectif de 3,5 % d’ici 2035, financé par un déplacement des dépenses vers la prévention, et une « remise à plat » de la relation avec l’UE. Elle ne mentionne ni l’Ukraine, ni la Russie, ni le Conseil européen. Page officielle, lue une fois.",
+     "quotes": [
+      {
+       "text": "nos engagements envers l’OTAN d’investir dans la défense",
+       "label": "GOV.UK, 17 déc. (texte de la page)"
+      }
+     ]
+    }
+   },
+   {
+    "entity": "POLAND",
+    "tier": 1,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Władysław Kosiniak-Kamysz",
+    "role": "Deputy Prime Minister and Minister of National Defence",
+    "topic": "NATO should prove its readiness to defend allies now, without waiting for escalation; no allied decision to shoot down missiles over Ukraine",
+    "date": "2026-12-17",
+    "quotes": [
+     {
+      "text": "NATO should now, without waiting for escalation, prove its readiness for allied defence",
+      "label": "translated from Polish; Wirtualna Polska interview as reported by Defence24 (PAP), 17 Dec",
+      "paraphrase": false
+     }
+    ],
+    "context": "Per the report, he also said there will be no allied decision to shoot down Russian missiles over Ukraine and that the price of delay will be higher for the whole alliance if NATO does not focus on the eastern flank. Single source (Defence24/PAP); the interview itself was not read.",
+    "sourceName": "Defence24 (PAP)",
+    "url": "https://defence24.pl/polityka-obronna/szef-mon-wzywa-nato-powinno-teraz-nie-czekajac-na-eskalacje-udowodnic-gotowosc-do-obrony",
+    "fr": {
+     "role": "Vice-Premier ministre et ministre de la Défense nationale",
+     "topic": "L’OTAN doit prouver dès maintenant sa disponibilité à défendre ses alliés, sans attendre l’escalade ; pas de décision alliée d’abattre des missiles au-dessus de l’Ukraine",
+     "context": "Selon le compte rendu, il a aussi dit qu’il n’y aurait pas de décision alliée d’abattre des missiles russes au-dessus de l’Ukraine et que le prix du retard serait plus élevé pour toute l’Alliance si l’OTAN ne se concentre pas sur le flanc est. Source unique (Defence24/PAP) ; l’entretien lui-même n’a pas été lu.",
+     "quotes": [
+      {
+       "text": "L’OTAN devrait maintenant, sans attendre l’escalade, prouver sa disponibilité à la défense alliée",
+       "label": "traduit du polonais ; entretien Wirtualna Polska rapporté par Defence24 (PAP), 17 déc."
+      }
+     ]
+    }
+   },
+   {
+    "entity": "LITHUANIA",
+    "tier": 2,
+    "category": "executive",
+    "sourceType": "media",
+    "actor": "Kęstutis Budrys",
+    "role": "Minister of Foreign Affairs",
+    "topic": "Kaliningrad: Russia is preparing infrastructure for a large number of troops but lacks the conditions to deploy extra forces now",
+    "date": "2026-12-17",
+    "quotes": [
+     {
+      "text": "They are preparing infrastructure for a large number of troops",
+      "label": "paraphrase of Žinių radijas interview as reported by LRT (BNS), 17 Dec; translated from Lithuanian",
+      "paraphrase": true
+     }
+    ],
+    "context": "Per LRT, he said pre-war Russian troop numbers in Kaliningrad were about 20,000–25,000 and have fallen sharply, and that 40,000 troops have never been stationed there. The article recalls Zelensky’s claim of a planned deployment of over 40,000 and President Nausėda’s remark on Tuesday that Ukraine exaggerated. Russian claims and plans are attributed, not established. Single source (LRT); page read once.",
+    "sourceName": "LRT (BNS)",
+    "url": "https://lrt.lt/naujienos/lietuvoje/2/3147057/budrys-rusija-kaliningrade-ruosia-infrastruktura-kariams-bet-neturi-pajegumu-uzpildyti",
+    "fr": {
+     "role": "Ministre des Affaires étrangères",
+     "topic": "Kaliningrad : la Russie prépare des infrastructures pour un grand nombre de soldats mais n’a pas les conditions pour y déployer des forces supplémentaires maintenant",
+     "context": "Selon LRT, il a dit que les effectifs russes d’avant-guerre à Kaliningrad étaient d’environ 20 000–25 000 et ont fortement diminué, et que 40 000 soldats n’y ont jamais été stationnés. L’article rappelle l’affirmation de Zelensky d’un déploiement de plus de 40 000 hommes et la remarque du président Nausėda mardi selon laquelle l’Ukraine exagère. Les allégations et plans russes sont attribués, non établis. Source unique (LRT) ; page lue une fois.",
+     "quotes": [
+      {
+       "text": "Ils préparent des infrastructures pour un grand nombre de soldats",
+       "label": "paraphrase d’un entretien à Žinių radijas rapporté par LRT (BNS), 17 déc. ; traduit du lituanien"
+      }
+     ]
+    }
+   }
+  ],
+  "hybrid": [
+   {
+    "date": "2026-12-17",
+    "country": "POLAND",
+    "attribution": "pattern",
+    "type": "Cyber-attack on a major energy company",
+    "summary": "On 17 Dec Polish energy group Orlen reported a serious cyber-attack on its infrastructure; part of its IT systems were shut down as a precaution and card payments at petrol stations may be disrupted, while refineries and energy plants kept operating. In the evening the government spokesman said the services are investigating and that nothing links the Orlen incident to a separate one at Tauron. No perpetrator has been officially named; media relay an unofficial view that Russia is behind it, with no evidence made public.",
+    "actor": "Adam Szłapka",
+    "actorRole": "Government spokesman (TVN24 interview, as reported by PAP)",
+    "sourceName": "Polskie Radio / rp.pl (PAP)",
+    "url": "https://www.polskieradio.pl/399/7976/Artykul/3764766,atak-hakerski-na-orlen-kierowcow-czekaja-utrudnienia-na-stacjach",
+    "quote": {
+     "text": "Tego typu sytuacje będą się zdarzały i musimy być na to gotowi.",
+     "label": "Szłapka, translated: “Such situations will happen and we must be ready” (rp.pl/PAP, 17 Dec)"
+    },
+    "fr": {
+     "type": "Cyberattaque contre un grand groupe énergétique",
+     "summary": "Le 17 déc., le groupe énergétique polonais Orlen a signalé une cyberattaque grave contre son infrastructure ; une partie de ses systèmes informatiques a été coupée par précaution et les paiements par carte dans les stations peuvent être perturbés, tandis que raffineries et sites énergétiques continuent de fonctionner. Le soir, le porte-parole du gouvernement a dit que les services enquêtent et que rien ne relie l’incident d’Orlen à un autre survenu chez Tauron. Aucun auteur n’a été officiellement désigné ; des médias relaient l’hypothèse non officielle d’une implication russe, sans preuve rendue publique.",
+     "actorRole": "Porte-parole du gouvernement (entretien TVN24, rapporté par PAP)",
+     "quote": {
+      "text": "Ce type de situations se produira et nous devons y être prêts.",
+      "label": "Szłapka, traduit (rp.pl/PAP, 17 déc.)"
+     }
+    }
+   },
+   {
+    "date": "2026-12-16",
+    "country": "LATVIA",
+    "attribution": "official",
+    "type": "Espionage conviction",
+    "summary": "On 16 Dec a Latvian court sentenced a store security guard from Rīga to eight years and ten months in prison, plus two years of probation, for gathering information for Russian intelligence. The prosecutor’s office had indicated he acted for the Russian FSB and passed information to a pro-Kremlin activist who has fled to Russia.",
+    "actor": "Mārtiņš Jansons",
+    "actorRole": "Prosecutor",
+    "sourceName": "LSM (English)",
+    "url": "https://eng.lsm.lv/article/society/crime/16.12.2026-low-grade-russian-spy-gets-eight-year-sentence.a676448/",
+    "quote": {
+     "text": "In principle, the way they collected this information is piecemeal.",
+     "label": "Prosecutor Jansons, as quoted by LSM, 16 Dec"
+    },
+    "fr": {
+     "type": "Condamnation pour espionnage",
+     "summary": "Le 16 déc., un tribunal letton a condamné un agent de sécurité de magasin de Riga à huit ans et dix mois de prison, assortis de deux ans de probation, pour collecte d’informations au profit du renseignement russe. Le parquet avait indiqué qu’il agissait pour le FSB russe et transmettait des informations à un militant prokremlinois réfugié en Russie.",
+     "actorRole": "Procureur",
+     "quote": {
+      "text": "En principe, la manière dont ils ont collecté ces informations est fragmentaire.",
+      "label": "Procureur Jansons, cité par LSM, 16 déc."
+     }
+    }
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "generatedAt": "2026-12-17T05:39:30Z",
   "synthesis": "",
