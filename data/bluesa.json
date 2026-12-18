@@ -2,8 +2,8 @@
  {
   "weekStart": "2026-12-12",
   "weekEnd": "2026-12-18",
-  "status": "draft",
-  "updatedAt": "2026-12-17T05:39:55Z",
+  "status": "final",
+  "updatedAt": "2026-12-18T05:39:50Z",
   "sections": [
    {
     "title": "",
@@ -13,9 +13,30 @@
     "paragraphs": [
      {
       "date": "2026-12-16",
-      "text": "EU: the European Council of 16 Dec welcomed agreement on the 22nd sanctions package, urged more bilateral air and missile defence for Ukraine, condemned Russia’s “intensified and systematic hybrid threats” and will revert to Ukraine’s financing gap at its next meeting; Costa expects a decision on support for 2027 and beyond in January. The Council pages read do not show formal adoption of the package.",
+      "text": "Nuclear: on 16 Dec France and Belgium published a joint statement on strengthening cooperation on French forward deterrence, after similar Franco-Dutch (2 Dec) and Franco-Danish (3 Dec) statements. The Élysée page read shows only the title, so the content is not yet known. On 10 Dec Rutte and the 32 NATO ambassadors visited the Île Longue submarine base.",
       "fr": {
-       "text": "UE : le Conseil européen du 16 déc. a salué l’accord sur le 22e paquet de sanctions, appelé à davantage de soutien bilatéral en défense aérienne et antimissile pour l’Ukraine, condamné les « menaces hybrides intensifiées et systématiques » de la Russie et reviendra sur le déficit de financement de l’Ukraine à sa prochaine réunion ; Costa attend une décision sur le soutien pour 2027 et au-delà en janvier. Les pages du Conseil lues ne montrent pas l’adoption formelle du paquet."
+       "text": "Nucléaire : le 16 déc., la France et la Belgique ont publié une déclaration conjointe sur le renforcement de la coopération en matière de dissuasion avancée française, après des déclarations similaires franco-néerlandaise (2 déc.) et franco-danoise (3 déc.). La page de l’Élysée lue n’indique que le titre ; le contenu n’est donc pas encore connu. Le 10 déc., Rutte et les 32 ambassadeurs de l’OTAN ont visité la base de sous-marins de l’Île Longue."
+      },
+      "sources": [
+       {
+        "name": "Élysée, FRA–BEL statement",
+        "url": "https://elysee.fr/emmanuel-macron/2026/12/16/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-belge-en-matiere-de-dissuasion-avancee"
+       },
+       {
+        "name": "Élysée, FRA–NLD statement",
+        "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/02/joint-statement-on-strengthening-franco-dutch-cooperation-on-forward-deterrence"
+       },
+       {
+        "name": "NATO, Île Longue visit",
+        "url": "https://nato.int/en/news-and-events/articles/news/2026/12/10/nato-secretary-general-visits-french-submarine-base-at-ile-longue"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-16",
+      "text": "EU: the European Council of 16 Dec welcomed agreement on the 22nd sanctions package, urged more bilateral air and missile defence for Ukraine and condemned Russia’s “intensified and systematic hybrid threats”. Costa expects a decision on support for 2027 and beyond in January. The Council pages read do not show formal adoption of the package.",
+      "fr": {
+       "text": "UE : le Conseil européen du 16 déc. a salué l’accord sur le 22e paquet de sanctions, appelé à davantage de soutien bilatéral en défense aérienne et antimissile pour l’Ukraine et condamné les « menaces hybrides intensifiées et systématiques » de la Russie. Costa attend une décision sur le soutien pour 2027 et au-delà en janvier. Les pages du Conseil lues ne montrent pas l’adoption formelle du paquet."
       },
       "sources": [
        {
@@ -23,100 +44,71 @@
         "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf"
        },
        {
-        "name": "Costa press conference, 16–17 Dec",
+        "name": "Costa press conference",
         "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/"
-       },
-       {
-        "name": "Council – HR statement on hybrid activity",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/"
        }
       ]
      },
      {
-      "date": "2026-12-15",
-      "text": "G20 in Miami (14–15 Dec): Putin addressed the summit by video and rejected the “invasion” label; Burnham, Merz, von der Leyen and Meloni challenged him. Trump said Zelensky also has to work to end the war. Zelensky was not invited. On 15 Dec Merz said pressure on Moscow rises until it joins talks that include Europe; the White House says Russia and Ukraine agreed holiday ceasefires at Trump’s urging. No joint leaders’ declaration was read.",
+      "date": "2026-12-17",
+      "text": "EU–UKR: in Brussels on 17 Dec the Commission and Ukraine signed an MoU on a Strategic Defence Industrial Partnership (one framework for drone, counter-drone and missile production, results targeted from 2027), and the Commission disbursed EUR 2.9 billion. Zelensky said all EU accession negotiating clusters will be opened by year-end.",
       "fr": {
-       "text": "G20 à Miami (14–15 déc.) : Poutine s’est adressé au sommet par vidéo et a rejeté le terme « invasion » ; Burnham, Merz, von der Leyen et Meloni l’ont contesté. Trump a dit que Zelensky devait aussi œuvrer à mettre fin à la guerre. Zelensky n’était pas invité. Le 15 déc., Merz a dit que la pression sur Moscou augmente tant qu’elle ne rejoint pas des pourparlers incluant l’Europe ; la Maison-Blanche affirme que la Russie et l’Ukraine ont convenu de cessez-le-feu de fête à la demande de Trump. Aucune déclaration commune des dirigeants n’a été lue."
+       "text": "UE–UKR : le 17 déc. à Bruxelles, la Commission et l’Ukraine ont signé un mémorandum sur un partenariat stratégique de l’industrie de défense (un cadre unique pour la production de drones, d’anti-drones et de missiles, résultats visés dès 2027) et la Commission a versé 2,9 milliards d’euros. Zelensky a dit que tous les chapitres de négociation d’adhésion à l’UE seront ouverts d’ici fin d’année."
       },
       "sources": [
        {
-        "name": "Yahoo News",
-        "url": "https://www.yahoo.com/news/politics/articles/putins-brief-g20-address-met-211851252.html?fr=yhssrp_catchall"
+        "name": "European Commission, 17 Dec",
+        "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en"
        },
        {
-        "name": "tvn24 (Reuters)",
-        "url": "https://tvn24.pl/swiat/reuters-o-szczycie-g20-wladimir-putin-potepiony-wolodymyr-zelenski-pominiety-donald-trump-zje-kolacje-z-xi-jinpingiem-st9388320"
+        "name": "President of Ukraine, MoU",
+        "url": "https://www.president.gov.ua/en/news/ukrayina-ta-yevrosoyuz-pidpisali-memorandum-pro-strategichne-107861"
        },
        {
-        "name": "TASS",
-        "url": "https://tass.com/world/2235067"
-       },
-       {
-        "name": "White House – G20 summary",
-        "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/"
+        "name": "President of Ukraine, clusters",
+        "url": "https://www.president.gov.ua/en/news/do-kincya-roku-vsi-peregovorni-klasteri-pro-vstup-ukrayini-d-107857"
        }
       ]
      },
      {
-      "date": "2026-12-16",
-      "text": "Kaliningrad: on 14–15 Dec Lithuania’s army and presidential security adviser said their intelligence does not support Zelensky’s reported plan for 40,000 Russian troops there soon, though a longer-term rebuild is expected. On 16 Dec FM Budrys said Russia has tried to organise false-flag operations from Kaliningrad to blame Ukraine (single source, LRT; no evidence given). Putin has announced unnamed reinforcements.",
+      "date": "2026-12-17",
+      "text": "Kaliningrad: on 17 Dec Lithuanian FM Budrys said Russia is preparing infrastructure for a large number of troops but lacks the conditions to move extra forces there now, and that 40,000 troops have never been stationed there (single source, LRT). This answers Zelensky’s reported claim of a planned 40,000 deployment; Putin has announced unspecified reinforcements. Russian claims are not established fact.",
       "fr": {
-       "text": "Kaliningrad : les 14–15 déc., l’armée lituanienne et le conseiller présidentiel pour la sécurité ont dit que leur renseignement n’étaye pas le projet de 40 000 soldats russes rapporté par Zelensky à court terme, une reconstitution à plus long terme étant attendue. Le 16 déc., le ministre Budrys a dit que la Russie a tenté d’organiser des opérations sous fausse bannière depuis Kaliningrad pour en accuser l’Ukraine (source unique, LRT ; sans preuve fournie). Poutine a annoncé des renforts non précisés."
+       "text": "Kaliningrad : le 17 déc., le ministre lituanien Budrys a dit que la Russie prépare des infrastructures pour un grand nombre de soldats mais n’a pas les conditions d’y envoyer des forces supplémentaires maintenant, et que 40 000 soldats n’y ont jamais été stationnés (source unique, LRT). Cela répond à l’affirmation rapportée de Zelensky sur un déploiement prévu de 40 000 hommes ; Poutine a annoncé des renforts non précisés. Les allégations russes ne sont pas des faits établis."
       },
       "sources": [
        {
-        "name": "LRT (English)",
+        "name": "LRT, Budrys, 17 Dec",
+        "url": "https://lrt.lt/naujienos/lietuvoje/2/3147057/budrys-rusija-kaliningrade-ruosia-infrastruktura-kariams-bet-neturi-pajegumu-uzpildyti"
+       },
+       {
+        "name": "LRT, Lithuanian army, 14–15 Dec",
         "url": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad"
        },
        {
-        "name": "LRT (Lithuanian, ELTA)",
-        "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3144455/lietuvos-kariuomene-apie-40-tukst-rusu-kariu-kaliningrade-ju-ten-nera-ir-negali-buti"
-       },
-       {
-        "name": "Al Jazeera",
+        "name": "Al Jazeera, Putin",
         "url": "https://aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"
-       },
-       {
-        "name": "LRT, Budrys, 16 Dec",
-        "url": "https://www.lrt.lt/en/news-in-english/19/3146362/lithuanian-fm-says-russia-planned-false-flag-provocations-from-kaliningrad-to-blame-kyiv"
        }
       ]
      },
      {
-      "date": "2026-12-16",
-      "text": "UKR/FRA: on 16 Dec, after an Anti-Ballistic Missile Coalition meeting, Zelensky said Belgium and Canada joined and that FREYJA must be operational next year; Macron urged states holding interceptor stocks to supply them. Zelensky and Macron also said they aim to open two more EU negotiating clusters for Ukraine this year.",
+      "date": "2026-12-17",
+      "text": "Hybrid: on 17 Dec Polish energy group Orlen reported a serious cyber-attack that shut part of its IT systems and may disrupt card payments at stations; the government spokesman said services are investigating and no perpetrator has been named, while unofficial reports point to Russia. On 14 Dec the UK sanctioned FSB Centre 16 over a June 2026 cyber-attack on its energy sector.",
       "fr": {
-       "text": "UKR/FRA : le 16 déc., après une réunion de la Coalition antibalistique, Zelensky a dit que la Belgique et le Canada la rejoignent et que FREYJA doit être opérationnel l’an prochain ; Macron a appelé les États disposant de stocks d’intercepteurs à en fournir. Zelensky et Macron ont aussi dit viser l’ouverture de deux chapitres de négociation supplémentaires avec l’UE pour l’Ukraine cette année."
+       "text": "Hybride : le 17 déc., le groupe énergétique polonais Orlen a signalé une cyberattaque grave qui a coupé une partie de ses systèmes informatiques et peut perturber les paiements par carte dans les stations ; le porte-parole du gouvernement a dit que les services enquêtent et qu’aucun auteur n’est désigné, des informations non officielles évoquant la Russie. Le 14 déc., le Royaume-Uni a sanctionné le Centre 16 du FSB pour une cyberattaque de juin 2026 contre son secteur énergétique."
       },
       "sources": [
        {
-        "name": "President of Ukraine, FREYJA",
-        "url": "https://www.president.gov.ua/en/news/nastupnij-rik-maye-stati-dijsno-spravzhnim-startom-dlya-anti-107845"
+        "name": "Polskie Radio, Orlen",
+        "url": "https://www.polskieradio.pl/399/7976/Artykul/3764766,atak-hakerski-na-orlen-kierowcow-czekaja-utrudnienia-na-stacjach"
        },
        {
-        "name": "President of Ukraine, Macron meeting",
-        "url": "https://www.president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-z-emmanyuelem-makronom-pidsumk-107849"
-       }
-      ]
-     },
-     {
-      "date": "2026-12-14",
-      "text": "Hybrid: the UK sanctioned FSB Centre 16 over a June 2026 cyber-attack on its energy sector (limited impact); the same unit is linked to the 2025 attack on Poland’s grid. German police are investigating suspected sabotage of radio systems on the new Dutch–German Coevorden–Bad Bentheim rail line; no attribution is made.",
-      "fr": {
-       "text": "Hybride : le Royaume-Uni a sanctionné le Centre 16 du FSB pour une cyberattaque de juin 2026 contre son secteur énergétique (impact limité) ; la même unité est liée à l’attaque de 2025 contre le réseau polonais. La police allemande enquête sur un sabotage présumé des systèmes radio de la nouvelle ligne néerlando-allemande Coevorden–Bad Bentheim ; aucune attribution n’est faite."
-      },
-      "sources": [
+        "name": "rp.pl (PAP), spokesman",
+        "url": "https://www.rp.pl/bezpieczenstwo/art45655741-sytuacja-jest-powazna-rzecznik-rzadu-o-cyberatakach-na-orlen-i-tauron"
+       },
        {
-        "name": "GOV.UK",
+        "name": "GOV.UK, FSB Centre 16",
         "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
-       },
-       {
-        "name": "DutchNews.nl",
-        "url": "https://www.dutchnews.nl/2026/12/new-dutch-german-train-line-hit-by-suspected-sabotage/"
-       },
-       {
-        "name": "NL Times",
-        "url": "https://nltimes.nl/2026/12/13/unknown-perpetrators-suspected-sabotage-newly-opened-netherlands-germany-railway"
        }
       ]
      }
