@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T05:39:55Z",
+ "updatedAt": "2026-12-18T05:39:57Z",
  "heading": "Chronologies",
  "fr": {
   "heading": "Chronologies"
@@ -519,6 +519,16 @@
       "text": "L’UE, dans une déclaration de la haute représentante, condamne une « campagne hybride persistante et coordonnée » de la Russie et cite des incidents attribués par des autorités nationales (Leipzig, Estonie, Roumanie, Pologne, Danemark) ; aucune demande au titre de l’article 4 n’est mentionnée."
      },
      "kind": "response"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Polish energy group Orlen reports a serious cyber-attack on its infrastructure; the government spokesman says services are investigating and names no perpetrator, while unofficial reports point to Russia (no attribution, no Article 4 request).",
+     "url": "https://www.polskieradio.pl/399/7976/Artykul/3764766,atak-hakerski-na-orlen-kierowcow-czekaja-utrudnienia-na-stacjach",
+     "sourceName": "Polskie Radio / rp.pl (PAP)",
+     "kind": "incident",
+     "fr": {
+      "text": "Le groupe énergétique polonais Orlen signale une cyberattaque grave contre son infrastructure ; le porte-parole du gouvernement dit que les services enquêtent et ne nomme aucun auteur, des informations non officielles évoquant la Russie (aucune attribution, aucune demande au titre de l’article 4)."
+     }
     }
    ]
   },
@@ -655,6 +665,15 @@
      "sourceName": "NATO",
      "fr": {
       "text": "Le secrétaire général de l’OTAN Rutte et les 32 représentants permanents de l’OTAN visitent la base de sous-marins stratégiques française de l’Île Longue, première visite de ce type d’un secrétaire général ; M. Rutte dit : « Une France forte rend l’Europe plus forte. Et cela rend l’OTAN plus forte. »"
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "text": "France and Belgium publish a joint statement on strengthening Franco-Belgian cooperation on forward deterrence; the Élysée page read gives only the title and date, not the text.",
+     "url": "https://elysee.fr/emmanuel-macron/2026/12/16/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-belge-en-matiere-de-dissuasion-avancee",
+     "sourceName": "Élysée",
+     "fr": {
+      "text": "La France et la Belgique publient une déclaration conjointe sur le renforcement de la coopération franco-belge en matière de dissuasion avancée ; la page de l’Élysée lue ne donne que le titre et la date, pas le texte."
      }
     }
    ]
